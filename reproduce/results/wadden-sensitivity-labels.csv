@@ -1,0 +1,9 @@
+﻿weighting,baseline_label,units,susceptible_units,susceptible_taxa,susceptible_units_ignoring_compound_order
+count,沉积／碎屑食＋植食／刮食复合型候选,1,1,6,1
+count,混合／待判,3,3,5,3
+count,碎屑利用型,50,41,9,41
+mass,悬浮食＋植食／刮食复合型候选,22,22,28,22
+mass,植食／刮食＋悬浮食复合型候选,14,14,24,14
+mass,沉积／碎屑食＋植食／刮食复合型候选,1,1,5,1
+mass,混合／待判,8,8,11,8
+mass,碎屑利用型,9,9,15,9

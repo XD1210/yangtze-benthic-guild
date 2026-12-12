@@ -1,0 +1,4 @@
+taxon,weight_1,weight_2,weight_3,weight_4,weight_omnivore,weight_U
+沉积类群,0,0,1,0,0,0
+悬浮类群,0,1,0,0,0,0
+未归类类群,0,0,0,0,0,1

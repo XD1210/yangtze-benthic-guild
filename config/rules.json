@@ -1,0 +1,37 @@
+{
+  "dominant_share": 0.45,
+  "dominant_gap": 0.1,
+  "compound_combined_share": 0.8,
+  "compound_coverage": 0.9,
+  "bpc_min_units": 3,
+  "bpc_top_fraction": 0.3333333333333333,
+  "bpc_coverage": 0.5,
+  "feeding_scenarios": {
+    "三螺均归植食／刮食": {
+      "紫游螺": {
+        "4": 1
+      },
+      "中华拟蟹守螺": {
+        "4": 1
+      },
+      "粗糙滨螺": {
+        "4": 1
+      }
+    },
+    "日本旋卷蜾蠃蜚沿用原编码": {
+      "日本旋卷蜾蠃蜚": {
+        "2": 1
+      }
+    },
+    "河蚬全归悬浮食": {
+      "河蚬": {
+        "2": 1
+      }
+    }
+  },
+  "bivalve_feeding_weights": {
+    "2": 0.5,
+    "4": 0.5
+  },
+  "bivalve_feeding_overrides": {}
+}

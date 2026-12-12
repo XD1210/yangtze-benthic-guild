@@ -1,0 +1,259 @@
+﻿taxon,baseline_weights,target_group,units_with_taxon,count_units_changed,mass_units_changed,either_units_changed,count_units_changed_ignoring_compound_order,mass_units_changed_ignoring_compound_order
+Alitta succinea,1:0.4+2:0.2+3:0.4,1,11,0,2,2,0,0
+Alitta succinea,1:0.4+2:0.2+3:0.4,2,11,0,0,0,0,0
+Alitta succinea,1:0.4+2:0.2+3:0.4,3,11,0,2,2,0,0
+Alitta succinea,1:0.4+2:0.2+3:0.4,4,11,0,5,5,0,0
+Alitta succinea,1:0.4+2:0.2+3:0.4,5,11,0,2,2,0,0
+Aphelochaeta,3:1,1,2,0,0,0,0,0
+Aphelochaeta,3:1,2,2,0,1,1,0,0
+Aphelochaeta,3:1,4,2,0,0,0,0,0
+Aphelochaeta,3:1,5,2,0,0,0,0,0
+Aphelochaeta marioni,3:1,1,34,2,0,2,2,0
+Aphelochaeta marioni,3:1,2,34,2,3,5,2,0
+Aphelochaeta marioni,3:1,4,34,4,4,6,4,0
+Aphelochaeta marioni,3:1,5,34,2,0,2,2,0
+Arenicola marina,3:1,1,17,0,1,1,0,1
+Arenicola marina,3:1,2,17,0,6,6,0,3
+Arenicola marina,3:1,4,17,0,5,5,0,3
+Arenicola marina,3:1,5,17,0,1,1,0,1
+Baltidrilus costatus,3:1,1,11,3,4,4,3,4
+Baltidrilus costatus,3:1,2,11,3,4,4,3,4
+Baltidrilus costatus,3:1,4,11,3,4,4,3,4
+Baltidrilus costatus,3:1,5,11,3,4,4,3,4
+Bathyporeia,3:1,1,7,0,0,0,0,0
+Bathyporeia,3:1,2,7,0,0,0,0,0
+Bathyporeia,3:1,4,7,0,0,0,0,0
+Bathyporeia,3:1,5,7,0,0,0,0,0
+Bathyporeia elegans,3:1,1,1,0,0,0,0,0
+Bathyporeia elegans,3:1,2,1,0,0,0,0,0
+Bathyporeia elegans,3:1,4,1,0,0,0,0,0
+Bathyporeia elegans,3:1,5,1,0,0,0,0,0
+Bathyporeia sarsi,3:1,1,12,0,0,0,0,0
+Bathyporeia sarsi,3:1,2,12,0,0,0,0,0
+Bathyporeia sarsi,3:1,4,12,0,1,1,0,0
+Bathyporeia sarsi,3:1,5,12,0,0,0,0,0
+Bivalvia,2:0.5+4:0.5,1,14,0,0,0,0,0
+Bivalvia,2:0.5+4:0.5,2,14,0,0,0,0,0
+Bivalvia,2:0.5+4:0.5,3,14,1,0,1,1,0
+Bivalvia,2:0.5+4:0.5,4,14,0,1,1,0,0
+Bivalvia,2:0.5+4:0.5,5,14,0,0,0,0,0
+Capitella,3:1,1,24,0,0,0,0,0
+Capitella,3:1,2,24,0,1,1,0,0
+Capitella,3:1,4,24,0,4,4,0,0
+Capitella,3:1,5,24,0,0,0,0,0
+Capitella capitata,3:1,1,15,0,0,0,0,0
+Capitella capitata,3:1,2,15,0,2,2,0,0
+Capitella capitata,3:1,4,15,0,3,3,0,0
+Capitella capitata,3:1,5,15,0,0,0,0,0
+Carcinus maenas,1:1,2,16,0,2,2,0,0
+Carcinus maenas,1:1,3,16,0,0,0,0,0
+Carcinus maenas,1:1,4,16,0,2,2,0,1
+Carcinus maenas,1:1,5,16,0,0,0,0,0
+Cerastoderma edule,2:0.5+4:0.5,1,45,0,42,42,0,42
+Cerastoderma edule,2:0.5+4:0.5,2,45,0,41,41,0,41
+Cerastoderma edule,2:0.5+4:0.5,3,45,1,44,44,1,44
+Cerastoderma edule,2:0.5+4:0.5,4,45,1,42,42,1,42
+Cerastoderma edule,2:0.5+4:0.5,5,45,0,41,41,0,41
+Cirrophorus,U:1,1,2,0,0,0,0,0
+Cirrophorus,U:1,2,2,0,0,0,0,0
+Cirrophorus,U:1,3,2,0,0,0,0,0
+Cirrophorus,U:1,4,2,0,0,0,0,0
+Cirrophorus,U:1,5,2,0,0,0,0,0
+Coleoptera,U:1,1,1,0,0,0,0,0
+Coleoptera,U:1,2,1,0,0,0,0,0
+Coleoptera,U:1,3,1,0,0,0,0,0
+Coleoptera,U:1,4,1,0,0,0,0,0
+Coleoptera,U:1,5,1,0,0,0,0,0
+Corophium,2:0.4+3:0.4+4:0.2,1,6,0,0,0,0,0
+Corophium,2:0.4+3:0.4+4:0.2,2,6,0,1,1,0,0
+Corophium,2:0.4+3:0.4+4:0.2,3,6,0,0,0,0,0
+Corophium,2:0.4+3:0.4+4:0.2,4,6,0,1,1,0,0
+Corophium,2:0.4+3:0.4+4:0.2,5,6,0,0,0,0,0
+Corophium arenarium,2:0.5+3:0.5,1,33,0,0,0,0,0
+Corophium arenarium,2:0.5+3:0.5,2,33,0,2,2,0,0
+Corophium arenarium,2:0.5+3:0.5,3,33,0,0,0,0,0
+Corophium arenarium,2:0.5+3:0.5,4,33,1,2,3,0,0
+Corophium arenarium,2:0.5+3:0.5,5,33,0,0,0,0,0
+Crangon crangon,1:0.8+4:0.2,1,12,0,1,1,0,0
+Crangon crangon,1:0.8+4:0.2,2,12,0,2,2,0,0
+Crangon crangon,1:0.8+4:0.2,3,12,0,1,1,0,0
+Crangon crangon,1:0.8+4:0.2,4,12,0,0,0,0,0
+Crangon crangon,1:0.8+4:0.2,5,12,0,1,1,0,0
+Dolichopodidae,U:1,1,9,0,0,0,0,0
+Dolichopodidae,U:1,2,9,0,0,0,0,0
+Dolichopodidae,U:1,3,9,0,1,1,0,1
+Dolichopodidae,U:1,4,9,0,0,0,0,0
+Dolichopodidae,U:1,5,9,0,0,0,0,0
+Enchytraeidae,U:1,1,10,2,0,2,2,0
+Enchytraeidae,U:1,2,10,2,0,2,2,0
+Enchytraeidae,U:1,3,10,2,1,3,2,1
+Enchytraeidae,U:1,4,10,2,1,2,2,1
+Enchytraeidae,U:1,5,10,2,0,2,2,0
+Eteone longa,1:0.8+3:0.2,1,51,0,0,0,0,0
+Eteone longa,1:0.8+3:0.2,2,51,0,4,4,0,0
+Eteone longa,1:0.8+3:0.2,3,51,0,0,0,0,0
+Eteone longa,1:0.8+3:0.2,4,51,0,3,3,0,0
+Eteone longa,1:0.8+3:0.2,5,51,0,0,0,0,0
+Eumida,1:1,2,1,0,0,0,0,0
+Eumida,1:1,3,1,0,0,0,0,0
+Eumida,1:1,4,1,0,0,0,0,0
+Eumida,1:1,5,1,0,0,0,0,0
+Eumida sanguinea,1:1,2,1,0,0,0,0,0
+Eumida sanguinea,1:1,3,1,0,0,0,0,0
+Eumida sanguinea,1:1,4,1,0,0,0,0,0
+Eumida sanguinea,1:1,5,1,0,0,0,0,0
+Eunereis,3:1,1,1,0,0,0,0,0
+Eunereis,3:1,2,1,0,0,0,0,0
+Eunereis,3:1,4,1,0,1,1,0,0
+Eunereis,3:1,5,1,0,0,0,0,0
+Eunereis longissima,3:1,1,26,0,4,4,0,4
+Eunereis longissima,3:1,2,26,0,7,7,0,4
+Eunereis longissima,3:1,4,26,0,8,8,0,4
+Eunereis longissima,3:1,5,26,0,4,4,0,4
+Grania,U:1,1,3,0,0,0,0,0
+Grania,U:1,2,3,0,0,0,0,0
+Grania,U:1,3,3,0,0,0,0,0
+Grania,U:1,4,3,0,0,0,0,0
+Grania,U:1,5,3,0,0,0,0,0
+Hediste diversicolor,1:0.4+2:0.2+3:0.4,1,42,0,15,15,0,5
+Hediste diversicolor,1:0.4+2:0.2+3:0.4,2,42,0,13,13,0,8
+Hediste diversicolor,1:0.4+2:0.2+3:0.4,3,42,0,11,11,0,1
+Hediste diversicolor,1:0.4+2:0.2+3:0.4,4,42,0,28,28,0,9
+Hediste diversicolor,1:0.4+2:0.2+3:0.4,5,42,0,15,15,0,5
+Heteromastus filiformis,3:1,1,38,1,2,3,1,2
+Heteromastus filiformis,3:1,2,38,1,11,11,1,4
+Heteromastus filiformis,3:1,4,38,1,16,16,1,6
+Heteromastus filiformis,3:1,5,38,1,2,3,1,2
+Lanice conchilega,2:0.3333333+3:0.6666667,1,4,0,0,0,0,0
+Lanice conchilega,2:0.3333333+3:0.6666667,2,4,0,0,0,0,0
+Lanice conchilega,2:0.3333333+3:0.6666667,3,4,0,0,0,0,0
+Lanice conchilega,2:0.3333333+3:0.6666667,4,4,0,0,0,0,0
+Lanice conchilega,2:0.3333333+3:0.6666667,5,4,0,0,0,0,0
+Limecola balthica,2:0.5+4:0.5,1,53,1,5,6,1,5
+Limecola balthica,2:0.5+4:0.5,2,53,1,11,12,1,3
+Limecola balthica,2:0.5+4:0.5,3,53,2,8,10,2,8
+Limecola balthica,2:0.5+4:0.5,4,53,1,16,17,0,4
+Limecola balthica,2:0.5+4:0.5,5,53,1,4,5,1,4
+Limnodrilus,3:1,1,29,2,0,2,2,0
+Limnodrilus,3:1,2,29,1,0,1,1,0
+Limnodrilus,3:1,4,29,2,2,3,2,0
+Limnodrilus,3:1,5,29,1,0,1,1,0
+Magelona johnstoni,2:0.5+3:0.5,1,1,0,0,0,0,0
+Magelona johnstoni,2:0.5+3:0.5,2,1,0,0,0,0,0
+Magelona johnstoni,2:0.5+3:0.5,3,1,0,0,0,0,0
+Magelona johnstoni,2:0.5+3:0.5,4,1,0,0,0,0,0
+Magelona johnstoni,2:0.5+3:0.5,5,1,0,0,0,0,0
+Manayunkia aestuarina,2:0.5+3:0.5,1,6,0,0,0,0,0
+Manayunkia aestuarina,2:0.5+3:0.5,2,6,0,0,0,0,0
+Manayunkia aestuarina,2:0.5+3:0.5,3,6,0,1,1,0,1
+Manayunkia aestuarina,2:0.5+3:0.5,4,6,0,1,1,0,1
+Manayunkia aestuarina,2:0.5+3:0.5,5,6,0,0,0,0,0
+Monopylephorus irroratus,U:1,1,1,0,0,0,0,0
+Monopylephorus irroratus,U:1,2,1,0,0,0,0,0
+Monopylephorus irroratus,U:1,3,1,0,0,0,0,0
+Monopylephorus irroratus,U:1,4,1,0,0,0,0,0
+Monopylephorus irroratus,U:1,5,1,0,0,0,0,0
+Mya arenaria,2:0.5+4:0.5,1,1,0,0,0,0,0
+Mya arenaria,2:0.5+4:0.5,2,1,0,0,0,0,0
+Mya arenaria,2:0.5+4:0.5,3,1,0,0,0,0,0
+Mya arenaria,2:0.5+4:0.5,4,1,0,1,1,0,0
+Mya arenaria,2:0.5+4:0.5,5,1,0,0,0,0,0
+Nephtys,1:1,2,1,0,0,0,0,0
+Nephtys,1:1,3,1,0,0,0,0,0
+Nephtys,1:1,4,1,0,0,0,0,0
+Nephtys,1:1,5,1,0,0,0,0,0
+Nephtys caeca,1:1,2,1,0,1,1,0,0
+Nephtys caeca,1:1,3,1,0,0,0,0,0
+Nephtys caeca,1:1,4,1,0,0,0,0,0
+Nephtys caeca,1:1,5,1,0,0,0,0,0
+Nephtys hombergii,1:1,2,1,0,1,1,0,0
+Nephtys hombergii,1:1,3,1,0,0,0,0,0
+Nephtys hombergii,1:1,4,1,0,0,0,0,0
+Nephtys hombergii,1:1,5,1,0,0,0,0,0
+Nereididae,1:0.4+2:0.2+3:0.2+4:0.2,1,18,0,0,0,0,0
+Nereididae,1:0.4+2:0.2+3:0.2+4:0.2,2,18,0,0,0,0,0
+Nereididae,1:0.4+2:0.2+3:0.2+4:0.2,3,18,0,0,0,0,0
+Nereididae,1:0.4+2:0.2+3:0.2+4:0.2,4,18,0,1,1,0,0
+Nereididae,1:0.4+2:0.2+3:0.2+4:0.2,5,18,0,0,0,0,0
+Oligochaeta,3:1,1,12,0,1,1,0,1
+Oligochaeta,3:1,2,12,1,1,1,1,1
+Oligochaeta,3:1,4,12,0,1,1,0,1
+Oligochaeta,3:1,5,12,0,1,1,0,1
+Peringia ulvae,3:0.5+4:0.5,1,45,6,21,22,6,8
+Peringia ulvae,3:0.5+4:0.5,2,45,6,24,25,6,11
+Peringia ulvae,3:0.5+4:0.5,3,45,2,16,17,2,3
+Peringia ulvae,3:0.5+4:0.5,4,45,6,14,16,6,10
+Peringia ulvae,3:0.5+4:0.5,5,45,6,21,22,6,8
+Pholoe baltica,1:1,2,1,0,0,0,0,0
+Pholoe baltica,1:1,3,1,0,0,0,0,0
+Pholoe baltica,1:1,4,1,0,0,0,0,0
+Pholoe baltica,1:1,5,1,0,0,0,0,0
+Phyllodoce mucosa,1:1,2,12,0,1,1,0,0
+Phyllodoce mucosa,1:1,3,12,0,0,0,0,0
+Phyllodoce mucosa,1:1,4,12,0,1,1,0,0
+Phyllodoce mucosa,1:1,5,12,0,0,0,0,0
+Polydora cornuta,2:0.5+3:0.5,1,1,0,0,0,0,0
+Polydora cornuta,2:0.5+3:0.5,2,1,0,0,0,0,0
+Polydora cornuta,2:0.5+3:0.5,3,1,0,0,0,0,0
+Polydora cornuta,2:0.5+3:0.5,4,1,0,0,0,0,0
+Polydora cornuta,2:0.5+3:0.5,5,1,0,0,0,0,0
+Pygospio elegans,3:1,1,40,2,1,3,2,1
+Pygospio elegans,3:1,2,40,3,3,5,3,1
+Pygospio elegans,3:1,4,40,4,6,10,3,1
+Pygospio elegans,3:1,5,40,2,1,3,2,1
+Retusa obtusa,1:1,2,19,0,1,1,0,0
+Retusa obtusa,1:1,3,19,0,0,0,0,0
+Retusa obtusa,1:1,4,19,0,0,0,0,0
+Retusa obtusa,1:1,5,19,0,0,0,0,0
+Scoloplos armiger,3:1,1,45,10,2,12,10,2
+Scoloplos armiger,3:1,2,45,11,11,19,11,2
+Scoloplos armiger,3:1,4,45,12,13,21,12,2
+Scoloplos armiger,3:1,5,45,10,2,12,10,2
+Scrobicularia plana,2:0.5+4:0.5,1,4,0,2,2,0,2
+Scrobicularia plana,2:0.5+4:0.5,2,4,0,2,2,0,2
+Scrobicularia plana,2:0.5+4:0.5,3,4,0,2,2,0,2
+Scrobicularia plana,2:0.5+4:0.5,4,4,0,4,4,0,2
+Scrobicularia plana,2:0.5+4:0.5,5,4,0,2,2,0,2
+Spio martinensis,3:1,1,1,0,0,0,0,0
+Spio martinensis,3:1,2,1,0,0,0,0,0
+Spio martinensis,3:1,4,1,0,0,0,0,0
+Spio martinensis,3:1,5,1,0,0,0,0,0
+Spionidae,2:0.5+3:0.5,1,4,0,0,0,0,0
+Spionidae,2:0.5+3:0.5,2,4,0,0,0,0,0
+Spionidae,2:0.5+3:0.5,3,4,0,0,0,0,0
+Spionidae,2:0.5+3:0.5,4,4,0,0,0,0,0
+Spionidae,2:0.5+3:0.5,5,4,0,0,0,0,0
+Spiophanes bombyx,2:0.5+3:0.5,1,1,0,0,0,0,0
+Spiophanes bombyx,2:0.5+3:0.5,2,1,0,0,0,0,0
+Spiophanes bombyx,2:0.5+3:0.5,3,1,0,0,0,0,0
+Spiophanes bombyx,2:0.5+3:0.5,4,1,0,0,0,0,0
+Spiophanes bombyx,2:0.5+3:0.5,5,1,0,0,0,0,0
+Streblospio benedicti,2:0.5+3:0.5,1,14,0,0,0,0,0
+Streblospio benedicti,2:0.5+3:0.5,2,14,0,0,0,0,0
+Streblospio benedicti,2:0.5+3:0.5,3,14,0,0,0,0,0
+Streblospio benedicti,2:0.5+3:0.5,4,14,0,2,2,0,0
+Streblospio benedicti,2:0.5+3:0.5,5,14,0,0,0,0,0
+Tharyx killariensis,3:1,1,1,0,0,0,0,0
+Tharyx killariensis,3:1,2,1,0,0,0,0,0
+Tharyx killariensis,3:1,4,1,0,0,0,0,0
+Tharyx killariensis,3:1,5,1,0,0,0,0,0
+Tubificoides benedii,3:1,1,53,18,2,19,18,2
+Tubificoides benedii,3:1,2,53,17,11,22,17,3
+Tubificoides benedii,3:1,4,53,19,15,28,18,4
+Tubificoides benedii,3:1,5,53,17,2,18,17,2
+Tubificoides pseudogaster,3:1,1,2,0,0,0,0,0
+Tubificoides pseudogaster,3:1,2,2,0,0,0,0,0
+Tubificoides pseudogaster,3:1,4,2,0,0,0,0,0
+Tubificoides pseudogaster,3:1,5,2,0,0,0,0,0
+Urothoe,3:1,1,1,0,0,0,0,0
+Urothoe,3:1,2,1,0,0,0,0,0
+Urothoe,3:1,4,1,0,0,0,0,0
+Urothoe,3:1,5,1,0,0,0,0,0
+Urothoe poseidonis,3:1,1,22,0,0,0,0,0
+Urothoe poseidonis,3:1,2,22,0,2,2,0,0
+Urothoe poseidonis,3:1,4,22,0,5,5,0,1
+Urothoe poseidonis,3:1,5,22,0,0,0,0,0
+Urothoe pulchella,3:1,1,1,0,0,0,0,0
+Urothoe pulchella,3:1,2,1,0,0,0,0,0
+Urothoe pulchella,3:1,4,1,0,0,0,0,0
+Urothoe pulchella,3:1,5,1,0,0,0,0,0

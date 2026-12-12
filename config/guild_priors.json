@@ -1,0 +1,360 @@
+{
+ "_meta": {
+  "built_from": "v0.3/local/changjiang2-traits.csv + v0.3/data/wadden-traits.csv",
+  "taxonomy": "WoRMS（AphiaID）经 taxonomy/taxonomy.csv",
+  "rule": "n>=2 且 dispersion<=0.35 记 prior；否则 weak；n<2 不生成；不检索目/纲",
+  "warning": "两套表本身多处按科级赋值（科内离散度多为 0），先验会复现该赋值，不构成独立证据"
+ },
+ "family": {
+  "Capitellidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 6,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Varunidae": {
+   "weights": {
+    "1": 0.667,
+    "2": 0.0,
+    "3": 0.167,
+    "4": 0.167,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.667,
+   "use": "weak"
+  },
+  "Corophiidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.6,
+    "3": 0.35,
+    "4": 0.05,
+    "5": 0.0
+   },
+   "n": 4,
+   "dispersion": 0.333,
+   "use": "prior"
+  },
+  "Nereididae": {
+   "weights": {
+    "1": 0.15,
+    "2": 0.138,
+    "3": 0.688,
+    "4": 0.025,
+    "5": 0.0
+   },
+   "n": 8,
+   "dispersion": 0.421,
+   "use": "weak"
+  },
+  "Nephtyidae": {
+   "weights": {
+    "1": 0.75,
+    "2": 0.0,
+    "3": 0.25,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 4,
+   "dispersion": 0.5,
+   "use": "weak"
+  },
+  "Assimineidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.333,
+    "4": 0.667,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.667,
+   "use": "weak"
+  },
+  "Orbiniidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Tellinidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.25,
+    "3": 0.25,
+    "4": 0.5,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 1.0,
+   "use": "weak"
+  },
+  "Cephalotrichidae": {
+   "weights": {
+    "1": 1.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Bodotriidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 1.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Naididae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 4,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Spionidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.333,
+    "3": 0.667,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 6,
+   "dispersion": 0.267,
+   "use": "prior"
+  },
+  "Cirratulidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Phyllodocidae": {
+   "weights": {
+    "1": 0.95,
+    "2": 0.0,
+    "3": 0.05,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 4,
+   "dispersion": 0.1,
+   "use": "prior"
+  },
+  "Urothoidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Bathyporeiidae": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.0,
+   "use": "prior"
+  }
+ },
+ "genus": {
+  "Heteromastus": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Corophium": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.6,
+    "3": 0.35,
+    "4": 0.05,
+    "5": 0.0
+   },
+   "n": 4,
+   "dispersion": 0.333,
+   "use": "prior"
+  },
+  "Assiminea": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.333,
+    "4": 0.667,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.667,
+   "use": "weak"
+  },
+  "Capitella": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Scoloplos": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Iphinoe": {
+   "weights": {
+    "1": 0.0,
+    "2": 1.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Tubificoides": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Aphelochaeta": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Urothoe": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Eunereis": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Bathyporeia": {
+   "weights": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 1.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Nephtys": {
+   "weights": {
+    "1": 1.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 3,
+   "dispersion": 0.0,
+   "use": "prior"
+  },
+  "Eumida": {
+   "weights": {
+    "1": 1.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "n": 2,
+   "dispersion": 0.0,
+   "use": "prior"
+  }
+ }
+}

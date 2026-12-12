@@ -1,0 +1,30 @@
+{
+  "feeding": {
+    "尖叶大狐钩虾": {"weights": {"1": 0.4, "3": 0.6}, "grade": "B'", "reference": "https://doi.org/10.2307/1548020", "note": "同科胃含物含小型动物和碎屑；本地比例为情景权重。"},
+    "内海拟钩虾": {"weights": {"2": 0.4, "3": 0.6}, "grade": "C", "reference": "", "note": "工作区沿用原码，缺种级食性依据；试用沉积为主的默认权重。"},
+    "硬爪始根钩虾": {"weights": {"2": 0.4, "3": 0.6}, "grade": "B'", "reference": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=300032A9.TXT", "note": "同属 E. estuarius 被列作推定沉积食者；本种比例未知。"},
+    "中华蜾蠃蜚": {"weights": {"2": 0.4, "3": 0.6}, "grade": "B'", "reference": "https://doi.org/10.1080/17451000701696302", "note": "参照同科异属 Corophium 的两种摄食方式。"},
+    "日本大螯蜚": {"weights": {"2": 0.5, "3": 0.5}, "grade": "A", "reference": "https://doi.org/10.2965/jwet.22-057", "note": "同种实验支持两种模式可切换；保留平分作为工作权重。"},
+    "日本旋卷蜾蠃蜚": {"weights": {"2": 0.5, "3": 0.5}, "grade": "A", "reference": "https://doi.org/10.1080/17451000701696302", "note": "按长江口数据2原名义对应 C. volutator；该种实验支持两种模式，具体样本种名待查。"},
+    "细长涟虫": {"weights": {"2": 0.4, "3": 0.6}, "grade": "B'", "reference": "https://www.mbai.org.in/uploads/publications/Proceedings%20of%20the%20Symposium%20on%20Crustacea%20Part%20-%20II_453314862_2024-05-10_10-53-31.pdf#page=150", "note": "同属 I. brevipes 胃含物为底栖颗粒和碎屑等；本种采用情景权重。"},
+    "涟虫": {"weights": {"2": 0.4, "3": 0.6}, "grade": "B'", "reference": "https://www.mbai.org.in/uploads/publications/Proceedings%20of%20the%20Symposium%20on%20Crustacea%20Part%20-%20II_453314862_2024-05-10_10-53-31.pdf#page=150", "note": "原鉴定到 Iphinoe 属，参照同属胃含物记录。"}
+  },
+  "mr_scenario": {
+    "圆锯齿吻沙蚕": [[3, 3, 4, 4], "Nephtys（同属）", "https://doi.org/10.1002/ece3.769"],
+    "尖叶大狐钩虾": [[3, 3, 2, 2], "Harpinia（同科）", "https://doi.org/10.1002/ece3.769"],
+    "硬爪始根钩虾": [[3, 3, 2, 2], "Haustorius arenarius（同科）", "https://doi.org/10.1002/ece3.769"],
+    "彩虹明樱蛤": [[2, 2, 2, 2], "Tellina nitida / T. distorta（同科，浅埋情景）", "https://doi.org/10.1002/ece3.769"],
+    "螠蛏": [[2, 2, 2, 2], "Ensis（相似埋栖生活型，跨科）", "https://doi.org/10.1002/ece3.769"],
+    "日本旋卷蜾蠃蜚": [[4, 4, 2, 2], "Corophium（以原名义鉴定为前提）", "https://doi.org/10.1002/ece3.769"],
+    "日本大螯蜚": [[3, 3, 1, 1], "Aora gracilis / A. typica（同科）", "https://doi.org/10.1002/ece3.769"],
+    "日本刺沙蚕": [[4, 4, 4, 4], "Hediste diversicolor（同属泥底穴居类群）", "https://doi.org/10.1002/ece3.769"],
+    "双齿围沙蚕": [[4, 4, 4, 4], "同种颗粒混合实验，以 Hediste diversicolor 数值作同科参照", "https://www.sciencedirect.com/science/article/abs/pii/S0025326X1930623X；https://doi.org/10.1002/ece3.769"],
+    "疣吻沙蚕": [[4, 4, 4, 4], "同种穴居证据，以 Hediste diversicolor 数值作同科参照", "https://doi.org/10.1128/AEM.02073-06；https://doi.org/10.1002/ece3.769"],
+    "中华蜾蠃蜚": [[4, 4, 2, 2], "Corophium（同科）", "https://doi.org/10.1002/ece3.769"],
+    "血色缘纽虫": [[3, 3, 4, 4], "Cerebratulus（按原表属级鉴定）", "https://doi.org/10.1002/ece3.769"],
+    "天津厚蟹": [[3, 4, 5, 5], "同种洞穴挖掘与沉积物周转，按行为映射", "https://doi.org/10.3389/fmars.2022.1019176"],
+    "光滑狭口螺": [[2, 3, 1, 2], "Stenothyra glabra；泥面或叶背活动，仅试算无混合至表层改造", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7674392/"],
+    "堇拟沼螺": [[2, 3, 1, 2], "Assiminea grayana 名义匹配；表面爬行，按低置信区间试算", "https://ns-mollusca.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=121403"],
+    "微黄镰玉螺": [[2, 3, 1, 2], "Laguncula pulchella；表面爬行并入砂，颗粒输送方向缺证据，按保守区间试算", "https://doi.org/10.1038/s41598-022-12144-1"]
+  }
+}

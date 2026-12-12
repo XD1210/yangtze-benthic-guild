@@ -1,0 +1,122 @@
+﻿dataset,taxon,latin,matched,family,order,class,phylum,status,aphia_id,genus
+瓦登海,Limecola balthica,Limecola balthica,Limecola balthica,Tellinidae,Cardiida,Bivalvia,Mollusca,unaccepted,880017,Limecola
+瓦登海,Cerastoderma edule,Cerastoderma edule,Cerastoderma edule,Cardiidae,Cardiida,Bivalvia,Mollusca,accepted,138998,Cerastoderma
+瓦登海,Scrobicularia plana,Scrobicularia plana,Scrobicularia plana,Semelidae,Cardiida,Bivalvia,Mollusca,accepted,141424,Scrobicularia
+瓦登海,Mya arenaria,Mya arenaria,Mya arenaria,Myidae,Myida,Bivalvia,Mollusca,accepted,140430,Mya
+瓦登海,Bivalvia,Bivalvia,Bivalvia,,,Bivalvia,Mollusca,accepted,105,
+瓦登海,Tubificoides benedii,Tubificoides benedii,Tubificoides benedii,Naididae,Tubificida,Clitellata,Annelida,accepted,137571,Tubificoides
+瓦登海,Tubificoides pseudogaster,Tubificoides pseudogaster,Tubificoides pseudogaster,Naididae,Tubificida,Clitellata,Annelida,accepted,137582,Tubificoides
+瓦登海,Baltidrilus costatus,Baltidrilus costatus,Baltidrilus costatus,Naididae,Tubificida,Clitellata,Annelida,accepted,743898,Baltidrilus
+瓦登海,Limnodrilus,Limnodrilus,Limnodrilus,Naididae,Tubificida,Clitellata,Annelida,accepted,137388,Limnodrilus
+瓦登海,Monopylephorus irroratus,Monopylephorus irroratus,Monopylephorus irroratus,Naididae,Tubificida,Clitellata,Annelida,accepted,416510,Monopylephorus
+瓦登海,Enchytraeidae,Enchytraeidae,Enchytraeidae,Enchytraeidae,Enchytraeida,Clitellata,Annelida,accepted,2038,
+瓦登海,Oligochaeta,Oligochaeta,Oligochaeta,,,Clitellata,Annelida,accepted,2036,
+瓦登海,Grania,Grania,Grania,Enchytraeidae,Enchytraeida,Clitellata,Annelida,accepted,137349,Grania
+瓦登海,Eteone longa,Eteone longa,Eteone longa,Phyllodocidae,Phyllodocida,Polychaeta,Annelida,accepted,130616,Eteone
+瓦登海,Phyllodoce mucosa,Phyllodoce mucosa,Phyllodoce mucosa,Phyllodocidae,Phyllodocida,Polychaeta,Annelida,accepted,334512,Phyllodoce
+瓦登海,Nephtys caeca,Nephtys caeca,Nephtys caeca,Nephtyidae,Phyllodocida,Polychaeta,Annelida,accepted,130355,Nephtys
+瓦登海,Nephtys hombergii,Nephtys hombergii,Nephtys hombergii,Nephtyidae,Phyllodocida,Polychaeta,Annelida,accepted,130359,Nephtys
+瓦登海,Nephtys,Nephtys,Nephtys,Nephtyidae,Phyllodocida,Polychaeta,Annelida,accepted,129370,Nephtys
+瓦登海,Eumida sanguinea,Eumida sanguinea,Eumida sanguinea,Phyllodocidae,Phyllodocida,Polychaeta,Annelida,accepted,130644,Eumida
+瓦登海,Eumida,Eumida,Eumida,Phyllodocidae,Phyllodocida,Polychaeta,Annelida,accepted,129446,Eumida
+瓦登海,Pholoe baltica,Pholoe baltica,Pholoe baltica,Sigalionidae,Phyllodocida,Polychaeta,Annelida,accepted,130599,Pholoe
+瓦登海,Hediste diversicolor,Hediste diversicolor,Hediste diversicolor,Nereididae,Phyllodocida,Polychaeta,Annelida,accepted,152302,Hediste
+瓦登海,Alitta succinea,Alitta succinea,Alitta succinea,Nereididae,Phyllodocida,Polychaeta,Annelida,accepted,234850,Alitta
+瓦登海,Eunereis longissima,Eunereis longissima,Eunereis longissima,Nereididae,Phyllodocida,Polychaeta,Annelida,accepted,130375,Eunereis
+瓦登海,Eunereis,Eunereis,Eunereis,Nereididae,Phyllodocida,Polychaeta,Annelida,accepted,129373,Eunereis
+瓦登海,Nereididae,Nereididae,Nereididae,Nereididae,Phyllodocida,Polychaeta,Annelida,accepted,22496,
+瓦登海,Scoloplos armiger,Scoloplos armiger,Scoloplos armiger,Orbiniidae,,Polychaeta,Annelida,accepted,130537,Scoloplos
+瓦登海,Heteromastus filiformis,Heteromastus filiformis,Heteromastus filiformis,Capitellidae,,Polychaeta,Annelida,accepted,129884,Heteromastus
+瓦登海,Capitella capitata,Capitella capitata,Capitella capitata,Capitellidae,,Polychaeta,Annelida,accepted,129876,Capitella
+瓦登海,Capitella,Capitella,Capitella,Capitellidae,,Polychaeta,Annelida,accepted,129211,Capitella
+瓦登海,Aphelochaeta marioni,Aphelochaeta marioni,Aphelochaeta marioni,Cirratulidae,Terebellida,Polychaeta,Annelida,accepted,129938,Aphelochaeta
+瓦登海,Aphelochaeta,Aphelochaeta,Aphelochaeta,Cirratulidae,Terebellida,Polychaeta,Annelida,accepted,129240,Aphelochaeta
+瓦登海,Cirrophorus,Cirrophorus,Cirrophorus,Paraonidae,,Polychaeta,Annelida,accepted,129431,Cirrophorus
+瓦登海,Tharyx killariensis,Tharyx killariensis,Tharyx killariensis,Cirratulidae,Terebellida,Polychaeta,Annelida,accepted,152269,Tharyx
+瓦登海,Pygospio elegans,Pygospio elegans,Pygospio elegans,Spionidae,Spionida,Polychaeta,Annelida,accepted,131170,Pygospio
+瓦登海,Streblospio benedicti,Streblospio benedicti,Streblospio benedicti,Spionidae,Spionida,Polychaeta,Annelida,accepted,131191,Streblospio
+瓦登海,Spionidae,Spionidae,Spionidae,Spionidae,Spionida,Polychaeta,Annelida,accepted,913,
+瓦登海,Spio martinensis,Spio martinensis,Spio martinensis,Spionidae,Spionida,Polychaeta,Annelida,accepted,131185,Spio
+瓦登海,Polydora cornuta,Polydora cornuta,Polydora cornuta,Spionidae,Spionida,Polychaeta,Annelida,accepted,131143,Polydora
+瓦登海,Spiophanes bombyx,Spiophanes bombyx,Spiophanes bombyx,Spionidae,Spionida,Polychaeta,Annelida,accepted,131187,Spiophanes
+瓦登海,Magelona johnstoni,Magelona johnstoni,Magelona johnstoni,Magelonidae,,Polychaeta,Annelida,accepted,130269,Magelona
+瓦登海,Arenicola marina,Arenicola marina,Arenicola marina,Arenicolidae,,Polychaeta,Annelida,accepted,129868,Arenicola
+瓦登海,Lanice conchilega,Lanice conchilega,Lanice conchilega,Terebellidae,Terebellida,Polychaeta,Annelida,accepted,131495,Lanice
+瓦登海,Manayunkia aestuarina,Manayunkia aestuarina,Manayunkia aestuarina,Fabriciidae,Sabellida,Polychaeta,Annelida,accepted,130926,Manayunkia
+瓦登海,Peringia ulvae,Peringia ulvae,Peringia ulvae,Hydrobiidae,Littorinimorpha,Gastropoda,Mollusca,accepted,151628,Peringia
+瓦登海,Retusa obtusa,Retusa obtusa,Retusa obtusa,Retusidae,Cephalaspidea,Gastropoda,Mollusca,accepted,141134,Retusa
+瓦登海,Corophium arenarium,Corophium arenarium,Corophium arenarium,Corophiidae,Amphipoda,Malacostraca,Arthropoda,accepted,102087,Corophium
+瓦登海,Corophium,Corophium,Corophium,Corophiidae,Amphipoda,Malacostraca,Arthropoda,accepted,101489,Corophium
+瓦登海,Bathyporeia sarsi,Bathyporeia sarsi,Bathyporeia sarsi,Bathyporeiidae,Amphipoda,Malacostraca,Arthropoda,accepted,103073,Bathyporeia
+瓦登海,Bathyporeia elegans,Bathyporeia elegans,Bathyporeia elegans,Bathyporeiidae,Amphipoda,Malacostraca,Arthropoda,accepted,103058,Bathyporeia
+瓦登海,Bathyporeia,Bathyporeia,Bathyporeia,Bathyporeiidae,Amphipoda,Malacostraca,Arthropoda,accepted,101742,Bathyporeia
+瓦登海,Urothoe poseidonis,Urothoe poseidonis,Urothoe poseidonis,Urothoidae,Amphipoda,Malacostraca,Arthropoda,accepted,103235,Urothoe
+瓦登海,Urothoe pulchella,Urothoe pulchella,Urothoe pulchella,Urothoidae,Amphipoda,Malacostraca,Arthropoda,accepted,103237,Urothoe
+瓦登海,Urothoe,Urothoe,Urothoe,Urothoidae,Amphipoda,Malacostraca,Arthropoda,accepted,101789,Urothoe
+瓦登海,Carcinus maenas,Carcinus maenas,Carcinus maenas,Carcinidae,Decapoda,Malacostraca,Arthropoda,accepted,107381,Carcinus
+瓦登海,Crangon crangon,Crangon crangon,Crangon crangon,Crangonidae,Decapoda,Malacostraca,Arthropoda,accepted,107552,Crangon
+瓦登海,Dolichopodidae,Dolichopodidae,Dolichopodidae,Dolichopodidae,Diptera,Insecta,Arthropoda,accepted,150930,
+瓦登海,Coleoptera,Coleoptera,Coleoptera,,Coleoptera,Insecta,Arthropoda,accepted,118085,
+长江口数据2,疣吻沙蚕,Tylorrhynchush heterochaetus,Tylorrhynchus heterochaetus,Nereididae,Phyllodocida,Polychaeta,Annelida,unaccepted,1338654,Tylorrhynchus
+长江口数据2,圆锯齿吻沙蚕,Dentinephtys glabre,Dentinephtys,Nephtyidae,Phyllodocida,Polychaeta,Annelida,unaccepted,324841,Dentinephtys
+长江口数据2,寡鳃齿吻沙蚕,Nephtys oligobranchia,Nephtys oligobranchia,Nephtyidae,Phyllodocida,Polychaeta,Annelida,unaccepted,334147,Nephtys
+长江口数据2,多齿围沙蚕,Perinereis nuntia,Perinereis nuntia,Nereididae,Phyllodocida,Polychaeta,Annelida,accepted,130411,Perinereis
+长江口数据2,双齿围沙蚕,Perinereis aibuhitensis,Perinereis aibuhitensis,Nereididae,Phyllodocida,Polychaeta,Annelida,accepted,716016,Perinereis
+长江口数据2,日本刺沙蚕,Neanthes japonica,Neanthes japonica,Nereididae,Phyllodocida,Polychaeta,Annelida,unaccepted,334096,Neanthes
+长江口数据2,日本角吻沙蚕,Goniada japonica,Goniada japonica,Goniadidae,Phyllodocida,Polychaeta,Annelida,accepted,240449,Goniada
+长江口数据2,小头虫,Capitella capitata,Capitella capitata,Capitellidae,,Polychaeta,Annelida,accepted,129876,Capitella
+长江口数据2,背蚓虫,Notomastus latericeu,Notomastus latericeus,Capitellidae,,Polychaeta,Annelida,accepted,129898,Notomastus
+长江口数据2,丝异蚓虫,Heteromastus filiformis,Heteromastus filiformis,Capitellidae,,Polychaeta,Annelida,accepted,129884,Heteromastus
+长江口数据2,尖刺缨虫,Potamilla acuminata,Potamilla acuminata,Sabellidae,Sabellida,Polychaeta,Annelida,unaccepted,339922,Potamilla
+长江口数据2,尖稚虫,Scoloplos armiger,Scoloplos armiger,Orbiniidae,,Polychaeta,Annelida,accepted,130537,Scoloplos
+长江口数据2,绯拟沼螺,Assiminea latericea,Assiminea latericea,Assimineidae,Littorinimorpha,Gastropoda,Mollusca,unaccepted,1023440,Assiminea
+长江口数据2,光滑狭口螺,Stenothyra glabra,Stenothyra glabra,Stenothyridae,Littorinimorpha,Gastropoda,Mollusca,accepted,1288020,Stenothyra
+长江口数据2,堇拟沼螺,Assiminea violacea,Assiminea violacea,Assimineidae,Littorinimorpha,Gastropoda,Mollusca,junior subjective synonym,872468,Assiminea
+长江口数据2,拟沼螺,Assiminea sp.,Assiminea,Assimineidae,Littorinimorpha,Gastropoda,Mollusca,accepted,137681,Assiminea
+长江口数据2,微小螺,Elachisina sp.,Elachisina,Elachisinidae,Littorinimorpha,Gastropoda,Mollusca,accepted,137921,Elachisina
+长江口数据2,紫游螺,Neripteron violaceum,Neripteron violaceum,Neritidae,Cycloneritida,Gastropoda,Mollusca,accepted,875310,Neripteron
+长江口数据2,泥螺,Bullacta exarata,Bullacta exarata,Haminoeidae,Cephalaspidea,Gastropoda,Mollusca,unaccepted,533828,Bullacta
+长江口数据2,微黄镰玉螺,Lunatia gilva,Lunatia gilva,Naticidae,Littorinimorpha,Gastropoda,Mollusca,superseded combination,817786,Lunatia
+长江口数据2,中华拟蟹守螺,Cerithidea sinensis,Cerithidea sinensis,Potamididae,Caenogastropoda incertae sedis,Gastropoda,Mollusca,accepted,758728,Cerithidea
+长江口数据2,纵肋织纹螺,Nassarius variciferus,Nassarius variciferus,Nassariidae,Neogastropoda,Gastropoda,Mollusca,accepted,560343,Nassarius
+长江口数据2,秀丽织纹螺,Nassarius festivus,Nassarius festivus,Nassariidae,Neogastropoda,Gastropoda,Mollusca,accepted,560198,Nassarius
+长江口数据2,焦河篮蛤,Potamocorbula amurensis,Potamocorbula amurensis,Corbulidae,Myida,Bivalvia,Mollusca,accepted,397175,Potamocorbula
+长江口数据2,厚壳贻贝,Mytilus coruscus,Mytilus coruscus,Mytilidae,Mytilida,Bivalvia,Mollusca,accepted,506159,Mytilus
+长江口数据2,河蚬,Corbicula fluminea,Corbicula,Corbiculidae,Venerida,Bivalvia,Mollusca,人工修正,105509,Corbicula
+长江口数据2,螠蛏,Sinonovacula constricta,Sinonovacula constricta,Pharidae,Adapedonta,Bivalvia,Mollusca,accepted,413600,Sinonovacula
+长江口数据2,中国绿螂,Glauconome chinensis,Glauconome chinensis,Glauconomidae,Venerida,Bivalvia,Mollusca,accepted,507448,Glauconome
+长江口数据2,彩虹明樱蛤,Moerella iridescens,Moerella iridescens,Tellinidae,Cardiida,Bivalvia,Mollusca,unaccepted,714907,Moerella
+长江口数据2,网纹纹藤壶,Balanus reticulatus,Balanus reticulatus,Balanidae,Balanomorpha,Thecostraca,Arthropoda,unaccepted,149686,Balanus
+长江口数据2,细长涟虫,Iphinoe tenera,Iphinoe tenera,Bodotriidae,Cumacea,Malacostraca,Arthropoda,accepted,181812,Iphinoe
+长江口数据2,卵圆涟虫,,,,,,,无学名对应,,
+长江口数据2,涟虫,Iphinoe sp.,Iphinoe,Bodotriidae,Cumacea,Malacostraca,Arthropoda,accepted,110391,Iphinoe
+长江口数据2,内海拟钩虾,Gammaropsis utinomii,Gammaropsis,Photidae,Amphipoda,Malacostraca,Arthropoda,accepted,101558,Gammaropsis
+长江口数据2,硬爪始根钩虾,Eohaustorius cheliferus,Eohaustorius cheliferus,Haustoriidae,Amphipoda,Malacostraca,Arthropoda,accepted,491516,Eohaustorius
+长江口数据2,尖叶大狐钩虾,Grandifoxus cuspis,Grandifoxus cuspis,Phoxocephalidae,Amphipoda,Malacostraca,Arthropoda,accepted,548984,Grandifoxus
+长江口数据2,日本大螯蜚,Crandidierella japonica,Grandidierella japonica,Aoridae,Amphipoda,Malacostraca,Arthropoda,accepted,238740,Grandidierella
+长江口数据2,日本旋卷蜾蠃蜚,Corophium volutator,Corophium volutator,Corophiidae,Amphipoda,Malacostraca,Arthropoda,accepted,102101,Corophium
+长江口数据2,中华蜾蠃蜚,Corophium sinensis,Corophium,Corophiidae,Amphipoda,Malacostraca,Arthropoda,accepted,101489,Corophium
+长江口数据2,安氏白虾,Exopalaemon annandalei,Exopalaemon,Palaemonidae,Decapoda,Malacostraca,Arthropoda,junior subjective synonym,205081,Exopalaemon
+长江口数据2,刺螯鼓虾,Alpheus hoplocheles,Alpheus hoplocheles,Alpheidae,Decapoda,Malacostraca,Arthropoda,accepted,514892,Alpheus
+长江口数据2,细指长臂虾,Palaemon tenuidactylus,Palaemon tenuidactylus,Palaemonidae,Decapoda,Malacostraca,Arthropoda,accepted,514467,Palaemon
+长江口数据2,日本沼虾,Macrobrachium nipponense,Macrobrachium nipponense,Palaemonidae,Decapoda,Malacostraca,Arthropoda,accepted,587405,Macrobrachium
+长江口数据2,无齿螳臂相手蟹,Chiromantes dehaani,Chiromantes dehaani,Sesarmidae,Decapoda,Malacostraca,Arthropoda,superseded combination,1264369,Chiromantes
+长江口数据2,天津厚蟹,Helice tientsinensis,Helice tientsinensis,Varunidae,Decapoda,Malacostraca,Arthropoda,accepted,444727,Helice
+长江口数据2,谭氏泥蟹,Ilyoplax deschampsi,Ilyoplax deschampsi,Dotillidae,Decapoda,Malacostraca,Arthropoda,accepted,444882,Ilyoplax
+长江口数据2,中华绒螯蟹,Eriocheir sinensis,Eriocheir sinensis,Varunidae,Decapoda,Malacostraca,Arthropoda,accepted,107451,Eriocheir
+长江口数据2,弧边招潮蟹,Ocypoda stimpsoniOrtmann,Ocypoda,Ocypodidae,Decapoda,Malacostraca,Arthropoda,misspelling - incorrect subsequent spelling,450192,Ocypoda
+长江口数据2,豆形拳蟹,Philyra pisum,Philyra pisum,Leucosiidae,Decapoda,Malacostraca,Arthropoda,superseded combination,441284,Philyra
+长江口数据2,雷伊著名团水虱,Gnorimosphaeroma rayi,Gnorimosphaeroma rayi,Sphaeromatidae,Isopoda,Malacostraca,Arthropoda,accepted,260468,Gnorimosphaeroma
+长江口数据2,企式外浪浮水虱,Excirolana chiltoni,Excirolana chiltoni,Cirolanidae,Isopoda,Malacostraca,Arthropoda,accepted,258416,Excirolana
+长江口数据2,罗司水虱,Rocinela sp,Rocinela spongicola,Aegidae,Isopoda,Malacostraca,Arthropoda,junior subjective synonym,1797627,Rocinela
+长江口数据2,鳞翅目昆虫,Lepidoptera larva,,,,,,,,
+长江口数据2,双翅目幼虫,Diptera larva,,,,,,,,
+长江口数据2,竿矛尾虾虎鱼,Luciogobius guttatu,Luciogobius guttatus,Oxudercidae,Gobiiformes,Teleostei,Chordata,accepted,281428,Luciogobius
+长江口数据2,红狼牙虾虎鱼,Odontamblyopus rubicundus,Odontamblyopus rubicundus,Oxudercidae,Gobiiformes,Teleostei,Chordata,accepted,281820,Odontamblyopus
+长江口数据2,半滑舌鳎,Cynoglossus semilaevis,Cynoglossus semilaevis,Cynoglossidae,Pleuronectiformes,Teleostei,Chordata,accepted,274225,Cynoglossus
+长江口数据2,香港细首纽虫,Cephalothrix hongkongiensis,Cephalothrix hongkongiensis,Cephalotrichidae,Archinemertea,Palaeonemertea,Nemertea,accepted,990436,Cephalothrix
+长江口数据2,血色缘纽虫,Cerebratulus sp.,Cerebratulus,Lineidae,Heteronemertea,Pilidiophora,Nemertea,accepted,122348,Cerebratulus
+长江口数据2,扁额细首纽虫,Procephalothrix simulus,Procephalothrix simulus,Cephalotrichidae,Archinemertea,Palaeonemertea,Nemertea,unaccepted,175372,Procephalothrix
+长江口数据2,单环刺螠,Urechis unicinctus,Urechis unicinctus,Urechidae,Echiuroidea,Polychaeta,Annelida,accepted,266877,Urechis
+长江口数据2,可口革囊星虫,,,,,,,无学名对应,,
+长江口数据2,黑龙江河篮蛤,,,,,,,无学名对应,,

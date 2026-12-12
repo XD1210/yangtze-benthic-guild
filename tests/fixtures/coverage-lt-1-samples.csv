@@ -1,0 +1,4 @@
+region,batch,station,habitat,sample,area_m2,taxon,count
+合成海区,演示批次,S1,潮滩,A1,0.0625,沉积类群,4
+合成海区,演示批次,S1,潮滩,A1,0.0625,悬浮类群,3
+合成海区,演示批次,S1,潮滩,A1,0.0625,未归类类群,3

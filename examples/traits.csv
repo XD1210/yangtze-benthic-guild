@@ -1,0 +1,4 @@
+taxon,weight_1,weight_2,weight_3,weight_4,weight_omnivore,weight_U,mobility_min,mobility_max,reworking_min,reworking_max,bivalve,algal_feeding_source,phylum,class
+示例刮食类群,0,0,0,1,0,0,,,,,0,,,
+示例碎屑类群,0,0,1,0,0,0,2,2,3,3,0,,,
+示例双壳类群,0,1,0,0,0,0,,,,,1,合成样例的虚构标记,Mollusca,Bivalvia

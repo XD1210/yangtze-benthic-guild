@@ -1,0 +1,72 @@
+﻿# 复算长江口数据1、瓦登海和长江口数据2
+
+在 `v0.43` 目录运行以下命令。Python 版本要求与模型相同。可用 `--output-dir` 指定本地输出目录。瓦登海和长江口数据2默认输出至 `local/reproduction/`。
+
+## 长江口数据1 2019 年实测示例
+
+2019 年 5 月和 10 月调查均覆盖 S1–S3 的光滩与植被区，每个站位—生境有 4 个样方。春秋共 12 个单元、48 个样方、1,187 个体，其中 1,175 个体可配对称重（99.0%）。2024 年有 74 个样方，春秋站位有所不同，春季 B2 无可用称重。2023 年现有资料为 11 月单批调查。
+
+```powershell
+python reproduce/build_changjiang1.py --year 2019 `
+  --archive-2019 "../数据参考/2019 长江口数据1调查样品数据.zip" `
+  --observations "../长江口大型底栖动物摄食分工_第一版.xlsx" `
+  --feeding "../长江口底栖摄食诊断_MacroTraits双口径.xlsx" `
+  --bpc "../outputs/bioturbation-20261208/长江口底栖活动性_沉积物搬运与生物量.xlsx"
+```
+
+脚本用「样方台账」和「正计数明细」核对样方及个体数，用「站位批次功能」核对单元总数与面积，再按批次、站位、生境、样方和类群接入「称重配对」。2019 年逐样方与原表核对，补入旧整理表遗漏的 19 个昆虫幼虫，继续归入未知摄食组。16 个可核对称重栏类群名，3 个因称重栏缺类群名，质量留空。春季 S2 光滩的 `光5右` 对应称重栏 `光5`。春季 S3 植被区原表区分「沙蚕1」和「沙蚕2」，沿用整理表的「沙蚕」标签并保留合计。脚本也支持 `--year 2023` 和 `--year 2024`，这两年使用核验后的整理表。
+
+摄食采用工作区「证据调整组权重」，其中谭氏泥蟹按沉积食。M/R 采用工作区已有评分，缺值保留。长江口数据1复算使用默认摄食判据、双壳规则与学名对照，摄食先验保持关闭。输出的 `samples.csv`、`traits.csv`、`result.csv`、`guild-audit.csv` 与 `unresolved.csv` 默认保存在 `local/changjiang1-2019/`。示例目录随附的是单元汇总结果，调查工作簿和逐样方数据在本地读取和生成。[12 个单元的预期结果](../examples/changjiang1-2019-expected.csv)
+
+| 复算结果 | 2019 春秋 | 2024 春秋 |
+|---|---:|---:|
+| 单元数／样方数 | 12／48 | 10／74 |
+| 可配对称重个体 | 1,175/1,187（99.0%） | 1,210/1,432（84.5%） |
+| 个体数口径为碎屑利用型 | 9 | 7 |
+| 质量口径为碎屑利用型 | 4 | 4 |
+| 两套标签相同（含两者皆待判） | 7/12 | 4/9 可比较单元 |
+| M/R 性状覆盖率中位数 | 28.6% | 26.8% |
+| 兼具底床再搬运潜力 | 4 | 1 |
+
+2019 年 10 月 S2 光滩的碎屑组占个体数 71.3%，捕食／食腐组占已配对质量 83.0%，适合演示两套口径产生不同判定的情况。2019 年只有 5/32 个类群有 M/R 评分，报告的 4 个高潜力单元都以谭氏泥蟹为部分 BPc 首位贡献类群。将该蟹的摄食编码单独改为杂食，个体数和质量标签分别有 8 个和 5 个单元改判。展示摄食结果时应注明采用的性状编码。
+
+## 瓦登海 54 个单元
+
+```powershell
+python reproduce/build_inputs.py wadden
+```
+
+脚本校验随附原表，生成 `wadden-samples.csv`，读取随附性状表，再运行 `src/diagnose.py`，得到 `wadden-result.csv`。原表、性状表出处和校验值见[数据说明](../data/README.md)。
+
+原表 `island` 映射到 `region`，年份与 `season` 拼为 `batch`，`transect` 和 `station` 拼为站位。`measurementID` 为样芯编号，`scientific_name` 为类群名。`abundance` 为个体数，`biomass_g` 是记录所含个体的湿重总量。每个样芯用 0.0078 m²，同一样芯内同类群的分行合计。已知湿重的上下界相等，缺测湿重保持为空。有一条 Spiekeroog 春季的 *Manayunkia aestuarina* 按样芯编号 `Sp_TC_IV_spr_87` 从 C–II 归到 C–IV。复算应得到 162 个样芯、1,810 条长表记录、32,252 个体和 54 个站位—季节单元。
+
+## 长江口数据2 72 个单元
+
+长江口数据2数据由有权使用工作簿的人员在本地提供。支持两种输入方式，任选一种。
+
+如果已把站表导出为 UTF-8 CSV，可以使用纯标准库运行。准备四批站表，批次日期为 `20221125`、`20230401`、`20230715`、`20230928`，每批包含 `D2-A`、`D2-B`、`D2-C`、`D2-D`、`D2-E`、`D2-F` 六个站。用 `批次-站位.csv` 命名文件，如 `20221125-D2-E.csv`。保留原站表位置，第一行 **B–M** 列为 12 个样方的编号，第 2–63 行 **A** 列为类群名，**B–M** 列为逐样方个体数，**S–AD** 列为按同样顺序记录的质量（克）。由左至右每四列对应低、中、高潮位，各样方面积 0.0625 m²。空样方保留为 0 个体，`<x` 转为质量区间 `[0, x]`，缺测和记录为零的质量留空。
+
+```powershell
+python reproduce/build_inputs.py changjiang2 --changjiang2-exports local/changjiang2-stations --changjiang2-traits data/changjiang2-traits.csv
+```
+
+若已安装 `xlrd`，也可读原始 `.xls` 调查压缩包。压缩包中四个调查工作簿的文件名以 `2022.11.25`、`2023.04.01`、`2023.07.15`、`2023.09.28` 开头。已有 `xlrd` 安装在独立目录时可加 `--xls-library 路径`。核心模型、瓦登海路径、长江口数据2 CSV 路径均无需 `xlrd`。
+
+可用符合[模型输入格式](../docs/methods.md)的 `--changjiang2-traits`，也可提供两份原始性状来源，由脚本生成模型性状表。
+
+| 选项 | 本地来源与字段 |
+| --- | --- |
+| `--changjiang2-feeding` | `长江口底栖摄食诊断_MacroTraits双口径.xlsx` 的 `AphiaID与编码对照`，或该页单独导出的 UTF-8 CSV。使用 A 列的类群名和 P 列的证据调整组权重。 |
+| `--changjiang2-bpc` | `长江口底栖活动性_沉积物搬运与生物量.xlsx` 的 `类群性状及证据`，或该页单独导出的 UTF-8 CSV。使用 B 列的类群名和 P–S 列的 M 下界、M 上界、R 下界、R 上界。 |
+
+由工作簿生成性状表时，启用 8 个摄食类群的复核口径。加 `--changjiang2-baseline` 可复算旧摄食权重。加 `--changjiang2-mr-scenario` 可为缺失 M/R 的类群采用带出处的参照分。也可直接用 `data/changjiang2-traits-mr-scenario.csv` 试算。工作簿路径会补采 MacroTraits 原库参考编号，单页 CSV 只提供该页已有的证据字段。
+
+谭氏泥蟹延用 100% 杂食情景，拟沼螺延用 M2R1。样方导出保留原始类群名，模型读取 `config/aliases.json` 应用历史归并口径。复算应得到 288 个样方、850 条长表记录、3,605 个体和 72 个潮位带单元。输出文件为 `changjiang2-samples.csv`、`changjiang2-result.csv`，从两份性状来源转换时还会生成 `changjiang2-traits.csv`。
+
+## 一条命令运行历史长江口数据2和瓦登海验证
+
+```powershell
+python reproduce/build_inputs.py both --changjiang2-archive local/changjiang2-source.zip --changjiang2-feeding local/changjiang2-feeding.xlsx --changjiang2-bpc local/changjiang2-bpc.xlsx
+```
+
+也可把上面的长江口数据2参数换成 CSV 方案的 `--changjiang2-exports` 和 `--changjiang2-traits`。两套调查都采用随版本发布的默认规则与别名配置，运行结束时分别核对 54 和 72 个输出单元。
