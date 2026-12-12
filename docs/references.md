@@ -2,10 +2,6 @@
 
 整理自模型工作区的文献索引。以下入口用于追溯性状、判据和过程解释。
 
-## 毕业论文与分区
-
-- **01 Huang 2025 长江口潮间带硕士论文**。黄一洲（2025）。长江口潮间带与新生湿地大型底栖动物生态学研究（题名按项目口径简化）。华东师范大学硕士学位论文。
-
 ## 性状库与摄食分组
 
 - **02 MacroTraits 2026 全球底栖性状库**。MacroTraits: a global trait data and information system for marine benthic ecology。 [10.5194/essd-18-8497-2026](https://doi.org/10.5194/essd-18-8497-2026)
