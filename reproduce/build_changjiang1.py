@@ -12,13 +12,13 @@ from pathlib import Path
 from zipfile import BadZipFile, ZipFile
 
 from build_inputs import (
-    DATA,
     CHANGJIANG2_BIVALVES,
+    DATA,
     ROOT,
     SAMPLE_FIELDS,
     TRAIT_FIELDS,
-    count,
     changjiang2_trait_rows,
+    count,
     named_workbook_rows,
     workbook_rows,
     write_table,
