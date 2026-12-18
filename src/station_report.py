@@ -1,7 +1,7 @@
 """Offline station synthesis. All calculations use validated model inputs."""
 import csv
-import json
 import itertools
+import json
 import math
 import re
 from collections import Counter, defaultdict
@@ -35,10 +35,10 @@ def index(units, mass, weight):
     within = sum(t * entropy([x / sum(row) for x in row]) for t, row in zip(valid, parts) if t) / total
     n = sum(x > 0 for x in p)
     effective = math.exp(h)
-    return dict(score=round(max(0, effective - 1) * 25, 2), rich=n, even=round(effective / n, 4),
-                effective=round(effective, 4), beta=round(math.exp(h - within), 4),
-                coverage=round(total / sum(weights), 4), valid=sum(t > 0 for t in valid),
-                shares=[round(x, 6) for x in p])
+    return {"score": round(max(0, effective - 1) * 25, 2), "rich": n, "even": round(effective / n, 4),
+            "effective": round(effective, 4), "beta": round(math.exp(h - within), 4),
+            "coverage": round(total / sum(weights), 4), "valid": sum(t > 0 for t in valid),
+            "shares": [round(x, 6) for x in p]}
 
 
 def paired_p(deltas):
@@ -57,8 +57,8 @@ def compare(blocks, order):
     tests = {}
     for i, j in itertools.combinations(order, 2):
         delta = [b[i] - b[j] for b in blocks]
-        tests[i, j] = dict(win=sum(x > 1e-12 for x in delta), loss=sum(x < -1e-12 for x in delta),
-                           raw=paired_p(delta))
+        tests[i, j] = {"win": sum(x > 1e-12 for x in delta),
+                       "loss": sum(x < -1e-12 for x in delta), "raw": paired_p(delta)}
     if any(t["raw"] is None for t in tests.values()):
         return {}
     previous = 0
@@ -102,11 +102,12 @@ def review(model, row, blocks, traits, rules, mass, level, name):
         amounts.update(block)
     sc = model.assess_feeding(amounts, traits, rules, row["algal_food_source"])
     label = row["classification_mass" if mass else "classification"] or "无配对质量"
-    result = dict(区域=row["region"], 日期=row["batch"], 站位=row["station"], 层级=level, 单元=name,
-                  口径=mode, 样方数=len(blocks), 总个体=row["total_count"], 配对克数=row["grams"],
-                  缺称重个体=row["missing"], 原判定=label, 补充判读=label, 说明="", 归类覆盖=sc.coverage,
-                  编码敏感="；".join(sc.changes), 首位="＋".join(model.GROUPS[g] for g in sc.first),
-                  检验="")
+    result = {"区域": row["region"], "日期": row["batch"], "站位": row["station"], "层级": level,
+              "单元": name, "口径": mode, "样方数": len(blocks), "总个体": row["total_count"],
+              "配对克数": row["grams"], "缺称重个体": row["missing"], "原判定": label,
+              "补充判读": label, "说明": "", "归类覆盖": sc.coverage,
+              "编码敏感": "；".join(sc.changes),
+              "首位": "＋".join(model.GROUPS[g] for g in sc.first), "检验": ""}
     shares = {g: row[("mass_" if mass else "") + "share_" + g] for g in model.GROUPS}
     result.update({model.GROUPS[g]: x for g, x in shares.items()})
     tests = {}
@@ -180,8 +181,9 @@ def summarize(key, level, units, pooled, mass, weight, reviews):
 CHECK = "核名或复核鉴定"
 SEARCH = "补查食性文献"
 SPLIT = ("鉴定待核占比", "食性待查占比")
-RANK_FIELDS = ("区域 日期 站位 口径 排名 原名 学名 推断原因 优先工作 证据层级 贡献量 单位 "
-               "整站总量 间接推断总量 占整站 占间接推断 样点分布 样方分布 模型实际权重 参考对象 来源").split()
+RANK_FIELDS = ["区域", "日期", "站位", "口径", "排名", "原名", "学名", "推断原因", "优先工作",
+               "证据层级", "贡献量", "单位", "整站总量", "间接推断总量", "占整站", "占间接推断",
+               "样点分布", "样方分布", "模型实际权重", "参考对象", "来源"]
 
 
 def priority(scientific, source):
@@ -255,17 +257,19 @@ def build(model, args, samples, counts, masses, points, traits, rules, rows, obs
                          "Insecta": "昆虫类", "Teleostei": "硬骨鱼类", "Malacostraca": "软甲类",
                          "Clitellata": "环带类", "Palaeonemertea": "纽虫类", "Pilidiophora": "纽虫类",
                          "Thecostraca": "鞘甲类"}.get(klass, klass)
-                meta = dict(原名=name, 分类大类=broad, 候选科=ref.get("candidate_family", ""),
-                            间接推断="是" if source in model.INFERRED else "",
-                             学名=info.scientific_name, 纲=info.taxon_class, 科=info.family, 属=info.genus,
-                            原编码=describe(original.get(name, {})) or "无同名行", 当前编码=describe(weights),
-                            模型实际权重=describe(actual), 依据=source, 证据层级=ref.get("rank", "种" if record else "未核"),
-                            参考对象=ref.get("ref") or (info.scientific_name if record else t.get("摄食参照名", "")),
-                            摄食方式=ref.get("mode") or record.get("mode", ""),
-                            建议组=describe(ref["weights"]) if ref.get("weights") else model.GROUPS.get(proposed, ""), 备注=ref.get("note") or record.get("note", ""),
-                            来源=ref.get("url") or record.get("source") or t.get("摄食来源", ""),
-                            原库参考编号=t.get("摄食原库参考编号", ""), 原表来源=t.get("摄食来源", ""),
-                            原表说明=t.get("摄食说明", ""))
+                meta = {"原名": name, "分类大类": broad, "候选科": ref.get("candidate_family", ""),
+                        "间接推断": "是" if source in model.INFERRED else "",
+                        "学名": info.scientific_name, "纲": info.taxon_class, "科": info.family,
+                        "属": info.genus, "原编码": describe(original.get(name, {})) or "无同名行",
+                        "当前编码": describe(weights), "模型实际权重": describe(actual), "依据": source,
+                        "证据层级": ref.get("rank", "种" if record else "未核"),
+                        "参考对象": ref.get("ref") or (info.scientific_name if record else t.get("摄食参照名", "")),
+                        "摄食方式": ref.get("mode") or record.get("mode", ""),
+                        "建议组": describe(ref["weights"]) if ref.get("weights") else model.GROUPS.get(proposed, ""),
+                        "备注": ref.get("note") or record.get("note", ""),
+                        "来源": ref.get("url") or record.get("source") or t.get("摄食来源", ""),
+                        "原库参考编号": t.get("摄食原库参考编号", ""), "原表来源": t.get("摄食来源", ""),
+                        "原表说明": t.get("摄食说明", "")}
                 action, reason = priority(info.scientific_name, source) if source in model.INFERRED else ("", "")
                 meta.update(推断原因=reason, 优先工作=action)
                 if action:
@@ -334,13 +338,17 @@ def build(model, args, samples, counts, masses, points, traits, rules, rows, obs
     save(out / "contributions.csv", contributions, RANK_FIELDS)
     save(out / "review.csv", reviews)
     save(out / "index.csv", indices)
-    fields = "原名 分类大类 候选科 间接推断 学名 纲 科 属 原编码 当前编码 模型实际权重 依据 证据层级 参考对象 摄食方式 建议组 备注 来源 原库参考编号 原表来源 原表说明 推断原因 优先工作".split()
-    save(out / "encoding.csv", audit, "区域 日期 站位 样点 个体数 缺称重".split() + fields)
+    fields = ["原名", "分类大类", "候选科", "间接推断", "学名", "纲", "科", "属", "原编码",
+              "当前编码", "模型实际权重", "依据", "证据层级", "参考对象", "摄食方式", "建议组",
+              "备注", "来源", "原库参考编号", "原表来源", "原表说明", "推断原因", "优先工作"]
+    save(out / "encoding.csv", audit, ["区域", "日期", "站位", "样点", "个体数", "缺称重"] + fields)
     save(out / "evidence.csv", [catalogue[k] for k in sorted(catalogue)], fields)
     template = Path(__file__).with_name("report.html").read_text("utf-8-sig")
-    fields = "区域 日期 站位 层级 单元 口径 标注 主因 归类覆盖 未归类 领先第2位_百分点 首位 编码敏感 补充判读 说明 检验 样方数".split()
-    payload = dict(contributions=[{k: v for k, v in c.items() if k != "来源"} for c in contributions], rows=indices, notes=[{f: r[f] for f in fields} for r in reviews if r["标注"]],
-                   coverage=rules["compound_coverage"], gap=rules["dominant_gap"])
+    fields = ["区域", "日期", "站位", "层级", "单元", "口径", "标注", "主因", "归类覆盖", "未归类",
+              "领先第2位_百分点", "首位", "编码敏感", "补充判读", "说明", "检验", "样方数"]
+    payload = {"contributions": [{k: v for k, v in c.items() if k != "来源"} for c in contributions],
+               "rows": indices, "notes": [{f: r[f] for f in fields} for r in reviews if r["标注"]],
+               "coverage": rules["compound_coverage"], "gap": rules["dominant_gap"]}
     data = json.dumps(payload, ensure_ascii=False, allow_nan=False).replace("<", "\\u003c")
     (out / "index.html").write_text(template.replace("/*DATA*/", data).replace("<!--MODE-->", {
         "literature": "文献优先 · 含间接推断", "species": "仅种级修正", "input": "未应用参考表修正"

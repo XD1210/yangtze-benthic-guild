@@ -649,9 +649,9 @@ def apply_references(references, observations, traits, sources, rules, mode, ord
             if code not in TYPES or not scenario.strip():
                 raise ValueError(f"{name}: 备选摄食方式无效")
             rules["feeding_scenarios"].setdefault(scenario, {})[name] = {code: 1.0}
-        if not current[3] and all(current[0].get(g, 0) == weights.get(g, 0) for g in GROUPS):
-            if sources[name] in {"measured", "species_evidence"}:
-                continue
+        if (not current[3] and all(current[0].get(g, 0) == weights.get(g, 0) for g in GROUPS)
+                and sources[name] in {"measured", "species_evidence"}):
+            continue
         if rank != "种" and current[0] != weights:
             rollback[name] = current[0]
         traits[name] = (weights, *current[1:])

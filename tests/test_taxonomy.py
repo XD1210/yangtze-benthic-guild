@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 import io
 import json
 import subprocess
@@ -109,7 +109,7 @@ class TaxonomyTests(unittest.TestCase):
                                           "R,B,S,H,1,1,Example taxon,2,Fam\n", "utf8")
             (out/"traits.csv").write_text("taxon,weight_1,weight_2,weight_3,weight_4,weight_5,weight_U,摄食原库参考编号\n"
                                            "Example taxon,0,0,0,0,0,1,123\n", "utf8")
-            ref = {"Example taxon": dict(family="Fam", rank="科", group="2", url="https://example.org")}
+            ref = {"Example taxon": {"family": "Fam", "rank": "科", "group": "2", "url": "https://example.org"}}
             (out/"ref.json").write_text(json.dumps(ref), "utf8")
             cmd = [sys.executable, ROOT/"src/diagnose.py", "--samples", out/"input.csv", "--traits", out/"traits.csv",
                    "--output", out/"out.csv", "--report-dir", out, "--references", out/"ref.json"]
@@ -133,7 +133,7 @@ class TaxonomyTests(unittest.TestCase):
         for mode in ("literature", "species", "input"):
             traits = {"a": ({"1": 1}, None, None, False, ""), "d": ({"3": 1}, None, None, False, "")}
             traits["e"] = traits["d"]
-            sources = dict(a="assumed", b="unknown", c="unknown", d="measured", e="measured")
+            sources = {"a": "assumed", "b": "unknown", "c": "unknown", "d": "measured", "e": "measured"}
             model.apply_references(refs, obs, traits, sources, rules, mode, {})
             self.assertEqual(traits["a"][0], {"1": 1} if mode == "input" else {"5": 1})
             self.assertEqual("b" in traits, mode == "literature")
