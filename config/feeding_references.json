@@ -1,0 +1,2667 @@
+{
+  "Acetes chinensis": {
+    "family": "Sergestidae",
+    "mode": "季节性杂食",
+    "note": "比较研究援引 Xiao 与 Greenwood 1993，季节差异需复核。",
+    "rank": "种",
+    "ref": "Acetes chinensis",
+    "url": "https://zoolstud.sinica.edu.tw/Journals/50.6/725.pdf#page=10",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Acteon sieboldii": {
+    "family": "Acteonidae",
+    "mode": "捕食多毛类",
+    "note": "综述记录本科以多毛类为主。",
+    "rank": "科",
+    "ref": "Acteonidae",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC554092/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Alpheus hoplocheles": {
+    "family": "Alpheidae",
+    "mode": "兼食碎屑和小型甲壳类",
+    "note": "同属鼓虾胃含物参照，不外推确切比例。",
+    "rank": "属",
+    "ref": "Alpheus heterochaelis",
+    "url": "https://research.nhm.org/pdfs/11393/11393-002.pdf#page=35",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Alpheus japonicus": {
+    "family": "Alpheidae",
+    "mode": "兼食碎屑和小型甲壳类",
+    "note": "同属鼓虾胃含物参照，不外推确切比例。",
+    "rank": "属",
+    "ref": "Alpheus heterochaelis",
+    "url": "https://research.nhm.org/pdfs/11393/11393-002.pdf#page=35",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Amphibalanus reticulatus": {
+    "family": "Balanidae",
+    "mode": "滤食",
+    "note": "英国非本地物种资料表第2页载明滤食，支持归为悬浮食。",
+    "rank": "种",
+    "ref": "Amphibalanus reticulatus",
+    "url": "https://www.nonnativespecies.org/assets/FINAL_ReticulatedBarnacle-1.pdf#page=2",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Amphibolidae": {
+    "family": "Amphibolidae",
+    "mode": "刮食",
+    "note": "Peng 等表 1 列出的同科种，未验证目标类群的摄食比例。",
+    "rank": "科",
+    "ref": "Salinator fragilis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Anadara kagoshimensis": {
+    "family": "Arcidae",
+    "mode": "主动悬浮滤食",
+    "note": "食性依据仅用于功能分组，非当地食谱实测。",
+    "rank": "种",
+    "ref": "Anadara kagoshimensis",
+    "url": "https://aquanisresearch.com/aquanis/species/view/id/1209",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Arcuatula senhousia": {
+    "family": "Mytilidae",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1 使用 Musculus senhousei。",
+    "rank": "种",
+    "ref": "Arcuatula senhousia",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Asellus": {
+    "family": "Asellidae",
+    "mode": "腐叶碎屑食",
+    "note": "同属种实验饲料记录，不代表自然摄食比例。",
+    "rank": "属",
+    "ref": "Asellus aquaticus",
+    "url": "https://nectar.northampton.ac.uk/id/eprint/12512/1/Responses_to_Lead_in_the_Freshwater_Isopods_Asellus_Aquaticus_and_A._Meridianus_Millman_A_E_1984_10352460_web.pdf#page=39",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Ashtoret lunaris": {
+    "family": "Matutidae",
+    "mode": "捕食底栖动物",
+    "note": "按同科摄食记录类推，未核实本地食谱。",
+    "rank": "科",
+    "ref": "Matuta victor",
+    "url": "https://www.surg.org.au/species/matuta-victor-fabricius-1781/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Assiminea": {
+    "alternatives": {
+      "拟沼螺属级记录按植食": "4",
+      "拟沼螺属级记录按碎屑食": "3"
+    },
+    "family": "Assimineidae",
+    "mode": "植食／刮食或表层碎屑食",
+    "note": "吕巍巍等横沙东滩表列植食。汪茂秋等表1列为表层碎屑食 https://www.jorae.cn/CN/figure/152388 。两种假设等权，不是实测食谱。仅鉴定到属，不能据此定种。",
+    "rank": "属",
+    "ref": "Assiminea sp.（长江口属级记录）",
+    "url": "https://files.sciengine.com/pdfs/1000-0933/1918AFDF3F5345FB9D733C515CBAB35D.pdf#page=6",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Assiminea grayana": {
+    "alternatives": {
+      "堇拟沼螺按悬浮食": "2",
+      "堇拟沼螺按植食": "4",
+      "堇拟沼螺按碎屑食": "3"
+    },
+    "family": "Assimineidae",
+    "mode": "表层碎屑食或刮食",
+    "note": "汪茂秋等表1按旧名列为表层碎屑食。MacroTraits 7832 和同种微藻食物资料支持刮食。等权试分，非实测。异名核对 https://doi.org/10.11865/zs.2026304 。Peng 等表1另列悬浮食 https://doi.org/10.1111/ddi.13302 ，作为敏感性对照。",
+    "rank": "种",
+    "ref": "Assiminea grayana（异名 A. violacea）",
+    "url": "https://www.jorae.cn/CN/figure/152388",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Assiminea lutea": {
+    "family": "Assimineidae",
+    "mode": "利用微藻",
+    "note": "同属盐沼螺稳定同位素研究，沉积物中的微藻为重要食源。",
+    "rank": "属",
+    "ref": "Assiminea japonica",
+    "url": "https://www.int-res.com/articles/meps/223/m223p167.pdf",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Branchiura sowerbyi": {
+    "family": "Naididae",
+    "mode": "沉积食",
+    "note": "美国地质调查局记录其潜入沉积物摄食。",
+    "rank": "种",
+    "ref": "Branchiura sowerbyi",
+    "url": "https://nas.er.usgs.gov/queries/greatlakes/FactSheet.aspx?HUCNumber=DHuron&Potential=N&Species_ID=1151&Type=0",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Bullacta caurina": {
+    "family": "Haminoeidae",
+    "mode": "表层沉积食",
+    "note": "Peng 等表 1 使用旧名 Bullacta exarata，异名关系见 WoRMS AphiaID 1340048。",
+    "rank": "种",
+    "ref": "Bullacta caurina",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Camptandrium sexdentatum": {
+    "family": "Camptandriidae",
+    "mode": "摄取沉积物有机质",
+    "note": "同科会议摘要，科内另有滤食策略。",
+    "rank": "科",
+    "ref": "Opusia indica",
+    "url": "https://zsp.com.pk/PRO2016.pdf#page=155",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Capitella capitata": {
+    "family": "Capitellidae",
+    "mode": "表层沉积食",
+    "note": "波兰海洋研究所物种档案，未验证本地种群。",
+    "rank": "种",
+    "ref": "Capitella capitata",
+    "url": "https://www.iopan.gda.pl/projects/Polychaeta/list/CapCap.html",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Carabidae": {
+    "family": "Carabidae",
+    "label": "虎甲科幼虫",
+    "mode": "捕食",
+    "note": "虎甲幼虫捕猎昆虫。新体系多列为步甲科虎甲亚科。",
+    "rank": "科",
+    "ref": "Cicindelidae",
+    "url": "https://extensionentomology.tamu.edu/wp-content/uploads/2025/03/field-guide-to-predators-parasites-and-pathogensf-cotton-recognizing-the-good-bugs-in-cotton-compressed.pdf#page=38",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Caridina gracilipes": {
+    "family": "Atyidae",
+    "mode": "摄食藻类和底部碎屑",
+    "note": "按名录现接受种名匹配。 多方式等权试分，非实测比例。",
+    "rank": "种",
+    "ref": "Caridina gracilipes",
+    "url": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Caridina-gracilipes.pdf#page=4",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Cephalothrix simula": {
+    "family": "Cephalotrichidae",
+    "mode": "捕食",
+    "note": "物种资料提示捕食多毛类的可能，具体猎物未证实。",
+    "rank": "种",
+    "ref": "Cephalothrix simula",
+    "url": "https://www.vliz.be/niet-inheemse-soorten/en/cephalothrix-simula",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Ceratopogonidae": {
+    "family": "Ceratopogonidae",
+    "label": "蠓科幼虫",
+    "mode": "捕食、收集碎屑及刮食",
+    "note": "澳大利亚淡水幼虫科级资料，按可选策略作敏感性试算。 多方式等权试分，非实测比例。",
+    "rank": "科",
+    "ref": "Ceratopogonidae 幼虫",
+    "url": "https://www.mdfrc.org.au/bugguide/display.asp?Order=7&class=17&couplet=0&family=253&subclass=&type=5",
+    "weights": {
+      "1": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333
+    }
+  },
+  "Cerebratulus": {
+    "family": "Lineidae",
+    "mode": "捕食",
+    "note": "同属种捕食软壳蛤，输入只匹配至属，须核对学名。",
+    "rank": "属",
+    "ref": "Cerebratulus lacteus",
+    "url": "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/docs/MaineShellfishHandbook-AccessibleVersion.pdf#page=61",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Cerithidea sinensis": {
+    "family": "Potamididae",
+    "mode": "刮食",
+    "note": "Peng 等表 1 列为刮食者。功能组赋值不等于食谱比例。",
+    "rank": "种",
+    "ref": "Cerithidea sinensis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Cerithideopsis largillierti": {
+    "family": "Potamididae",
+    "mode": "沉积食或刮食",
+    "note": "Peng 等表 1 列为刮食，与原表沉积食有分歧。原表依据 https://doi.org/10.1007/s10021-013-9743-3 所列方式等权试分，不代表实测比例。",
+    "rank": "种",
+    "ref": "Cerithideopsis largillierti",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Charybdis (Gonioneptunus) bimaculata": {
+    "family": "Portunidae",
+    "mode": "摄食小型底栖动物",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Charybdis bimaculata",
+    "url": "https://www.jstage.jst.go.jp/browse/benthos/57/0/_contents/-char/en",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Chiromantes haematocheir": {
+    "family": "Sesarmidae",
+    "mode": "植物与植物碎屑",
+    "note": "日本成蟹研究以植物及其碎屑为主要食物。 所列方式等权试分，不代表实测比例。",
+    "rank": "种",
+    "ref": "Chiromantes haematocheir",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30948188/",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Chironomidae": {
+    "family": "Chironomidae",
+    "mode": "收集、刮食、滤食及捕食",
+    "note": "科内食性分化，幼虫常见收集食；按收集食近似归入沉积食。",
+    "rank": "科",
+    "ref": "Chironomidae",
+    "url": "https://midge.cfans.umn.edu/sites/midge.cfans.umn.edu/files/files/13diptera.pdf#page=19",
+    "weights": {
+      "3": 1
+    }
+  },
+  "Chongxidotea annandalei": {
+    "family": "Holognathidae",
+    "mode": "杂食候选",
+    "note": "仅同亚目水虱类比，差异很大，低置信。",
+    "rank": "亚目",
+    "ref": "Valvifera / Idotea",
+    "url": "https://isopods.nhm.org/pdfs/2394/2394-004.pdf#page=15",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Corbicula fluminea": {
+    "family": "Cyrenidae",
+    "mode": "悬浮食兼沉积食",
+    "note": "种级资料支持悬浮食与沉积食并存。 所列方式等权试分，不代表实测比例。",
+    "rank": "种",
+    "ref": "Corbicula fluminea",
+    "url": "https://doi.org/10.1007/s004420050806",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Corbicula largillierti": {
+    "family": "Cyrenidae",
+    "mode": "滤食",
+    "note": "清滤率测定支持滤食能力，不能排除其他摄食途径。",
+    "rank": "种",
+    "ref": "Corbicula largillierti",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33396123/",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Corixidae": {
+    "family": "Corixidae",
+    "mode": "藻食及碎屑食",
+    "note": "按科内常见水生植物和碎屑利用方式推定。 多方式等权试分，非实测比例。",
+    "rank": "科",
+    "ref": "Corixidae",
+    "url": "https://canalrivertrust.org.uk/things-to-do/canal-and-river-wildlife/a-spotters-guide-to-waterway-wildlife/water-boatman",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Corophium volutator": {
+    "family": "Corophiidae",
+    "mode": "悬浮食与沉积食",
+    "note": "按输入解析学名查证，另见 MacroTraits 3640、4853。切换能力不等同固定比例。 多方式等权，非实测比例。",
+    "rank": "种",
+    "ref": "Corophium volutator",
+    "url": "https://www.int-res.com/articles/meps2006/322/m322p213.pdf#page=1",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Cylichna biplicata": {
+    "family": "Cylichnidae",
+    "mode": "捕食有孔虫等小型生物",
+    "note": "同属资料对食性的推测，置信度低。",
+    "rank": "属",
+    "ref": "Cylichna cylindracea",
+    "url": "https://opistobranquis.info/en/guia/cephalaspidea/cylichnoidea/cylichna-cylindracea/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Cylichnatys angusta": {
+    "family": "Haminoeidae",
+    "mode": "摄食硅藻和绿藻",
+    "note": "参考科级综述，不能排除其他食源。",
+    "rank": "科",
+    "ref": "Haminoeidae",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/diet-and-feeding-biology-of-haminoea-orbygniana-mollusca-gastropoda-cephalaspidea/43A55626E67E9BC29DA709A163682F4B",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Deiratonotus cristatus": {
+    "family": "Camptandriidae",
+    "mode": "摄取沉积物有机质",
+    "note": "同科会议摘要，科内另有滤食策略。",
+    "rank": "科",
+    "ref": "Opusia indica",
+    "url": "https://zsp.com.pk/PRO2016.pdf#page=155",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Diadumene lineata": {
+    "family": "Diadumenidae",
+    "mode": "捕食",
+    "note": "用触手将猎物送入口部吞食。",
+    "rank": "种",
+    "ref": "Diadumene lineata",
+    "url": "https://data.bishopmuseum.org/HBS/invertguide/species/diadumene_lineata.htm",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Diogenes deflectomanus": {
+    "family": "Diogenidae",
+    "mode": "食腐与碎屑食，兼滤食",
+    "note": "同属种的主要方式等权编码，滤食为辅助。 多方式等权试分，非实测比例。",
+    "rank": "属",
+    "ref": "Diogenes brevirostris",
+    "url": "https://nopr.niscpr.res.in/bitstream/123456789/39112/1/IJMS%2010%284%29%20357-362.pdf#page=1",
+    "weights": {
+      "1": 0.5,
+      "3": 0.5
+    }
+  },
+  "Diogenes paracristimanus": {
+    "family": "Diogenidae",
+    "mode": "食腐与碎屑食，兼滤食",
+    "note": "同属种的主要方式等权编码，滤食为辅助。 多方式等权试分，非实测比例。",
+    "rank": "属",
+    "ref": "Diogenes brevirostris",
+    "url": "https://nopr.niscpr.res.in/bitstream/123456789/39112/1/IJMS%2010%284%29%20357-362.pdf#page=1",
+    "weights": {
+      "1": 0.5,
+      "3": 0.5
+    }
+  },
+  "Diopatra sugokai": {
+    "family": "Onuphidae",
+    "mode": "杂食",
+    "note": "依据属级食物网综述。",
+    "rank": "属",
+    "ref": "Diopatra",
+    "url": "https://www.mdpi.com/2079-7737/11/10/1485",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Diptera": {
+    "family": "",
+    "label": "双翅目幼虫",
+    "mode": "收集、捕食或撕食等",
+    "note": "目内各科差异大，缺少科级鉴定，原碎屑食为假设。 沿用沉积食假设，低置信。",
+    "rank": "目",
+    "ref": "Diptera",
+    "url": "https://midge.cfans.umn.edu/sites/midge.cfans.umn.edu/files/files/13diptera.pdf",
+    "weights": {
+      "3": 1
+    }
+  },
+  "Donacia frontalis": {
+    "family": "Chrysomelidae",
+    "mode": "植食",
+    "note": "同属种多以湿地植物为食。",
+    "rank": "属",
+    "ref": "Donacia",
+    "url": "https://aquaticpath.phhp.ufl.edu/waterbiology/handouts2011/insects_feeding_on_plants.pdf#page=167",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Dytiscidae": {
+    "family": "Dytiscidae",
+    "label": "龙虱幼虫",
+    "mode": "捕食",
+    "note": "幼虫以颚吸取猎物体液。",
+    "rank": "科",
+    "ref": "Dytiscidae",
+    "url": "https://www.canbr.gov.au/cpbr/WfHC/Dytiscidae/index.html",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Echiura": {
+    "broad": "螠虫类",
+    "family": "",
+    "mode": "多为沉积食，也有其他方式",
+    "note": "按原名录纲级归类。长吻者多沉积食，Urechis 属例外。 仅作低置信推定。",
+    "rank": "纲",
+    "ref": "Echiura",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I-54d94afe17be16eb3107222a5220bd33/pdf/GOVPUB-I-54d94afe17be16eb3107222a5220bd33.pdf#page=91",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Elachisina": {
+    "family": "Elachisinidae",
+    "mode": "刮食",
+    "note": "Peng 等表 1 列为刮食，但行位于双壳类段，存在编排疑点，按同属参考。",
+    "rank": "属",
+    "ref": "Elachisina ziczac",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Ellobium aurismidae": {
+    "family": "Ellobiidae",
+    "mode": "红树凋落物碎屑食",
+    "note": "属级综述描述一般摄食习性。",
+    "rank": "属",
+    "ref": "Ellobium",
+    "url": "https://www.mdpi.com/2673-6500/3/1/7",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Ellobium chinense": {
+    "family": "Ellobiidae",
+    "mode": "表层沉积食",
+    "note": "SeaLifeBase 资料编号 129221。",
+    "rank": "种",
+    "ref": "Ellobium chinense",
+    "url": "https://www.sealifebase.ca/country/CountrySpeciesSummary.php?c_code=344&genusname=Ellobium&lang=laos&speciesname=chinense",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Eohaustorius cheliferus": {
+    "family": "Haustoriidae",
+    "mode": "滤食型口器",
+    "note": "同属口器结构推断，非胃含物研究。",
+    "rank": "属",
+    "ref": "Eohaustorius washingtonianus",
+    "url": "https://publications.gc.ca/collections/collection_2014/ec/En49-24-1-26-eng.pdf#page=98",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Eriocheir sinensis": {
+    "family": "Varunidae",
+    "mode": "机会性杂食",
+    "note": "据河口食性记录采用杂食，原表按三组等分。",
+    "rank": "种",
+    "ref": "Eriocheir sinensis",
+    "url": "https://doi.org/10.2478/ohs-2019-0021",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Fistulobalanus albicostatus": {
+    "family": "Balanidae",
+    "mode": "滤取浮游生物和碎屑",
+    "note": "Smithsonian 物种条目引用藤壶摄食习性。",
+    "rank": "种",
+    "ref": "Fistulobalanus albicostatus",
+    "url": "https://invasions.si.edu/nemesis/calnemo/species_summary/-231",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Fistulobalanus kondakovi": {
+    "family": "Balanidae",
+    "mode": "滤取浮游生物和碎屑",
+    "note": "同属白脊管藤壶参照，未核实该种直接研究。",
+    "rank": "属",
+    "ref": "Fistulobalanus albicostatus",
+    "url": "https://invasions.si.edu/nemesis/calnemo/species_summary/-231",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Fluviocingula elegantula": {
+    "family": "Iravadiidae",
+    "mode": "沉积食",
+    "note": "参照瑞典性状资料所列同科种。",
+    "rank": "科",
+    "ref": "Hyala vitrea",
+    "url": "https://www.naturvardsverket.se/4aa35c/globalassets/media/publikationer-pdf/7100/bilagor_till_pub_7159/bilaga-1_taxon_traits.pdf#page=60",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Gabbia misella": {
+    "family": "Bithyniidae",
+    "mode": "滤食与刮食",
+    "note": "同科种可利用悬浮藻与附着藻，两者相对比例不明。 多方式等权试分，非实测比例。",
+    "rank": "科",
+    "ref": "Bithynia tentaculata",
+    "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=987",
+    "weights": {
+      "2": 0.5,
+      "4": 0.5
+    }
+  },
+  "Gammaropsis (Segamphopus) utinomii": {
+    "family": "Photidae",
+    "mode": "悬浮颗粒及表面有机膜",
+    "note": "同属记录悬浮颗粒及表面有机膜，后者暂归刮食。 所列方式等权试分，不代表实测比例。",
+    "rank": "属",
+    "ref": "Gammaropsis spp.",
+    "url": "https://pure.uhi.ac.uk/files/2445457/SARF098C.pdf#page=57",
+    "weights": {
+      "2": 0.5,
+      "4": 0.5
+    }
+  },
+  "Glauconome": {
+    "family": "Glauconomidae",
+    "mode": "悬浮食或兼沉积食",
+    "note": "Peng 等表 1 中前者兼沉积与悬浮食，后者悬浮食。 多方式等权试分，非实测比例。",
+    "rank": "属",
+    "ref": "Glauconome chinensis、G. primeana",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Glauconome chinensis": {
+    "family": "Glauconomidae",
+    "mode": "沉积食兼悬浮食",
+    "note": "Peng 等表 1 兼列沉积食与悬浮食，优先于通用双壳规则。 所列方式等权试分，不代表实测比例。",
+    "rank": "种",
+    "ref": "Glauconome chinensis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Glycera chirori": {
+    "family": "Glyceridae",
+    "mode": "捕食",
+    "note": "同属成员捕食甲壳类和多毛类。",
+    "rank": "属",
+    "ref": "Glycera",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jmor.70139",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Glycinde bonhourei": {
+    "family": "Goniadidae",
+    "mode": "捕食",
+    "note": "同科种捕食沉积食多毛类。",
+    "rank": "科",
+    "ref": "Goniada maculata",
+    "url": "https://www.dcceew.gov.au/sites/default/files/env/resources/d603deda-71f4-4647-a3a8-0fe7945f5f32/files/4a-polychaetes-01-polychaeta-02.pdf#page=175",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Gnorimosphaeroma rayi": {
+    "family": "Sphaeromatidae",
+    "mode": "碎屑食兼食腐",
+    "note": "俄勒冈河口无脊椎动物指南同属记录，仅作类比。 所列方式等权试分，不代表实测比例。",
+    "rank": "属",
+    "ref": "Gnorimosphaeroma spp.",
+    "url": "https://scholarsbank.uoregon.edu/server/api/core/bitstreams/b0119d66-cb8f-4224-845a-b57d80aceafc/content#page=97",
+    "weights": {
+      "1": 0.5,
+      "3": 0.5
+    }
+  },
+  "Gobiidae": {
+    "family": "Gobiidae",
+    "mode": "以捕食为主",
+    "note": "马里亚纳群岛资料，科内也有浮游食和植食种，不能替代种级鉴定。",
+    "rank": "科",
+    "ref": "Gobiidae",
+    "url": "https://faolex.fao.org/docs/pdf/usa159643a.pdf#page=306",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Goniada japonica": {
+    "family": "Goniadidae",
+    "mode": "捕食",
+    "note": "同属种捕食沉积食多毛类。",
+    "rank": "属",
+    "ref": "Goniada maculata",
+    "url": "https://www.dcceew.gov.au/sites/default/files/env/resources/d603deda-71f4-4647-a3a8-0fe7945f5f32/files/4a-polychaetes-01-polychaeta-02.pdf#page=175",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Grandidierella japonica": {
+    "family": "Aoridae",
+    "mode": "悬浮食与沉积食",
+    "note": "不同取食模式的室内实验，未证明野外比例各半。 多方式等权，非实测比例。",
+    "rank": "种",
+    "ref": "Grandidierella japonica",
+    "url": "https://doi.org/10.2965/jwet.22-057",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Grandifoxus cuspis": {
+    "family": "Phoxocephalidae",
+    "mode": "小型动物及有机碎屑",
+    "note": "同科加州种群资料，跨区类比。 多方式等权试分，非实测比例。",
+    "rank": "科",
+    "ref": "Phoxocephalidae",
+    "url": "https://pure.uhi.ac.uk/files/2445457/SARF098C.pdf#page=58",
+    "weights": {
+      "1": 0.5,
+      "3": 0.5
+    }
+  },
+  "Gryllotalpa orientalis": {
+    "family": "Gryllotalpidae",
+    "mode": "杂食",
+    "note": "依据蝼蛄科取食植物根部等多种食物。",
+    "rank": "科",
+    "ref": "Gryllotalpidae",
+    "url": "https://orthsoc.org/sina/i00lg61.pdf#page=48",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Harmothoe imbricata": {
+    "family": "Polynoidae",
+    "mode": "捕食",
+    "note": "波兰海洋研究所物种档案列为肉食性。",
+    "rank": "种",
+    "ref": "Harmothoe imbricata",
+    "url": "https://www.iopan.gda.pl/projects/Polychaeta/list/HarImb.html",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Hediste japonica": {
+    "family": "Nereididae",
+    "mode": "悬浮食及沉积食",
+    "note": "原性状表转引 MacroTraits 参考编号 3879；7420。未独立核对原始研究，非本地实测。 多方式等权，非实测比例。",
+    "rank": "种",
+    "ref": "Hediste japonica",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Heikeopsis japonica": {
+    "family": "Dorippidae",
+    "mode": "捕食底栖无脊椎动物",
+    "note": "按同科摄食记录类推，未核实本地食谱。",
+    "rank": "科",
+    "ref": "Paradorippe granulata",
+    "url": "https://www.jstage.jst.go.jp/browse/benthos/57/0/_contents/-char/en",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Helicana wuana": {
+    "family": "Varunidae",
+    "mode": "芦苇等植物",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Helicana japonica",
+    "url": "https://www.jstage.jst.go.jp/article/ece1998/3/1/3_1_113/_pdf#page=10",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Helice latimera": {
+    "family": "Varunidae",
+    "mode": "杂食",
+    "note": "同属种摄食植物、动物和碎屑。",
+    "rank": "属",
+    "ref": "Helice tridens",
+    "url": "https://academic.oup.com/jcb/article-abstract/25/1/146/2670520",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Helice tientsinensis": {
+    "family": "Varunidae",
+    "mode": "杂食，兼食植物、碎屑和动物",
+    "note": "鲜叶、枯落物、动物等多种食物，按杂食处理。黄河三角洲芦苇食源研究 https://pubmed.ncbi.nlm.nih.gov/31957410/",
+    "rank": "种",
+    "ref": "Helice tientsinensis",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0141113624003726",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Hemigrapsus penicillatus": {
+    "family": "Varunidae",
+    "mode": "杂食",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Hemigrapsus sanguineus",
+    "url": "https://invasions.si.edu/nemesis/species_summary/-2",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Hemigrapsus sanguineus": {
+    "family": "Varunidae",
+    "mode": "藻类和无脊椎动物，杂食",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Hemigrapsus sanguineus",
+    "url": "https://invasions.si.edu/nemesis/species_summary/-2",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Heteromastus filiformis": {
+    "family": "Capitellidae",
+    "mode": "沉积食",
+    "note": "原性状表转引 MacroTraits 参考编号 703。未独立核对原始研究，非本地实测。",
+    "rank": "种",
+    "ref": "Heteromastus filiformis",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Hyperacanthomysis brevirostris": {
+    "family": "Mysidae",
+    "mode": "杂食藻类、浮游动物和碎屑",
+    "note": "参照新糠虾属摄食特征，未核实目标种食谱。",
+    "rank": "科",
+    "ref": "Neomysis spp.",
+    "url": "https://tost.unise.org/pdfs/vol12/no2/ToST122OA1.pdf#page=1",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Hyperacanthomysis longirostris": {
+    "family": "Mysidae",
+    "mode": "杂食藻类、浮游动物和碎屑",
+    "note": "参照新糠虾属摄食特征，未核实目标种食谱。",
+    "rank": "科",
+    "ref": "Neomysis spp.",
+    "url": "https://tost.unise.org/pdfs/vol12/no2/ToST122OA1.pdf#page=1",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Ilyoplax dentimerosa": {
+    "family": "Dotillidae",
+    "mode": "沉积食",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Ilyoplax pusilla",
+    "url": "https://www.soest.hawaii.edu/oceanography/courses/OCN621/Spring2009/Deposit%20Feeding%20.pdf#page=2",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Ilyoplax deschampsi": {
+    "family": "Dotillidae",
+    "mode": "沉积／碎屑食",
+    "note": "原性状表对应长江口盐沼食物网研究。食源证据不能独立量化摄食方式。",
+    "rank": "种",
+    "ref": "Ilyoplax deschampsi",
+    "url": "https://doi.org/10.3354/meps07566",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Iphinoe": {
+    "family": "Bodotriidae",
+    "mode": "硅藻、碎屑及小动物",
+    "note": "印度同属种胃含物，文中并列另一物种。",
+    "rank": "属",
+    "ref": "Iphinoe brevipes",
+    "url": "https://www.mbai.org.in/uploads/publications/Proceedings%20of%20the%20Symposium%20on%20Crustacea%20Part%20-%20II_453314862_2024-05-10_10-53-31.pdf#page=150",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Iridona iridescens": {
+    "family": "Tellinidae",
+    "mode": "沉积食与悬浮食",
+    "note": "莱州湾研究记录沉积食，Peng 等表 1 记录悬浮食（https://doi.org/10.1111/ddi.13302）。 所列方式等权试分，不代表实测比例。",
+    "rank": "种",
+    "ref": "Iridona iridescens",
+    "url": "https://www.vliz.be/imisdocs/publications/417602.pdf#page=5",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Kuwaita heteropoda": {
+    "family": "Lumbrineridae",
+    "mode": "捕食",
+    "note": "SeaLifeBase 记为活动型有颚捕食者。",
+    "rank": "种",
+    "ref": "Kuwaita heteropoda",
+    "url": "https://sealifebase.org/summary/SpeciesSummary.php?id=38971&lang=English",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Lactiforis": {
+    "family": "Amphibolidae",
+    "mode": "刮食",
+    "note": "Peng 等表 1 列出的同科种，未验证目标类群的摄食比例。",
+    "rank": "科",
+    "ref": "Salinator fragilis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Laguncula pulchella": {
+    "family": "Naticidae",
+    "mode": "捕食",
+    "note": "原表种级证据。Peng 等表 1 同样归为捕食者。",
+    "rank": "种",
+    "ref": "Laguncula pulchella",
+    "url": "https://doi.org/10.5179/benthos.72.61",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Laternula gracilis": {
+    "family": "Laternulidae",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1 采用对照库中的 Laternula marilina。",
+    "rank": "种",
+    "ref": "Laternula gracilis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Lepas (Lepas) anatifera": {
+    "family": "Lepadidae",
+    "mode": "悬浮滤食",
+    "note": "适用于成体。",
+    "rank": "种",
+    "ref": "Lepas anatifera",
+    "url": "https://animaldiversity.org/accounts/Lepas_anatifera/",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Lepidoptera": {
+    "family": "",
+    "label": "鳞翅目幼虫",
+    "mode": "植食",
+    "note": "按多数幼虫取食植物推定，水生类群需另核。",
+    "rank": "目",
+    "ref": "Lepidoptera",
+    "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/4-insects",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Leptochela gracilis": {
+    "family": "Pasiphaeidae",
+    "mode": "捕食糠虾和磷虾",
+    "note": "依据名录 Pasiphaeidae 同科种类比，生境不同。",
+    "rank": "科",
+    "ref": "Pasiphaea japonica",
+    "url": "https://www.jstage.jst.go.jp/article/crustacea/36/0/36_KJ00005123762/_pdf/-char/en#page=1",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Ligia (Megaligia) exotica": {
+    "family": "Ligiidae",
+    "mode": "植物碎屑食",
+    "note": "河口自然食物研究，记录植物碎屑和沉积物。",
+    "rank": "种",
+    "ref": "Ligia exotica",
+    "url": "https://periodicos.furg.br/atlantica/article/download/1496/1472/7429#page=11",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Limnodrilus hoffmeisteri": {
+    "family": "Naididae",
+    "mode": "沉积食",
+    "note": "实验测定沉积物摄取和颗粒粒径选择。",
+    "rank": "种",
+    "ref": "Limnodrilus hoffmeisteri",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11392148/",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Limnoperna fortunei": {
+    "family": "Modiolidae",
+    "mode": "悬浮滤食",
+    "note": "食性依据仅用于功能分组，非当地食谱实测。",
+    "rank": "种",
+    "ref": "Limnoperna fortunei",
+    "url": "https://www.fws.gov/sites/default/files/documents/2025-11/ecological-risk-screening-summary-golden-mussel-sept-2025.pdf#page=12",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Littoraria ardouiniana": {
+    "family": "Littorinidae",
+    "mode": "摄取植物组织和微藻",
+    "note": "香港红树林胃含物和粪便中植物细胞碎片丰富。",
+    "rank": "种",
+    "ref": "Littoraria ardouiniana",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/diets-of-littoraria-ardouiniana-and-l-melanostoma-in-hong-kong-mangroves/6EB448FCFA754BD2786F39B52C4CDB94",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Littoraria intermedia": {
+    "family": "Littorinidae",
+    "mode": "刮食兼沉积食",
+    "note": "Peng 等表 1。 多方式等权试分，非实测比例。",
+    "rank": "种",
+    "ref": "Littoraria intermedia",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Littoraria melanostoma": {
+    "family": "Littorinidae",
+    "mode": "摄取植物组织和微藻",
+    "note": "香港红树林胃含物和粪便中植物细胞碎片丰富。",
+    "rank": "种",
+    "ref": "Littoraria melanostoma",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/diets-of-littoraria-ardouiniana-and-l-melanostoma-in-hong-kong-mangroves/6EB448FCFA754BD2786F39B52C4CDB94",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Littoraria scabra": {
+    "family": "Littorinidae",
+    "mode": "植食／刮食",
+    "note": "原表匹配 MacroTraits，参考编号 96。",
+    "rank": "种",
+    "ref": "Littoraria scabra",
+    "url": "https://doi.org/10.1016/j.ecss.2008.06.016",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Littoraria sinensis": {
+    "family": "Littorinidae",
+    "mode": "摄取植物组织和微藻",
+    "note": "香港红树林同属两种胃含物分析。",
+    "rank": "属",
+    "ref": "Littoraria ardouiniana、L. melanostoma",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/diets-of-littoraria-ardouiniana-and-l-melanostoma-in-hong-kong-mangroves/6EB448FCFA754BD2786F39B52C4CDB94",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Littorina brevicula": {
+    "family": "Littorinidae",
+    "mode": "摄食潮间带藻类",
+    "note": "食性依据仅用于功能分组，非当地食谱实测。",
+    "rank": "种",
+    "ref": "Littorina brevicula",
+    "url": "https://invasions.si.edu/nemesis/species_summary/-183",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Luciogobius guttatus": {
+    "family": "Oxudercidae",
+    "mode": "捕食",
+    "note": "韩国潮池种群记录多种甲壳类等动物性食物。",
+    "rank": "种",
+    "ref": "Luciogobius guttatus",
+    "url": "https://kiss.kstudy.com/Detail/Ar?key=3270510",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Macridiscus aequilatera": {
+    "family": "Veneridae",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1 同科种的悬浮食记录。",
+    "rank": "科",
+    "ref": "Gomphina veneriformis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Macrobrachium nipponense": {
+    "family": "Palaemonidae",
+    "mode": "动植物及有机碎屑杂食",
+    "note": "USGS 物种资料。",
+    "rank": "种",
+    "ref": "Macrobrachium nipponense",
+    "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=3596",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Macromedaeus distinguendus": {
+    "family": "Xanthidae",
+    "mode": "杂食",
+    "note": "按同科摄食记录类推，未核实本地食谱。",
+    "rank": "科",
+    "ref": "Xanthidae",
+    "url": "https://www.mdpi.com/2072-6651/17/5/228",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Macrophthalmus (Macrophthalmus) abbreviatus": {
+    "family": "Macrophthalmidae",
+    "mode": "沉积食",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Macrophthalmus japonicus",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0272771419302999",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Macrophthalmus (Mareotis) japonicus": {
+    "family": "Macrophthalmidae",
+    "mode": "表层沉积食",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Macrophthalmus japonicus",
+    "url": "https://kp652.bver.co.kr/img_up/shop_pds/kp652/contents/myboard/ja-35kwonetal.2016saemangeumjsr.pdf#page=16",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Mactra grandis": {
+    "family": "Mactridae",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1 两种同属记录均为悬浮食。",
+    "rank": "属",
+    "ref": "Mactra chinensis、M. veneriformis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Mactra quadrangularis": {
+    "family": "Mactridae",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1 采用对照库中的 Mactra veneriformis。",
+    "rank": "种",
+    "ref": "Mactra quadrangularis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Magallana ariakensis": {
+    "family": "Ostreidae",
+    "mode": "悬浮滤食",
+    "note": "研究以旧名 Crassostrea ariakensis 报道滤水摄食。文献优先模式按滤食归组。",
+    "rank": "种",
+    "ref": "Magallana ariakensis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1472333/",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Magallana gigas": {
+    "family": "Ostreidae",
+    "mode": "滤食",
+    "note": "按 Magallana gigas 的旧属名检索。",
+    "rank": "种",
+    "ref": "Crassostrea gigas",
+    "url": "https://www.ciesm.org/atlas/Crassostreagigas.html",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Matuta planipes": {
+    "family": "Matutidae",
+    "mode": "捕食底栖动物",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Matuta victor",
+    "url": "https://www.surg.org.au/species/matuta-victor-fabricius-1781/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Matuta victor": {
+    "family": "Matutidae",
+    "mode": "捕食底栖动物",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Matuta victor",
+    "url": "https://www.surg.org.au/species/matuta-victor-fabricius-1781/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Mediomastus": {
+    "family": "Capitellidae",
+    "mode": "沉积食",
+    "note": "同属种在沉积物表层下摄食。",
+    "rank": "属",
+    "ref": "Mediomastus",
+    "url": "https://irgu.unigoa.ac.in/drs/bitstream/handle/unigoa/6561/noyel_v_2021.pdf?isAllowed=y&sequence=1#page=123",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Meretrix petechialis": {
+    "family": "Veneridae",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1 中 Meretrix pethechialis 拼写与原学名不同，采用同属记录。",
+    "rank": "属",
+    "ref": "Meretrix lyrata",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Metapenaeus joyneri": {
+    "family": "Penaeidae",
+    "mode": "捕食小型甲壳类",
+    "note": "日本有明海食物调查表6。",
+    "rank": "种",
+    "ref": "Metapenaeus joyneri",
+    "url": "https://www.jstage.jst.go.jp/article/suisan1932/20/11/20_11_969/_pdf#page=1",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Metaplax longipes": {
+    "family": "Varunidae",
+    "mode": "沉积食",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Metaplax spp.",
+    "url": "https://decapoda.nhm.org/pdfs/18219/18219.pdf#page=1",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Metopograpsus quadridentatus": {
+    "family": "Grapsidae",
+    "mode": "藻类和植物叶片为主",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Metopograpsus thukuhar",
+    "url": "https://academic.oup.com/jcb/article-abstract/20/2/326/2419145",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Micronephthys oligobranchia": {
+    "family": "Nephtyidae",
+    "mode": "捕食倾向",
+    "note": "同科资料，存在其他摄食方式。",
+    "rank": "科",
+    "ref": "Nephtyidae",
+    "url": "https://livrepository.liverpool.ac.uk/3017844/1/200975633_Dec2017.pdf#page=185",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Mierspenaeopsis hardwickii": {
+    "family": "Penaeidae",
+    "mode": "杂食或碎屑食",
+    "note": "种级资料仅确认底栖取食，食物类型为科级概括。 多方式等权试分，非实测比例。",
+    "rank": "科",
+    "ref": "Penaeidae",
+    "url": "https://sealifebase.ca/summary/Parapenaeopsis-hardwickii",
+    "weights": {
+      "3": 0.5,
+      "5": 0.5
+    }
+  },
+  "Monoculodes": {
+    "family": "Oedicerotidae",
+    "mode": "偏捕食，部分摄食小型桡足类",
+    "note": "科级综述，科内口器和食性有差异，低置信。",
+    "rank": "科",
+    "ref": "Oedicerotidae",
+    "url": "https://www.vliz.be/imisdocs/publications/ocrd/341425.pdf#page=59",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Mytilus coruscus": {
+    "family": "Mytilidae",
+    "mode": "悬浮食",
+    "note": "原表匹配 MacroTraits，参考编号 4477。",
+    "rank": "种",
+    "ref": "Mytilus coruscus",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Nassariidae": {
+    "family": "Nassariidae",
+    "mode": "食腐",
+    "note": "同科织纹螺的食腐行为实验，未确定样本属种。",
+    "rank": "科",
+    "ref": "Nassarius festivus",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0022098199001707",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nassarius festivus": {
+    "family": "Nassariidae",
+    "mode": "食腐",
+    "note": "食性依据仅用于功能分组，非当地食谱实测。",
+    "rank": "种",
+    "ref": "Nassarius festivus",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0022098199001707",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nassarius sinarum": {
+    "family": "Nassariidae",
+    "mode": "食腐",
+    "note": "同属食腐行为证据。Peng 表 1 所列 N. sinarus 拼写不同，未直接等同。",
+    "rank": "属",
+    "ref": "Nassarius festivus",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0022098199001707",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nassarius succinctus": {
+    "family": "Nassariidae",
+    "mode": "捕食双壳类",
+    "note": "食性依据仅用于功能分组，非当地食谱实测。",
+    "rank": "种",
+    "ref": "Nassarius succinctus",
+    "url": "https://hab.whoi.edu/wp-content/uploads/2018/05/Monitoring_Management_Report_24193.pdf#page=24",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nassarius variciferus": {
+    "family": "Nassariidae",
+    "mode": "食腐",
+    "note": "Peng 等表 1。",
+    "rank": "种",
+    "ref": "Nassarius variciferus",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nemertea": {
+    "broad": "纽虫类",
+    "family": "",
+    "mode": "多为捕食或食腐",
+    "note": "仅能推定至门级。",
+    "rank": "门",
+    "ref": "Nemertea",
+    "url": "https://www.vliz.be/imisdocs/publications/409200.pdf#page=1",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Neoeriocheir leptognathus": {
+    "family": "Varunidae",
+    "mode": "同科近缘种机会性杂食",
+    "note": "参考同科中华绒螯蟹的机会性杂食。科内差异较大，低置信推定。",
+    "rank": "科",
+    "ref": "Eriocheir sinensis",
+    "url": "https://doi.org/10.2478/ohs-2019-0021",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Neomysis japonica": {
+    "family": "Mysidae",
+    "mode": "杂食藻类、浮游动物和碎屑",
+    "note": "参照新糠虾属摄食特征，未核实目标种食谱。",
+    "rank": "属",
+    "ref": "Neomysis spp.",
+    "url": "https://tost.unise.org/pdfs/vol12/no2/ToST122OA1.pdf#page=1",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Neorhynchoplax introversa": {
+    "family": "Hymenosomatidae",
+    "mode": "杂食",
+    "note": "部分同科成员胃含物研究，外推置信度低。",
+    "rank": "科",
+    "ref": "Hymenosomatidae",
+    "url": "https://decapoda.nhm.org/pdfs/19045/19045.pdf#page=75",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Neotrypaea japonica": {
+    "family": "Callianassidae",
+    "mode": "沉积食",
+    "note": "日本九州研究使用另一属名，实验观察沉积取食。",
+    "rank": "种",
+    "ref": "Nihonotrypaea japonica",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022098106006204",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Nephtys californiensis": {
+    "family": "Nephtyidae",
+    "mode": "捕食倾向",
+    "note": "同属种摄食研究认为通常捕食，需复核具体种。",
+    "rank": "属",
+    "ref": "Nephtys",
+    "url": "https://doi.org/10.4319/lo.1962.7.3.0380",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nephtys glabra": {
+    "family": "Nephtyidae",
+    "mode": "捕食",
+    "note": "汪茂秋等表1列为活动型有颚肉食者。吕巍巍等同样按旧组合列为肉食者 https://files.sciengine.com/pdfs/1000-0933/1918AFDF3F5345FB9D733C515CBAB35D.pdf#page=7 。按原鉴定名匹配，未复验标本。",
+    "rank": "种",
+    "ref": "Nephtys glabra（旧组合 Dentinephtys glabra）",
+    "url": "https://www.jorae.cn/CN/figure/152388",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nephtys polybranchia": {
+    "family": "Nephtyidae",
+    "mode": "捕食倾向",
+    "note": "同属种摄食研究认为通常捕食，需复核具体种。",
+    "rank": "属",
+    "ref": "Nephtys",
+    "url": "https://doi.org/10.4319/lo.1962.7.3.0380",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nereididae": {
+    "family": "Nereididae",
+    "mode": "沉积食和植食常见，也有捕食及杂食",
+    "note": "科内食性差异大，按常见沉积食、植食两类方式等权试分，非实测比例。",
+    "rank": "科",
+    "ref": "Nereididae",
+    "url": "https://www.dcceew.gov.au/sites/default/files/env/resources/d603deda-71f4-4647-a3a8-0fe7945f5f32/files/4a-polychaetes-01-polychaeta-02.pdf#page=187",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Neripteron violaceum": {
+    "family": "Neritidae",
+    "mode": "植食／刮食",
+    "note": "据原表种级补充证据，未重新估计食谱比例。",
+    "rank": "种",
+    "ref": "Neripteron violaceum",
+    "url": "https://doi.org/10.1007/s004420100814",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Nerita yoldii": {
+    "family": "Neritidae",
+    "mode": "刮食",
+    "note": "Peng 等表 1。",
+    "rank": "种",
+    "ref": "Nerita yoldii",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Neritidae": {
+    "family": "Neritidae",
+    "mode": "刮食",
+    "note": "以齿舌刮取藻类和碎屑。",
+    "rank": "科",
+    "ref": "Neritidae",
+    "url": "https://keys.lucidcentral.org/keys/v3/TFI/start%20key/key/mollusca%20key/Media/HTML/Neritidae.html",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Neverita didyma": {
+    "family": "Naticidae",
+    "mode": "捕食",
+    "note": "Peng 等表 1。",
+    "rank": "种",
+    "ref": "Neverita didyma",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Nippoleucon hinumensis": {
+    "family": "Leuconidae",
+    "mode": "滤食",
+    "note": "Smithsonian NEMESIS 记录，属生态资料汇编。",
+    "rank": "种",
+    "ref": "Nippoleucon hinumensis",
+    "url": "https://invasions.si.edu/nemesis/species_summary/-239",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Notomastus latericeus": {
+    "family": "Capitellidae",
+    "mode": "沉积食",
+    "note": "原性状表转引 MacroTraits 参考编号 2294。未独立核对原始研究，非本地实测。",
+    "rank": "种",
+    "ref": "Notomastus latericeus",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Nuttallia obscurata": {
+    "family": "Psammobiidae",
+    "mode": "悬浮食兼沉积食",
+    "note": "食性依据仅用于功能分组，非当地食谱实测。 多方式等权试分，非实测比例。",
+    "rank": "种",
+    "ref": "Nuttallia obscurata",
+    "url": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/244186.pdf#page=33",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Obelia": {
+    "family": "Campanulariidae",
+    "mode": "捕获浮游动物",
+    "note": "同属水螅以浮游幼体为食，暂按猎物类型分组。",
+    "rank": "属",
+    "ref": "Obelia longissima",
+    "url": "https://www.marlin.ac.uk/assets/pdf/species/marlin_species_1912_2019-03-21.pdf#page=6",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Ocypoda": {
+    "family": "Ocypodidae",
+    "label": "弧边招潮蟹",
+    "mode": "软泥中有机碎屑和底栖硅藻",
+    "note": "仅匹配调查中文标签；原学名 Ocypoda 可疑，不能外推至其他沙蟹。 所列方式等权试分，不代表实测比例。",
+    "rank": "待核",
+    "ref": "弧边招潮蟹（中文原名）",
+    "url": "https://dwxzz.alljournals.cn/dwxb/article/pdf/96060032#page=1",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Odontamblyopus rubicundus": {
+    "family": "Oxudercidae",
+    "mode": "捕食",
+    "note": "食物包括甲壳类和鱼类。历史记录存在近似种混用，需核对样品鉴定。",
+    "rank": "种",
+    "ref": "Odontamblyopus rubicundus",
+    "url": "https://www.shanwei.gov.cn/attachment/0/67/67331/1116407.pdf#page=41",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Ogyrides orientalis": {
+    "family": "Ogyrididae",
+    "mode": "捕食候选",
+    "note": "仅有数据库按十足目的外推，置信度低。",
+    "rank": "目",
+    "ref": "Decapoda",
+    "url": "https://www.mindat.org/taxon-2226270.html",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Onchidium reevesii": {
+    "family": "Onchidiidae",
+    "mode": "摄食沉积物与藻类",
+    "note": "按对照库所用旧名 Onchidium struma 查证。 多方式等权试分，非实测比例。",
+    "rank": "种",
+    "ref": "Onchidium reevesii",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/11250003.2015.1062149",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Oratosquilla oratoria": {
+    "family": "Squillidae",
+    "mode": "捕食大型底栖动物",
+    "note": "SeaLifeBase 物种生态表。",
+    "rank": "种",
+    "ref": "Oratosquilla oratoria",
+    "url": "https://sealifebase.org/Ecology/SpeciesEcologySummary.php?GenusName=Oratosquilla&SpeciesName=oratoria&StockCode=41",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Orisarma dehaani": {
+    "family": "Sesarmidae",
+    "mode": "偏植食",
+    "note": "长江口盐沼胃含物中植物叶片为主，沉积物次之。按主食编码。",
+    "rank": "种",
+    "ref": "Chiromantes dehaani（旧组合）",
+    "url": "https://chm.ecnu.edu.cn/iec/72/67/c21609a225895/page.htm",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Orisarma intermedium": {
+    "family": "Sesarmidae",
+    "mode": "偏植食",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Orisarma dehaani",
+    "url": "https://chm.ecnu.edu.cn/iec/72/67/c21609a225895/page.htm",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Orisarma sinense": {
+    "family": "Sesarmidae",
+    "mode": "偏植食",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Orisarma dehaani",
+    "url": "https://chm.ecnu.edu.cn/iec/72/67/c21609a225895/page.htm",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Orithyia sinica": {
+    "family": "Orithyiidae",
+    "mode": "可摄食蛤肉等动物性食物",
+    "note": "幼蟹饲养试验，野外食性及成体适用性待核。",
+    "rank": "种",
+    "ref": "Orithyia sinica",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2109.2006.01620.x",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Ostreidae": {
+    "family": "Ostreidae",
+    "mode": "主动悬浮滤食",
+    "note": "参照 MarLIN 同科记录，未确定样本种名。",
+    "rank": "科",
+    "ref": "Ostrea edulis",
+    "url": "https://www.marlin.ac.uk/assets/pdf/species/marlin_species_1146_2019-03-21.pdf#page=5",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Pagurus japonicus": {
+    "family": "Paguridae",
+    "mode": "杂食兼摄取沉积物",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Pagurus spp.",
+    "url": "https://www.int-res.com/articles/meps2015/520/m520p153.pdf#page=8",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Palaemon annandalei": {
+    "family": "Palaemonidae",
+    "mode": "捕食",
+    "note": "汪茂秋等表1列为活动型有颚肉食者。优先于原同属秀丽白虾类比。",
+    "rank": "种",
+    "ref": "Palaemon annandalei（旧组合 Exopalaemon annandalei）",
+    "url": "https://www.jorae.cn/CN/figure/152388",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Palaemon carinicauda": {
+    "family": "Palaemonidae",
+    "mode": "底栖杂食，摄食硅藻、甲壳类及双壳类",
+    "note": "海州湾脂肪酸标记研究，原文用旧属名。",
+    "rank": "种",
+    "ref": "Palaemon carinicauda",
+    "url": "https://xuebao.dlou.edu.cn/article/2019/2095-1388/201904016.html",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Palaemon gravieri": {
+    "family": "Palaemonidae",
+    "mode": "底栖杂食，摄食硅藻、甲壳类及双壳类",
+    "note": "仅依据同属脊尾白虾脂肪酸研究，跨种推定。",
+    "rank": "属",
+    "ref": "Palaemon carinicauda",
+    "url": "https://xuebao.dlou.edu.cn/article/2019/2095-1388/201904016.html",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Palaemon macrodactylus": {
+    "family": "Palaemonidae",
+    "mode": "偏动物性的杂食",
+    "note": "包括糠虾、桡足类和端足类。",
+    "rank": "种",
+    "ref": "Palaemon macrodactylus",
+    "url": "https://accs.uaa.alaska.edu/wp-content/uploads/palaemonmacrodactylus.pdf#page=5",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Palaemon modestus": {
+    "family": "Palaemonidae",
+    "mode": "底栖无脊椎动物及碎屑",
+    "note": "胃含物及稳定同位素支持无脊椎动物与碎屑并用。 所列方式等权试分，不代表实测比例。",
+    "rank": "种",
+    "ref": "Palaemon modestus",
+    "url": "https://pubs.usgs.gov/publication/70186896",
+    "weights": {
+      "1": 0.5,
+      "3": 0.5
+    }
+  },
+  "Palaemon pacificus": {
+    "family": "Palaemonidae",
+    "mode": "底栖杂食，摄食硅藻、甲壳类及双壳类",
+    "note": "仅依据同属脊尾白虾脂肪酸研究，跨种推定。",
+    "rank": "属",
+    "ref": "Palaemon carinicauda",
+    "url": "https://xuebao.dlou.edu.cn/article/2019/2095-1388/201904016.html",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Palaemon tenuidactylus": {
+    "family": "Palaemonidae",
+    "mode": "底栖杂食，摄食硅藻、甲壳类及双壳类",
+    "note": "仅依据同属脊尾白虾脂肪酸研究，跨种推定。",
+    "rank": "属",
+    "ref": "Palaemon carinicauda",
+    "url": "https://xuebao.dlou.edu.cn/article/2019/2095-1388/201904016.html",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Paracondylactis sinensis": {
+    "family": "Actiniidae",
+    "mode": "捕食",
+    "note": "同科 Urticina 捕食大型猎物，跨生境外推。",
+    "rank": "科",
+    "ref": "Urticina sp.",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063721002156",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Parasesarma pictum": {
+    "family": "Sesarmidae",
+    "mode": "利用枯落物",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Parasesarma plicatum",
+    "url": "https://jad.hcmuaf.edu.vn/index.php/jad/article/view/1111",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Parasesarma plicatum": {
+    "family": "Sesarmidae",
+    "mode": "利用枯落物",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Parasesarma plicatum",
+    "url": "https://jad.hcmuaf.edu.vn/index.php/jad/article/view/1111",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Perinereis aibuhitensis": {
+    "family": "Nereididae",
+    "mode": "沉积食",
+    "note": "室内天然沉积物摄食实验记录对细颗粒的选择。",
+    "rank": "种",
+    "ref": "Perinereis aibuhitensis",
+    "url": "https://xuebao.tust.edu.cn/docs/2018-07/20180705190618179464.pdf#page=1",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Perinereis cultrifera": {
+    "family": "Nereididae",
+    "mode": "植食／刮食",
+    "note": "原性状表转引 MacroTraits 参考编号 2365。未独立核对原始研究，非本地实测。",
+    "rank": "种",
+    "ref": "Perinereis cultrifera",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Perinereis nuntia": {
+    "family": "Nereididae",
+    "mode": "表层沉积食，可兼杂食",
+    "note": "按沉积物摄取方式试分组。养殖研究亦记录杂食，宜做敏感性对照，见 https://www.paper.edu.cn/qk/academic/journal/MUjGEFzQMRgVeQIeQeQ?cycle=2&year=2000",
+    "rank": "种",
+    "ref": "Perinereis nuntia",
+    "url": "https://doi.org/10.1002/etc.177",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Perioculodes meridichinensis": {
+    "family": "Oedicerotidae",
+    "mode": "偏捕食，部分摄食小型桡足类",
+    "note": "科级综述，科内口器和食性有差异，低置信。",
+    "rank": "科",
+    "ref": "Oedicerotidae",
+    "url": "https://www.vliz.be/imisdocs/publications/ocrd/341425.pdf#page=59",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Perkinsiana acuminata": {
+    "family": "Sabellidae",
+    "mode": "悬浮食",
+    "note": "缨鳃虫科多数滤取悬浮颗粒，存在例外。",
+    "rank": "科",
+    "ref": "Sabellidae",
+    "url": "https://www.dcceew.gov.au/sites/default/files/env/resources/d603deda-71f4-4647-a3a8-0fe7945f5f32/files/4a-polychaetes-01-polychaeta-02.pdf#page=246",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Phascolosoma (Phascolosoma) arcuatum": {
+    "broad": "革囊星虫类",
+    "family": "Phascolosomatidae",
+    "mode": "沉积食",
+    "note": "触手头部结构研究支持沉积摄食。",
+    "rank": "种",
+    "ref": "Phascolosoma arcuatum",
+    "url": "https://www.academia.edu/91717598/Macroanatomy_and_3_dimensional_modeling_of_the_tentacular_head_of_Phascolosoma_arcuatum_Grey_1828_",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Planocera reticulata": {
+    "broad": "涡虫类",
+    "family": "Planoceridae",
+    "mode": "捕食",
+    "note": "食物大小选择实验。原名录科名与多肠目不符，需核对。",
+    "rank": "种",
+    "ref": "Planocera reticulata",
+    "url": "https://habeleinstitute.org/w/images/d/d1/BA8LUTCZ.pdf#page=88",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Platorchestia platensis": {
+    "family": "Talitridae",
+    "mode": "捕食／食腐与植食／刮食",
+    "note": "沿用输入表 MacroTraits 参考编号557，仅能追溯性状编码，未独立核实原始研究。 多方式等权，非实测比例。",
+    "rank": "种",
+    "ref": "Platorchestia platensis",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "1": 0.5,
+      "4": 0.5
+    }
+  },
+  "Portunus trituberculatus": {
+    "family": "Portunidae",
+    "mode": "捕食双壳类、甲壳类和鱼",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Portunus trituberculatus",
+    "url": "https://sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Portunus&SpeciesName=trituberculatus&print=&sps=",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Potamocorbula amurensis": {
+    "family": "Corbulidae",
+    "mode": "悬浮食",
+    "note": "原表匹配 MacroTraits，参考编号 7899。 该名称在不同来源存在歧义，按本库分类快照采用。",
+    "rank": "种",
+    "ref": "Potamocorbula amurensis",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Potamocorbula laevis": {
+    "family": "Corbulidae",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1。",
+    "rank": "种",
+    "ref": "Potamocorbula laevis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Propsilocerus akamusi": {
+    "family": "Chironomidae",
+    "mode": "沉积食兼藻食",
+    "note": "幼虫取食底泥有机质和藻类。原名录科名需校对。 多方式等权试分，非实测比例。",
+    "rank": "种",
+    "ref": "Propsilocerus akamusi",
+    "url": "https://www.water.go.jp/kansai/biwako/html/download/files/zusetsu/2018033002_benthos_03.pdf#page=226",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Protankyra bidentata": {
+    "family": "Synaptidae",
+    "mode": "沉积食",
+    "note": "依据同科锚参类摄食方式。",
+    "rank": "科",
+    "ref": "Synaptidae",
+    "url": "https://ufdcimages.uflib.ufl.edu/AA/00/05/71/78/00001/lj333-Kenyon_Thesis_Final_Submission.pdf#page=3",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Pseudomphala latericea": {
+    "family": "Assimineidae",
+    "mode": "沉积／碎屑食",
+    "note": "据原表种级补充证据，未重新估计食谱比例。",
+    "rank": "种",
+    "ref": "Pseudomphala latericea",
+    "url": "https://doi.org/10.1007/s10021-013-9743-3",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Pseudopotamilla reniformis": {
+    "family": "Sabellidae",
+    "mode": "悬浮食",
+    "note": "AZTI 性状表列为悬浮摄食。",
+    "rank": "种",
+    "ref": "Pseudopotamilla reniformis",
+    "url": "https://www.azti.es/rim/wp-content/uploads/2014/10/Revista-Marina-21_3.pdf#page=45",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Pyrhila pisum": {
+    "family": "Leucosiidae",
+    "mode": "捕食，偏好双壳类",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Pyrhila pisum",
+    "url": "https://www.jstage.jst.go.jp/article/benthos/68/0/68_37/_article",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Radix rufescens": {
+    "family": "Lymnaeidae",
+    "mode": "摄食附着藻类",
+    "note": "混合螺群落实验包括同属种，不能拆分本种的贡献。",
+    "rank": "属",
+    "ref": "Radix swinhoei",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35222972/",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Rapana bezoar": {
+    "family": "Muricidae",
+    "mode": "捕食软体动物",
+    "note": "资料转引 Morton 1994 对该种的摄食观察。",
+    "rank": "种",
+    "ref": "Rapana bezoar",
+    "url": "https://file.iflora.cn/fastdfs/group2/M00/64/C2/wKhnol2AavaAdEd7A65yMwZAD54804.pdf#page=15",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Raphidopus ciliatus": {
+    "family": "Porcellanidae",
+    "mode": "悬浮滤食为主",
+    "note": "按同科摄食记录类推，未核实本地食谱。",
+    "rank": "科",
+    "ref": "Porcellanidae",
+    "url": "https://www.jstage.jst.go.jp/article/crustacea/Special2006/6/Special2006_151/_pdf#page=1",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Reishia clavigera": {
+    "family": "Muricidae",
+    "mode": "捕食双壳类",
+    "note": "食性依据仅用于功能分组，非当地食谱实测。",
+    "rank": "种",
+    "ref": "Reishia clavigera",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29768424/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Retusa cecillii": {
+    "family": "Retusidae",
+    "mode": "食腐",
+    "note": "Peng 等表 1。",
+    "rank": "种",
+    "ref": "Retusa cecillii",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Rocinela": {
+    "family": "Aegidae",
+    "mode": "吸血性暂时寄生",
+    "note": "与五组摄食编码不完全对应，保留空值。",
+    "rank": "属",
+    "ref": "Rocinela",
+    "url": "https://www.rickbrusca.com/http___www.rickbrusca.com_index.html/Papers_files/Brusca%20%26%20France%201992%20Rocinela.pdf#page=5"
+  },
+  "Saccostrea cuccullata": {
+    "family": "Ostreidae",
+    "mode": "滤食",
+    "note": "按文献拼写查得经鳃滤取浮游植物，核对原学名拼写。",
+    "rank": "种",
+    "ref": "Saccostrea cucullata",
+    "url": "https://www.vliz.be/imisdocs/publications/ocrd/407068.pdf#page=19",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Scaeochlamys farreri": {
+    "family": "Pectinidae",
+    "mode": "鳃滤食",
+    "note": "FAO 手册按旧名 Chlamys farreri 说明。",
+    "rank": "种",
+    "ref": "Scaeochlamys farreri",
+    "url": "https://www.fao.org/4/ab729e/AB729E01.htm",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Scopimera globosa": {
+    "family": "Dotillidae",
+    "mode": "表层沉积食",
+    "note": "按同属摄食记录类推，未核实本地食谱。",
+    "rank": "属",
+    "ref": "Scopimera globosa longidactyla",
+    "url": "https://kp652.bver.co.kr/img_up/shop_pds/kp652/contents/myboard/ja-35kwonetal.2016saemangeumjsr.pdf#page=16",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Scylla paramamosain": {
+    "family": "Portunidae",
+    "mode": "鱼类等动物性食物",
+    "note": "外地种级资料，区域和阶段或有差异。",
+    "rank": "种",
+    "ref": "Scylla paramamosain",
+    "url": "https://revistas.usp.br/ocr/pt_BR/article/view/252375",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Siliqua minima": {
+    "family": "Pharidae",
+    "mode": "滤食浮游硅藻",
+    "note": "同属种亦利用浮游动物和碎屑。",
+    "rank": "属",
+    "ref": "Siliqua patula",
+    "url": "https://publications.gc.ca/collections/collection_2019/mpo-dfo/Fs45-17-1989-1-eng.pdf#page=63",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Sinocorophium dongtanense": {
+    "family": "Corophiidae",
+    "mode": "悬浮食和表层沉积食",
+    "note": "同科参考种可随潮位切换取食方式。 多方式等权试分，非实测比例。",
+    "rank": "科",
+    "ref": "Corophium volutator",
+    "url": "https://www.marlin.ac.uk/species/detail/1661",
+    "weights": {
+      "2": 0.5,
+      "3": 0.5
+    }
+  },
+  "Sinocorophium sinensis": {
+    "family": "Corophiidae",
+    "mode": "表层沉积食",
+    "note": "Lim 等南海岛研究的摄食分组表以旧组合列为 SDF。韩国种级分组资料，非本地食谱。异名依据 https://biosci.snu.ac.kr/wonkim/publications?mode=down&paperidx=641",
+    "rank": "种",
+    "ref": "Sinocorophium sinensis（原组合 Corophium sinense）",
+    "url": "https://doi.org/10.7850/jkso.2016.21.1.11",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Sinonovacula constricta": {
+    "family": "Pharidae",
+    "mode": "悬浮食",
+    "note": "据原表种级补充证据，文献优先模式按滤食归组。",
+    "rank": "种",
+    "ref": "Sinonovacula constricta",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12450371/",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "Sinotaia quadrata": {
+    "family": "Viviparidae",
+    "mode": "碎屑与硅藻",
+    "note": "胃含物分析报道碎屑与硅藻，权重未测。 多方式等权试分，非实测比例。",
+    "rank": "种",
+    "ref": "Sinotaia quadrata",
+    "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/138426/Differential_use_of_trophic_resources_between_an_exotic_and_a_coexisting_native_snail.pdf-PDFA.pdf?sequence=1#page=1",
+    "weights": {
+      "3": 0.5,
+      "4": 0.5
+    }
+  },
+  "Sipuncula": {
+    "broad": "星虫类",
+    "family": "",
+    "mode": "以沉积食为主，兼有滤食种",
+    "note": "按名录旧纲级广义星虫类参考，未确认具体类群。",
+    "rank": "纲",
+    "ref": "Sipuncula",
+    "url": "https://www.cambridge.org/core/books/abs/students-guide-to-the-seashore/sipuncula/C32070A507340EBB61DFD018FD284F68",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Solenocera crassicornis": {
+    "family": "Solenoceridae",
+    "mode": "捕食及兼食浮游植物和碎屑",
+    "note": "与 SeaLifeBase 捕食分类有差异，需按地区核查。",
+    "rank": "种",
+    "ref": "Solenocera crassicornis",
+    "url": "https://sufal.bforest.gov.bd/redlist/wp-content/uploads/2023/03/Volume-6-Crustaceans-Full-Book.pdf#page=136",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "Stenothyra glabra": {
+    "family": "Stenothyridae",
+    "mode": "刮食",
+    "note": "Peng 等表 1 原文写作 Stenothyra glabar，与 glabra 拼法有差异，保守按属参考。",
+    "rank": "属",
+    "ref": "Stenothyra spp.",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Sternaspis chinensis": {
+    "family": "Sternaspidae",
+    "mode": "沉积食",
+    "note": "同属成员在泥内摄取沉积物。",
+    "rank": "属",
+    "ref": "Sternaspis",
+    "url": "https://citeseerx.ist.psu.edu/document?doi=a7cd20ec3ad944534912fbe1f16eabadb7761db8&repid=rep1&type=pdf#page=28",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Terebridae": {
+    "family": "Terebridae",
+    "mode": "捕食",
+    "note": "Peng 等表 1 列举两种同科捕食者。",
+    "rank": "科",
+    "ref": "Terebra bellanodosa、T. taylori",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Trachysalambria curvirostris": {
+    "family": "Penaeidae",
+    "mode": "捕食大型动物",
+    "note": "SeaLifeBase 生态表。",
+    "rank": "种",
+    "ref": "Trachysalambria curvirostris",
+    "url": "https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Trachysalambria&SpeciesName=curvirostris&StockCode=618",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "Tylorrhynchus heterochetus": {
+    "family": "Nereididae",
+    "mode": "沉积食",
+    "note": "原性状表转引 MacroTraits 参考编号 2002。未独立核对原始研究，非本地实测。",
+    "rank": "种",
+    "ref": "Tylorrhynchus heterochetus",
+    "url": "https://doi.org/10.5281/zenodo.24318255",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "Umbonium thomasi": {
+    "family": "Trochidae",
+    "mode": "刮食",
+    "note": "Peng 等表 1。",
+    "rank": "种",
+    "ref": "Umbonium thomasi",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "Virgularia": {
+    "family": "Virgulariidae",
+    "mode": "悬浮食兼捕食",
+    "note": "同属种以黏液收集颗粒，也可捕获浮游动物。 多方式等权试分，非实测比例。",
+    "rank": "属",
+    "ref": "Virgularia mirabilis",
+    "url": "https://www.marlin.ac.uk/species/detail/1396",
+    "weights": {
+      "1": 0.5,
+      "2": 0.5
+    }
+  },
+  "Whitmania": {
+    "family": "Hirudinidae",
+    "mode": "捕食",
+    "note": "同属不同种可捕食螺、水蚯蚓或昆虫幼虫。",
+    "rank": "属",
+    "ref": "Whitmania",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10887747/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "_fallbacks": {
+    "family": {
+      "Amphibolidae": {
+        "family": "Amphibolidae",
+        "mode": "刮食",
+        "note": "Peng 等表 1 列出的同科种，未验证目标类群的摄食比例。",
+        "rank": "科",
+        "ref": "Salinator fragilis",
+        "url": "https://doi.org/10.1111/ddi.13302",
+        "weights": {
+          "4": 1.0
+        }
+      },
+      "Cirratulidae": {
+        "candidate_class": "Polychaeta",
+        "mode": "沉积食",
+        "note": "上级分类单元类推，存在种间差异。",
+        "rank": "科",
+        "ref": "Cirratulidae",
+        "url": "https://personal.cityu.edu.hk/apdoray/sedentary/cirratulidae.htm",
+        "weights": {
+          "3": 1.0
+        }
+      },
+      "Elachisinidae": {
+        "candidate_class": "Gastropoda",
+        "mode": "刮食候选",
+        "note": "上级分类单元类推，存在种间差异。",
+        "rank": "总科",
+        "ref": "Rissooidea",
+        "url": "https://www.mindat.org/taxon-2674.html",
+        "weights": {
+          "4": 1.0
+        }
+      },
+      "Gobiidae": {
+        "family": "Gobiidae",
+        "mode": "以捕食为主",
+        "note": "马里亚纳群岛资料，科内也有浮游食和植食种，不能替代种级鉴定。",
+        "rank": "科",
+        "ref": "Gobiidae",
+        "url": "https://faolex.fao.org/docs/pdf/usa159643a.pdf#page=306",
+        "weights": {
+          "1": 1.0
+        }
+      },
+      "Nassariidae": {
+        "family": "Nassariidae",
+        "mode": "食腐",
+        "note": "同科织纹螺的食腐行为实验，未确定样本属种。",
+        "rank": "科",
+        "ref": "Nassarius festivus",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022098199001707",
+        "weights": {
+          "1": 1.0
+        }
+      },
+      "Nereididae": {
+        "family": "Nereididae",
+        "mode": "沉积食和植食常见，也有捕食及杂食",
+        "note": "科内摄食方式差异大，保留待核。 仅作低置信推定。 多方式等权试分，非实测比例。",
+        "rank": "科",
+        "ref": "Nereididae",
+        "url": "https://www.dcceew.gov.au/sites/default/files/env/resources/d603deda-71f4-4647-a3a8-0fe7945f5f32/files/4a-polychaetes-01-polychaeta-02.pdf#page=187",
+        "weights": {
+          "3": 0.5,
+          "4": 0.5
+        }
+      },
+      "Neritidae": {
+        "family": "Neritidae",
+        "mode": "刮食",
+        "note": "以齿舌刮取藻类和碎屑。",
+        "rank": "科",
+        "ref": "Neritidae",
+        "url": "https://keys.lucidcentral.org/keys/v3/TFI/start%20key/key/mollusca%20key/Media/HTML/Neritidae.html",
+        "weights": {
+          "4": 1.0
+        }
+      },
+      "Ostreidae": {
+        "family": "Ostreidae",
+        "mode": "主动悬浮滤食",
+        "note": "参照 MarLIN 同科记录，未确定样本种名。",
+        "rank": "科",
+        "ref": "Ostrea edulis",
+        "url": "https://www.marlin.ac.uk/assets/pdf/species/marlin_species_1146_2019-03-21.pdf#page=5",
+        "weights": {
+          "2": 1.0
+        }
+      },
+      "Sabellidae": {
+        "candidate_class": "Polychaeta",
+        "mode": "悬浮食",
+        "note": "上级分类单元类推，存在种间差异。",
+        "rank": "科",
+        "ref": "Sabellidae",
+        "url": "https://www.dcceew.gov.au/sites/default/files/env/resources/d603deda-71f4-4647-a3a8-0fe7945f5f32/files/4a-polychaetes-01-polychaeta-02.pdf#page=246",
+        "weights": {
+          "2": 1.0
+        }
+      },
+      "Terebridae": {
+        "family": "Terebridae",
+        "mode": "捕食",
+        "note": "Peng 等表 1 列举两种同科捕食者。",
+        "rank": "科",
+        "ref": "Terebra bellanodosa、T. taylori",
+        "url": "https://doi.org/10.1111/ddi.13302",
+        "weights": {
+          "1": 1.0
+        }
+      }
+    },
+    "genus": {
+      "Diogenes": {
+        "family": "Diogenidae",
+        "mode": "食腐与碎屑食，兼滤食",
+        "note": "同属种的主要方式等权编码，滤食为辅助。 多方式等权试分，非实测比例。",
+        "rank": "属",
+        "ref": "Diogenes brevirostris",
+        "url": "https://nopr.niscpr.res.in/bitstream/123456789/39112/1/IJMS%2010%284%29%20357-362.pdf#page=1",
+        "weights": {
+          "1": 0.5,
+          "3": 0.5
+        }
+      },
+      "Helicana": {
+        "family": "Varunidae",
+        "mode": "芦苇等植物",
+        "note": "按同属摄食记录类推，未核实本地食谱。",
+        "rank": "属",
+        "ref": "Helicana japonica",
+        "url": "https://www.jstage.jst.go.jp/article/ece1998/3/1/3_1_113/_pdf#page=10",
+        "weights": {
+          "4": 1.0
+        }
+      },
+      "Ilyoplax": {
+        "family": "Dotillidae",
+        "mode": "沉积食",
+        "note": "按同属摄食记录类推，未核实本地食谱。",
+        "rank": "属",
+        "ref": "Ilyoplax pusilla",
+        "url": "https://www.soest.hawaii.edu/oceanography/courses/OCN621/Spring2009/Deposit%20Feeding%20.pdf#page=2",
+        "weights": {
+          "3": 1.0
+        }
+      },
+      "Macrophthalmus": {
+        "family": "Macrophthalmidae",
+        "mode": "沉积食",
+        "note": "按同属摄食记录类推，未核实本地食谱。",
+        "rank": "属",
+        "ref": "Macrophthalmus japonicus",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272771419302999",
+        "weights": {
+          "3": 1.0
+        }
+      },
+      "Nephtys": {
+        "candidate_class": "Polychaeta",
+        "mode": "捕食倾向",
+        "note": "上级分类单元类推，存在种间差异。",
+        "rank": "属",
+        "ref": "Nephtys",
+        "url": "https://doi.org/10.4319/lo.1962.7.3.0380",
+        "weights": {
+          "1": 1.0
+        }
+      },
+      "Palaemon": {
+        "family": "Palaemonidae",
+        "mode": "底栖无脊椎动物及碎屑",
+        "note": "同属秀丽白虾的胃含物和稳定同位素研究，安氏白虾的摄食比例待核。 所列方式等权试分，不代表实测比例。",
+        "rank": "属",
+        "ref": "Palaemon modestus",
+        "url": "https://pubs.usgs.gov/publication/70186896",
+        "weights": {
+          "1": 0.5,
+          "3": 0.5
+        }
+      },
+      "Parasesarma": {
+        "family": "Sesarmidae",
+        "mode": "利用枯落物",
+        "note": "按同属摄食记录类推，未核实本地食谱。",
+        "rank": "属",
+        "ref": "Parasesarma plicatum",
+        "url": "https://jad.hcmuaf.edu.vn/index.php/jad/article/view/1111",
+        "weights": {
+          "3": 1.0
+        }
+      }
+    },
+    "order": {
+      "Odonata": {
+        "candidate_class": "Insecta",
+        "mode": "捕食",
+        "note": "上级分类单元类推，存在种间差异。",
+        "rank": "目",
+        "ref": "Odonata",
+        "url": "https://home.nps.gov/articles/000/nature-watch-flying-jewels-living-flashes-of-light.htm",
+        "weights": {
+          "1": 1.0
+        }
+      }
+    }
+  },
+  "中华原钩虾": {
+    "candidate_class": "Malacostraca",
+    "candidate_family": "Anisogammaridae",
+    "family": "",
+    "mode": "动植物碎片、藻类和动物尸体",
+    "note": "候选同属物种兼食动植物和尸体。中文名存在歧义，未确认种。",
+    "rank": "属",
+    "ref": "Eogammarus spp.",
+    "url": "https://xuebao.dlou.edu.cn/article/2015/2095-1388/201505013.html",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "中华新尖额蟹": {
+    "candidate_class": "Malacostraca",
+    "candidate_family": "Hymenosomatidae",
+    "family": "",
+    "mode": "同科兼有捕食、食腐及摄食植物等策略",
+    "note": "候选膜壳蟹科部分类群胃含物显示杂食，未核定标本。",
+    "rank": "科",
+    "ref": "Hymenosomatidae / Halicarcinus spp.",
+    "url": "https://journals.australian.museum/media/Uploads/Journals/17555/199_complete.pdf#page=76",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "丽核螺": {
+    "broad": "腹足类",
+    "family": "",
+    "label": "丽核螺",
+    "mode": "捕食／食腐候选",
+    "note": "Peng 等表 1。原中文名还对应 Tritonoharpa leali，鉴定未解决。 仅作低置信推定。",
+    "rank": "待核",
+    "ref": "Mitrella bella",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "光背节鞭水虱": {
+    "broad": "软甲类",
+    "family": "",
+    "label": "光背节鞭水虱",
+    "mode": "杂食",
+    "note": "名录学名尚为候选，参照近缘种，需核名。 仅作低置信推定。",
+    "rank": "属",
+    "ref": "Synidotea laticauda",
+    "url": "https://www.vliz.be/niet-inheemse-soorten/en/synidotea-laticauda",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "大眼幼体": {
+    "broad": "软甲类",
+    "family": "",
+    "label": "大眼幼体",
+    "mode": "捕食倾向",
+    "note": "按原表弓蟹科同阶段类比，中华绒螯蟹大眼幼体偏好卤虫，阶段名不能确定种。 仅作低置信推定。",
+    "rank": "待核",
+    "ref": "Eriocheir sinensis 大眼幼体",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0044848624014996",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "异足索沙蚕": {
+    "candidate_class": "Polychaeta",
+    "candidate_family": "Lumbrineridae",
+    "family": "",
+    "mode": "捕食候选",
+    "note": "按中文名候选种 Kuwaita heteropoda 的有颚捕食方式推定。其他文献存在异名对应，科内也有沉积食者，低置信。",
+    "rank": "待核",
+    "ref": "Kuwaita heteropoda（候选）",
+    "url": "https://sealifebase.org/summary/SpeciesSummary.php?id=38971&lang=English",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "弹涂鱼": {
+    "broad": "硬骨鱼类",
+    "candidate_class": "Teleostei",
+    "family": "",
+    "label": "弹涂鱼",
+    "mode": "捕食端足类和多毛类等",
+    "note": "仅为候选种食谱，中文标签不能确认同种。",
+    "rank": "待核",
+    "ref": "Periophthalmus modestus",
+    "url": "https://researchers.mq.edu.au/en/publications/ontogenetic-and-diel-changes-in-diets-of-two-sympatric-mudskipper/",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "扁旋螺": {
+    "broad": "腹足类",
+    "family": "",
+    "label": "扁旋螺",
+    "mode": "刮食候选",
+    "note": "含同科种的混合群落实验。原表 Gyraulus 与 Hippeutis 冲突，按同科候选推定。 仅作低置信推定。",
+    "rank": "科",
+    "ref": "Hippeutis cantori",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35222972/",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "智利巢沙蚕": {
+    "broad": "多毛类",
+    "family": "",
+    "label": "智利巢沙蚕",
+    "mode": "杂食",
+    "note": "综述记录摄食管口及附近底质的生物，需确认名录种名。",
+    "rank": "属",
+    "ref": "Diopatra",
+    "url": "https://www.mdpi.com/2079-7737/11/10/1485",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "海燕": {
+    "broad": "海星类",
+    "family": "",
+    "label": "海燕",
+    "mode": "杂食",
+    "note": "按候选旧名 Asterina pectinifera 对应种查询，须核实海燕所指物种。",
+    "rank": "待核",
+    "ref": "Patiria pectinifera",
+    "url": "https://old.eurekamag.com/research/020/913/020913001.php",
+    "weights": {
+      "5": 1.0
+    }
+  },
+  "管缨虫": {
+    "candidate_class": "Polychaeta",
+    "candidate_family": "Sabellidae",
+    "family": "",
+    "mode": "悬浮食",
+    "note": "中文名暂按 Chone 属对应科推定，样本待核。名称参考 https://www.yantai.gov.cn/module/download/downfile.jsp?classid=0&filename=4053980e13f64922846a5204394f01d9.pdf#page=168",
+    "rank": "科",
+    "ref": "Sabellidae",
+    "url": "https://www.dcceew.gov.au/sites/default/files/env/resources/d603deda-71f4-4647-a3a8-0fe7945f5f32/files/4a-polychaetes-01-polychaeta-02.pdf#page=246",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "紫贻贝": {
+    "broad": "双壳类",
+    "family": "",
+    "label": "紫贻贝",
+    "mode": "悬浮滤食",
+    "note": "Peng 等表 1。中文名也可指 M. edulis，仅作属级参考。",
+    "rank": "属",
+    "ref": "Mytilus galloprovincialis",
+    "url": "https://doi.org/10.1111/ddi.13302",
+    "weights": {
+      "2": 1.0
+    }
+  },
+  "细丝鳃虫": {
+    "candidate_class": "Polychaeta",
+    "candidate_family": "Cirratulidae",
+    "family": "",
+    "mode": "沉积食",
+    "note": "中文名暂按 Cirratulus 属对应科推定，样本待核。名称参考 https://sthjj.weihai.gov.cn/attach/0/a2e1991aa6374219883b812331425530.pdf#page=166",
+    "rank": "科",
+    "ref": "Cirratulidae",
+    "url": "https://personal.cityu.edu.hk/apdoray/sedentary/cirratulidae.htm",
+    "weights": {
+      "3": 1.0
+    }
+  },
+  "蜗牛": {
+    "candidate_class": "Gastropoda",
+    "family": "",
+    "mode": "植食候选",
+    "note": "腹足类中陆生蜗牛多取食植物。仅按原标签推定，潮间带样品需核对。",
+    "rank": "纲",
+    "ref": "陆生腹足类",
+    "url": "https://ny.zibo.gov.cn/art/2018/8/30/art_980_1480898.html",
+    "weights": {
+      "4": 1.0
+    }
+  },
+  "蜻蜓目幼虫": {
+    "candidate_class": "Insecta",
+    "family": "",
+    "mode": "捕食",
+    "note": "按蜻蜓目水生若虫的捕食方式推定。",
+    "rank": "目",
+    "ref": "Odonata",
+    "url": "https://home.nps.gov/articles/000/nature-watch-flying-jewels-living-flashes-of-light.htm",
+    "weights": {
+      "1": 1.0
+    }
+  },
+  "鱼": {
+    "broad": "硬骨鱼类",
+    "family": "",
+    "label": "鱼",
+    "mode": "杂食、肉食及植食类型均有",
+    "note": "仅有鱼类标签，无法统一赋组。",
+    "rank": "纲",
+    "ref": "Teleostei",
+    "url": "https://uou.ac.in/sites/default/files/slm/MSCZO-606.pdf#page=140"
+  },
+  "鳞翅目昆虫": {
+    "candidate_class": "Insecta",
+    "family": "",
+    "label": "鳞翅目昆虫",
+    "mode": "多为幼虫植食，成虫可吸蜜",
+    "note": "未记生活史阶段，原编码需复核。",
+    "rank": "目",
+    "ref": "Lepidoptera",
+    "url": "https://pesticidecert.cfans.umn.edu/sites/pesticidecert.cfans.umn.edu/files/2022-04/Lepidoptera_Life_History.pdf#page=1",
+    "weights": {
+      "4": 1.0
+    }
+  }
+}

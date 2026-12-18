@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT_FILES = (".gitignore", "CHANGELOG.md", "CITATION.cff", "LICENSE", "README.md", "pyproject.toml")
 RELEASE_DIRS = (".github", "config", "data", "docs", "examples", "reproduce", "scripts", "src", "tests")
 REQUIRED_MODEL_FILES = (
-    "src/diagnose.py", "config/rules.json", "config/aliases.json", "config/guild_priors.json",
+    "src/station_report.py", "src/report.html", "src/diagnose.py", "config/rules.json", "config/diet_library.json", "config/feeding_references.json", "config/aliases.json", "config/guild_priors.json",
     "data/LICENSE-DATA.md", "data/taxonomy_snapshot.csv", "data/changjiang2-traits.csv",
     "data/changjiang2-traits-mr-scenario.csv", "data/macrozoobenthos_wadden_sea_2019.csv", "data/wadden-traits.csv",
 )

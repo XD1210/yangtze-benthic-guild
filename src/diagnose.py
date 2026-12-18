@@ -29,7 +29,7 @@ WEIGHTS = {code: "weight_" + code for code in GROUPS}
 WEIGHTS["5"] = "weight_omnivore"
 CONFIG = Path(__file__).resolve().parents[1] / "config"
 DATA = CONFIG.parent / "data"
-VERSION = "0.4.3"
+VERSION = "0.4.6"
 PENDING_FEEDING = {"混合／待判", "无采获个体", "摄食全部未归类"}
 
 
@@ -237,7 +237,7 @@ def key_for(row):
     return key
 
 
-def read_observations(path, taxon_aliases=None, merge_duplicate_taxa=False, taxonomy=None, metadata=None):
+def read_observations(path, taxon_aliases=None, merge_duplicate_taxa=False, taxonomy=None, metadata=None, points=None):
     samples, counts, masses = defaultdict(dict), defaultdict(Counter), defaultdict(dict)
     taxon_aliases = taxon_aliases or {}
     records = {}
@@ -279,8 +279,16 @@ def read_observations(path, taxon_aliases=None, merge_duplicate_taxa=False, taxo
             n += old_n
             mass = (old_mass[0] + mass[0], old_mass[1] + mass[1]) if old_mass and mass else None
         records[record_key] = (n, mass)
-    for (key, _, source_taxon), (n, mass) in records.items():
+    for (key, sample, source_taxon), (n, mass) in records.items():
         taxon = taxon_aliases.get(source_taxon, source_taxon)
+        if points is not None:
+            point_counts, point_mass, pairs = points.setdefault((*key, sample), (Counter(), Counter(), {}))
+            if n:
+                point_counts[taxon] += n
+            if mass:
+                point_mass[taxon] += sum(mass) / 2
+                old = pairs.get(taxon, (0, 0., 0.))
+                pairs[taxon] = (old[0] + n, old[1] + mass[0], old[2] + mass[1])
         if n:
             counts[key][taxon] += n
         if mass:
@@ -295,29 +303,65 @@ def read_observations(path, taxon_aliases=None, merge_duplicate_taxa=False, taxo
     return samples, counts, masses
 
 
-def complete_traits(traits, trait_names, observations, sources, prior_config):
+def read_diets(path, taxonomy):
+    """Join verified names to dietary evidence without inferring diet from a name fragment."""
+    config = json.loads(path.read_text(encoding="utf-8-sig"))
+    diets = {}
+    for scientific, record in config["species"].items():
+        code = config["modes"][record["mode"]]
+        key = scientific.casefold()
+        if (len(scientific.split()) != 2 or key in diets or code not in TYPES
+                or not all(record[k].strip() for k in ("source", "phylum", "class", "family"))):
+            raise ValueError(f"{scientific}: 食性库学名、分类、来源或组别无效")
+        info = Taxon(scientific, record["phylum"], record["class"], record["family"], scientific.split()[0])
+        for name in [scientific, *record["names"]]:
+            known = taxonomy.setdefault(name, info)
+            if any(a and a.casefold() != b.casefold() for a, b in zip(known, info)):
+                raise ValueError(f"{name}: 食性库与分类库冲突，请核实分类或关闭食性库")
+            taxonomy[name] = info
+        diets[key] = (info, code, record)
+    return diets
+
+
+def complete_traits(traits, trait_names, observations, sources, prior_config, diets=None):
     by_name = defaultdict(list)
     for taxon, info in trait_names.items():
         if info.scientific_name:
             by_name[info.scientific_name.casefold()].append(taxon)
     for taxon, info in observations.items():
         if taxon in traits:
-            declared = trait_names[taxon].scientific_name
-            if declared and info.scientific_name and declared.casefold() != info.scientific_name.casefold():
-                raise ValueError(f"{taxon}: 样方学名与性状学名冲突")
-            if traits[taxon][3]:
-                validate_bivalve_taxonomy(taxon, info, trait_names[taxon])
+            declared = trait_names[taxon]
+            if any(a and b and a.casefold() != b.casefold() for a, b in zip(declared, info)):
+                raise ValueError(f"{taxon}: 样方学名或分类与性状冲突")
+            info = Taxon(*(a or b for a, b in zip(info, declared)))
+            observations[taxon] = info
+        else:
+            matches = by_name.get(info.scientific_name.casefold(), [])
+            if len(matches) > 1:
+                raise ValueError(f"{taxon}: 学名对应多条性状：{', '.join(matches)}")
+            if matches:
+                traits[taxon] = traits[matches[0]]
+                sources[taxon] = sources[matches[0]]
+            else:
+                sources[taxon] = "unknown"
+        current = traits.get(taxon)
+        if current:
+            if current[3]:
+                validate_bivalve_taxonomy(taxon, info)
+                continue
+            if current[0].get("U") != 1 or sources[taxon] != "unknown":
+                continue
+        diet = (diets or {}).get(info.scientific_name.casefold())
+        if diet:
+            reference, code, _ = diet
+            if any(a and a.casefold() != b.casefold() for a, b in zip(info, reference)):
+                raise ValueError(f"{taxon}: 分类地位与食性证据冲突")
+            observations[taxon] = reference
+            traits[taxon] = ({code: 1.0}, *(current[1:] if current else (None, None, False, "")))
+            sources[taxon] = "species_evidence"
             continue
-        matches = by_name.get(info.scientific_name.casefold(), [])
-        if len(matches) > 1:
-            raise ValueError(f"{taxon}: 学名对应多条性状：{', '.join(matches)}")
-        if matches:
-            traits[taxon] = traits[matches[0]]
-            if traits[taxon][3]:
-                validate_bivalve_taxonomy(taxon, info, trait_names[matches[0]])
-            sources[taxon] = sources[matches[0]]
+        if current:
             continue
-        sources[taxon] = "unknown"
         for rank, name in (("genus", info.genus), ("family", info.family)):
             prior = prior_config.get(rank, {}).get(name, {})
             if prior.get("use") != "prior" or prior.get("n", 0) < 2 or prior.get("dispersion", 1) > .35:
@@ -413,8 +457,8 @@ def assess_feeding(amounts, traits, rules, food_source):
     for name, overrides in rules["feeding_scenarios"].items():
         alternative = group_counts(amounts, traits, bivalve_weights, overrides, bivalve_overrides)
         _, after = leaders({code: sum(items.values()) for code, items in alternative.items()})
-        if after != first:
-            changes.append(name + " → " + "＋".join(GROUPS[code] for code in after))
+        if set(after) != set(first):
+            changes.append(name + " → " + ("＋".join(GROUPS[code] for code in after) or "无已归类组"))
     label = "混合／待判"
     meets_gap = gap + 1e-9 >= rules["dominant_gap"]
     if not n:
@@ -553,11 +597,88 @@ def validate_bivalve_rules(rules, traits):
             print(f"警告：双壳类权重覆盖项 {taxon} 未在性状表中找到", file=sys.stderr)
 
 
+RANK_SOURCE = {"门": "reviewed_phylum", "亚目": "reviewed_suborder", "种": "reviewed_species", "属": "reviewed_genus", "科": "reviewed_family",
+               "总科": "reviewed_superfamily", "目": "reviewed_order", "纲": "reviewed_class",
+               "待核": "reviewed_candidate"}
+INFERRED = {"genus_prior", "family_prior"} | (set(RANK_SOURCE.values()) - {"reviewed_species"})
+
+
+def apply_references(references, observations, traits, sources, rules, mode, orders):
+    """Apply curated evidence before diagnosis, leaving the underlying specimen ID unchanged."""
+    matched = {}
+    rollback = {}
+    fallback = references.get("_fallbacks", {})
+    specific = rules.setdefault("bivalve_feeding_overrides", {})
+    for name, info in observations.items():
+        ref = references.get(info.scientific_name or name, {})
+        if ref.get("label", name) != name or (ref.get("family") and info.family and info.family != ref["family"]):
+            ref = {}
+        current = traits.get(name, ({"U": 1}, None, None, False, ""))
+        unknown = current[0].get("U") == 1 and sources[name] == "unknown"
+        if unknown and not (ref.get("weights") or ref.get("group")):
+            for level, value in (("genus", info.genus), ("family", info.family),
+                                 ("order", orders.get(name)), ("class", info.taxon_class)):
+                candidate = fallback.get(level, {}).get(value)
+                if value and candidate:
+                    ref = candidate
+                    break
+        family = ref.get("family") or ref.get("candidate_family")
+        if (family and info.family and family != info.family) or (
+                info.taxon_class and ref.get("candidate_class", info.taxon_class) != info.taxon_class):
+            continue
+        matched[name] = ref
+        weights = ref.get("weights") or ({ref["group"]: 1.0} if ref.get("group") else {})
+        if not weights or mode == "input":
+            continue
+        rank = ref["rank"]
+        if mode == "species" and rank != "种":
+            continue
+        if not unknown and not ref.get("weights"):
+            continue
+        if rank != "种" and sources[name] in {"measured", "species_evidence"}:
+            continue
+        if (rank not in RANK_SOURCE or not isinstance(weights, dict) or not set(weights) <= TYPES.keys()
+                or not all(type(v) in (int, float) and 0 <= v <= 1 for v in weights.values())
+                or not isclose(sum(weights.values()), 1) or not ref["url"].startswith("https://")):
+            raise ValueError(f"{name}: 参考分组或证据来源无效")
+        if current[3]:
+            if name in specific:
+                continue
+            specific[name] = weights
+        for scenario, code in ref.get("alternatives", {}).items():
+            if code not in TYPES or not scenario.strip():
+                raise ValueError(f"{name}: 备选摄食方式无效")
+            rules["feeding_scenarios"].setdefault(scenario, {})[name] = {code: 1.0}
+        if not current[3] and all(current[0].get(g, 0) == weights.get(g, 0) for g in GROUPS):
+            if sources[name] in {"measured", "species_evidence"}:
+                continue
+        if rank != "种" and current[0] != weights:
+            rollback[name] = current[0]
+        traits[name] = (weights, *current[1:])
+        sources[name] = RANK_SOURCE[rank]
+    if rollback:
+        rules["feeding_scenarios"]["撤回间接食性推断"] = rollback
+    return matched
+
+
+def add_audit(rows, counts, observations, traits, sources):
+    for row in rows:
+        counts_for_unit = counts[tuple(row[field] for field in UNIT)]
+        unresolved = sorted(t for t in counts_for_unit if not observations[t].scientific_name)
+        unclassified = sorted((t for t in counts_for_unit if t not in traits or traits[t][0].get("U", 0) > 0),
+                              key=lambda t: (-counts_for_unit[t], t))
+        inferred = [t for t in counts_for_unit if sources[t] in INFERRED]
+        share = sum(counts_for_unit[t] for t in inferred) / row["total_count"] if row["total_count"] else None
+        row.update(unclassified_taxa="；".join(unclassified[:5]), name_unresolved="；".join(unresolved),
+                   inferred_taxon_count=len(inferred), inferred_individual_share=share,
+                   inferred_high_share="是" if share is not None and share > .3 else "")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", action="version", version=VERSION)
     parser.add_argument("--samples", type=Path, required=True)
-    parser.add_argument("--traits", type=Path, required=True)
+    parser.add_argument("--traits", type=Path, help="可选。省略时仅依据证据库，无 M/R 评分")
     parser.add_argument("--rules", type=Path, default=CONFIG / "rules.json")
     parser.add_argument("--aliases", type=Path, default=CONFIG / "aliases.json")
     parser.add_argument("--merge-duplicate-taxa", action="store_true")
@@ -569,26 +690,55 @@ def main():
     parser.add_argument("--guild-audit", type=Path, help="导出逐类群食性来源和学名解析状态")
     parser.add_argument("--unresolved-output", type=Path, help="导出未解析学名的类群 CSV")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--report-dir", type=Path, help="导出离线结论页、整站结果、指数与补充判读")
+    library = parser.add_mutually_exclusive_group()
+    library.add_argument("--diet-library", type=Path, default=CONFIG / "diet_library.json")
+    library.add_argument("--no-diet-library", dest="diet_library", action="store_const", const=None,
+                         help="关闭种级食性证据补全，复核输入编码")
+    parser.add_argument("--references", type=Path, default=CONFIG / "feeding_references.json")
+    options = parser.add_mutually_exclusive_group()
+    options.add_argument("--reference-mode", choices=("literature", "species", "input"),
+                         help="文献优先含间接推断、仅种级修正或不采用参考表修正")
+    options.add_argument("--use-reviewed", dest="reference_mode", action="store_const", const="literature")
+
     args = parser.parse_args()
     try:
         output_paths = [path.resolve() for path in (args.output, args.guild_audit, args.unresolved_output) if path]
+        if args.report_dir:
+            import station_report
+            output_paths.extend((args.report_dir / name).resolve() for name in station_report.FILES)
         input_paths = {path.resolve() for path in (
             args.samples, args.traits, args.rules, args.aliases, args.food_evidence,
-            args.taxonomy, args.crosswalk, args.guild_priors,
+            args.taxonomy, args.crosswalk, args.guild_priors, args.diet_library, args.references,
         ) if path}
         if len(set(output_paths)) != len(output_paths) or input_paths.intersection(output_paths):
             raise ValueError("各输出文件须使用不同路径，且须与输入文件分开")
         rules = json.loads(args.rules.read_text(encoding="utf-8-sig"))
         aliases = read_aliases(args.aliases)
         taxonomy = read_taxonomy(args.taxonomy, args.crosswalk, aliases)
+        diets = read_diets(args.diet_library, taxonomy) if args.diet_library else {}
         trait_names, observations, sources = {}, {}, {}
-        traits = read_traits(args.traits, aliases, taxonomy, trait_names, sources)
+        traits = read_traits(args.traits, aliases, taxonomy, trait_names, sources) if args.traits else {}
         validate_bivalve_rules(rules, traits)
+        points = {} if args.report_dir else None
         samples, counts, masses = read_observations(
-            args.samples, aliases, args.merge_duplicate_taxa, taxonomy, observations
+            args.samples, aliases, args.merge_duplicate_taxa, taxonomy, observations, points
         )
         priors = json.loads(args.guild_priors.read_text(encoding="utf-8-sig")) if args.infer_guilds else {}
-        complete_traits(traits, trait_names, observations, sources, priors)
+        original = {t: value[0] for t, value in traits.items()}
+        complete_traits(traits, trait_names, observations, sources, priors, diets)
+        references = json.loads(args.references.read_text(encoding="utf-8-sig"))
+        if not args.reference_mode:
+            args.reference_mode = "literature" if args.references == CONFIG / "feeding_references.json" else "input"
+        orders = {}
+        if references.get("_fallbacks", {}).get("order"):
+            for item in read_csv(args.samples, ()):
+                if item.get("order"):
+                    label = item.get("taxon") or item.get("scientific_name")
+                    key = aliases.get(label, label)
+                    if orders.setdefault(key, item["order"]) != item["order"]:
+                        raise ValueError(f"{key}: 目级信息冲突")
+        matched = apply_references(references, observations, traits, sources, rules, args.reference_mode, orders)
         evidence = {}
         if args.food_evidence:
             for row in read_csv(args.food_evidence, (*UNIT, "source")):
@@ -601,17 +751,11 @@ def main():
         rows = [diagnose(key, samples[key], counts[key], masses[key], traits, rules, evidence.get(key, ""))
                 for key in sorted(samples)]
         rank_bpc(rows, rules)
-        for row in rows:
-            counts_for_unit = counts[tuple(row[field] for field in UNIT)]
-            unresolved = sorted(t for t in counts_for_unit if not observations[t].scientific_name)
-            unclassified = sorted((t for t in counts_for_unit if t not in traits or traits[t][0].get("U", 0) > 0),
-                                  key=lambda t: (-counts_for_unit[t], t))
-            inferred = [t for t in counts_for_unit if sources[t] in {"genus_prior", "family_prior"}]
-            share = sum(counts_for_unit[t] for t in inferred) / row["total_count"] if row["total_count"] else None
-            row.update(unclassified_taxa="；".join(unclassified[:5]), name_unresolved="；".join(unresolved),
-                       inferred_taxon_count=len(inferred), inferred_individual_share=share,
-                       inferred_high_share="是" if share is not None and share > .3 else "")
-        for level in ("genus_prior", "family_prior"):
+        add_audit(rows, counts, observations, traits, sources)
+        if args.report_dir:
+            station_report.build(sys.modules[__name__], args, samples, counts, masses, points, traits,
+                                 rules, rows, observations, sources, original, diets, matched, aliases)
+        for level in ("species_evidence", "genus_prior", "family_prior"):
             assigned = sorted(t for t in observations if sources[t] == level)
             if assigned:
                 print(f"{level} 补全 {len(assigned)} 个类群：{'、'.join(assigned)}", file=sys.stderr)

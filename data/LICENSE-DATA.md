@@ -15,3 +15,5 @@
 模型默认读取随附的 `data/vernacular_crosswalk.csv`。只省略命令行的 `--crosswalk` 参数时，模型仍会读取默认文件。若使用不含该数据的副本，模型会提示并仅用 `taxonomy_snapshot.csv`、输入表里的学名和别名配置继续解析。也可通过 `--crosswalk` 提供有相应用途授权的对照表。
 
 引用中文名对照库时，请保留 The Biodiversity Committee of Chinese Academy of Sciences（2024）、*Catalogue of Life China 2023 Annual Checklist* v1.1、CAS、来源链接和许可证，并注明项目组对照处理。使用 WoRMS 匹配记录时，请保留 WoRMS Editorial Board、访问日期和 DOI。瓦登海原始调查数据建议引用 Dewenter 等（2023）的数据集。 [名录推荐引用](https://www.gbifchina.org.cn/resource?r=chinacol2023&v=1.1) · [WoRMS 推荐引用](https://www.marinespecies.org/aphia.php?p=cite) · [瓦登海数据集](https://doi.org/10.5061/dryad.g4f4qrfvd)
+
+证据配置 config/feeding_references.json 中各项附原资料链接。功能编码及外推为本项目解释。上游文献及数据库按各自条款使用，分类名称的来源见中文对照库和分类学快照。

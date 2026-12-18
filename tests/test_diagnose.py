@@ -118,7 +118,13 @@ class DiagnoseTests(unittest.TestCase):
             self.assertEqual(merged["total_count"], "5")
             self.assertEqual(merged["community_top_share"], "1.0")
             self.assertEqual(merged["feeding_classified_coverage"], "1.0")
-            self.assertEqual(merged["share_2"], "0.5")
+            self.assertEqual(float(merged["share_2"]), 1)
+            subprocess.run([sys.executable, str(ROOT / "src" / "diagnose.py"), "--samples", str(samples),
+                            "--rules", str(rules), "--output", str(output), "--traits", str(traits),
+                            "--reference-mode", "input"], check=True, capture_output=True)
+            with output.open(encoding="utf-8-sig", newline="") as file:
+                legacy = list(csv.DictReader(file))[-1]
+            self.assertEqual(legacy["share_2"], "0.5")
             self.assertEqual(merged["bpc_top_taxa"], "焦河篮蛤")
             self.assertEqual(merged["bpc_individual_coverage"], "0.6")
             self.assertAlmostEqual(float(merged["bpc_low"]), 2 * 6 ** .5)

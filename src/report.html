@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生态功能分工 · v0.46</title>
+<style>
+body{margin:0;background:#f3f6f5;color:#153b3d;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+header{background:#103b40;color:white;padding:26px 4%}h1,h2,p{margin:4px 0}h2{font-size:17px;margin-top:24px}
+main{margin:20px 4%}select,a{color:#116861;background:white;border:1px solid #ccddda;border-radius:6px;padding:7px 12px;font:inherit;margin:4px;text-decoration:none}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px}article{overflow:auto;border-radius:10px;margin:10px 0}
+table{width:100%;background:white;border-collapse:collapse;text-align:left;min-width:1010px}
+td,th{border-bottom:1px solid #e3eeea;padding:14px 12px;vertical-align:top}th{background:#dcebe7}
+td:first-child{font-size:19px;font-weight:700}b{color:#086d64;font-size:23px}small,summary{color:#527173;font-size:13px}
+summary{cursor:pointer}strong,small{display:block}em{font-style:normal;color:#a35516}
+progress{accent-color:#0c8174;width:105px;display:block;height:9px}tr:hover td{background:#f7fbfa}
+.panel{background:white;padding:17px 20px;border-radius:12px;margin:12px 0;border:1px solid #dfe8e6}
+.scale{display:grid;grid-template-columns:10% 29% 1fr;gap:16px;align-items:center;padding:6px 0;font-variant-numeric:tabular-nums}
+.scale>span{min-width:0;overflow-wrap:anywhere}.score,.stack,.band,.legend{display:flex;align-items:center;gap:8px}
+.score>span{width:52px;text-align:right;font-weight:bold}.band,.stack{height:20px;gap:0;border-radius:4px;overflow:hidden;background:#edf1f2;flex:1}
+.band i{background:#136d71;height:100%}.stack i{height:100%;display:flex;align-items:center;justify-content:center;color:white;font:600 12px system-ui}
+.legend{flex-wrap:wrap;font-size:13px;gap:6px 16px;margin:10px 0}.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px}
+.badge{font-size:12px;font-weight:bold;color:#8a4110;background:#fff0de;padding:2px 6px;border-radius:4px;margin-left:4px}
+#notes details{border-top:1px solid #e2eae8;padding:10px 0}#notes summary{font-size:15px;color:#153b3d}#notes li{margin-bottom:5px}
+@media(max-width:660px){.scale{grid-template-columns:15% 1fr;gap:6px}.scale>.mix{grid-column:2}.scale.head{display:none}.panel{padding:10px}.stack i{font-size:10px}}
+ .audit summary{font-size:15px;color:#103b40;padding:12px 0;border-top:1px solid #e2eae8}
+.audit summary span{display:inline-block;margin-right:16px;font-variant-numeric:tabular-nums}
+.audit summary:hover,.audit summary:focus{background:#f1f8f7}
+.audit table{min-width:830px;font-variant-numeric:tabular-nums}
+.audit .band{height:7px;margin-top:6px;min-width:90px}
+.audit .pair{display:inline-flex;width:140px;height:10px;background:#edf1f2;border-radius:4px;overflow:hidden}
+.check{color:#974600}.search{color:#245f90}
+.audit td{overflow-wrap:anywhere;max-width:235px}
+</style>
+<header>潮间带底栖功能诊断　 /　 v0.46　 /　 <!--MODE--><h1>整站生态功能分工</h1></header>
+<main><nav><label>批次<select id="batch"></select></label><label>口径<select id="mode"><option>个体数</option><option>配对质量</option></select></label>
+<label>权重<select id="weight"><option>采样面积</option><option>等权</option><option>按当前总量</option></select></label>
+<a href="index.csv">指数与分工 ↓</a><a href="review.csv">补充判读 ↓</a><a href="stations.csv">整站明细 ↓</a><a href="contributions.csv">类群贡献排名 ↓</a><a href="#notes">查看标注解读 ↓</a></nav>
+<p>同区域、同批次、同层级按试行指数降序。面积指采样面积。样点旁列出权重、个体数和配对质量。</p>
+<section id="view"></section><section id="notes"></section><p><a href="evidence.csv">按类群查看食性证据 ↓</a><a href="encoding.csv">下载逐样点分类与食性依据 ↓</a></p>
+<details><summary>如何读懂指数、互补倍数与补充判读</summary>
+<p>五组归类占比归一化后计算有效功能数 D = exp(−Σp ln p)，完整性 = 25 × (D − 1)，均匀度 = D / 检出组数。0 表示单组独占，100 表示五组等占，缺数据不计分。指数未校准生态健康等级。</p>
+<p>互补倍数为整站有效功能数除以点内有效功能数的加权几何平均。1 表示有效点组成相同或只有一个有效点。有效归类权重低或称重缺失时须谨慎比较。</p>
+<p>样点组合按原判定累计权重，混合／待判的补充解释仅供探索。合并列重新汇总原始数据，底床再搬运潜力（BPc）独立筛选。单样方不筛选局部潜力。</p></details></main>
+<script>
+const {rows,notes,coverage,gap,contributions}=/*DATA*/;
+const $=id=>document.getElementById(id),pct=x=>x==null?'—':(100*x).toFixed(1)+'%';
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+for(const date of [...new Set(rows.map(r=>r.日期))].sort().reverse()) $('batch').add(new Option(date,date));
+const colors=['#a44930','#2d70a0','#926018','#197263','#7552a0'];
+const groups=['捕食食腐','悬浮转移','碎屑利用','生产耦合','杂食'];
+const names=['捕食／食腐','悬浮食','沉积／碎屑食','植食／刮食','杂食'];
+const badge=code=>code?'<a class="badge" href="#notes">['+esc(code)+']</a>':'';
+function chart(v){
+ const legend=names.map((g,i)=>'<span><i style="background:'+colors[i]+'"></i>'+g+'</span>').join('');
+ return '<div class="panel"><strong>完整性与摄食组构成</strong><div class="legend">'+legend+'</div>'+
+ '<div class="scale head"><span>站位</span><span>完整性　0 — 100</span><span>已归类部分的五组占比　0 — 100%</span></div>'+
+ v.map(r=>{
+ const score=r.功能完整性指数;
+ const hint=groups.map((g,i)=>names[i]+' '+pct(r[g])).join('　');
+ const stacks=groups.map((g,i)=>'<i style="background:'+colors[i]+';width:'+100*r[g]+'%">'+(r[g]>=.14?Math.round(r[g]*100)+'%':'')+'</i>').join('');
+ return '<div class="scale"><strong>'+esc(r.站位)+'</strong><span class="score"><span>'+(score==null?'—':score.toFixed(2))+
+ '</span><span class="band"><i style="width:'+(score??0)+'%"></i></span></span><span class="mix">'+
+ (score==null?'无有效归类数据':'<span class="stack" role="img" aria-label="'+hint+'" title="'+hint+'">'+stacks+'</span>')+'</span></div>'
+ }).join('')+'<small>彩条显示加权后已归类的摄食组成。悬停查看精确占比。下表的站内组合按样点判定统计，分母包括待判和缺测点。</small></div>'
+}
+function explain(mode){
+ const items=notes.filter(n=>n.日期===$('batch').value&&n.口径===mode);
+ const reasons=[
+ ['A','归类覆盖不足','至少两组有贡献且距首位不足 '+(100*gap).toFixed(1)+' 个百分点，但已归类比例低于 '+pct(coverage)+'。先核查未归类的主要类群，再判断是否混合。',n=>'归类 '+pct(n.归类覆盖)+'，前两组相差 '+n.领先第2位_百分点.toFixed(2)+' 个百分点'],
+ ['B','未归类占比足以抵消领先幅度','若把未归类部分全部分给第二位，第二位可能追平或超过首位。这个极端情景用于检查结论是否稳健。',n=>'未归类 '+pct(n.未归类)+'，领先 '+n.领先第2位_百分点.toFixed(2)+' 个百分点'],
+ ['C','编码敏感 · 首位随编码改变','同一份样品换用备选摄食权重，第一名或并列第一的组别发生变化。标为主因时保留待判，其他情况保留原结论并提示敏感性。可优先核对下列情景涉及的类群。',n=>'原首位 '+(n.首位||'无')+'。'+n.编码敏感],
+ ['D','缺少可用数据','没有采获、无有效配对质量或全部未归类。缺数据时无法推断功能缺失。',n=>n.补充判读],
+ ['E','仅有首位倾向','现有证据不足以补充判为主导。四个样方的双侧置换检验最小 P 为 0.125，未显著也不能证明各组相同。',n=>n.首位+'居首，'+n.样方数+' 个样方，'+n.检验]
+ ];
+ return '<h2>标注与解读 · '+esc($('batch').value)+' · '+mode+'</h2><div class="panel"><p>按样点和整站分别统计。一个单元可同时有多项标注，展开查看触发数据。权重只影响组合和指数。</p>'+
+ reasons.map(([code,title,why,detail])=>{
+ const list=items.filter(n=>n.标注.includes(code)),stations=list.filter(n=>n.层级==='整站').length;
+ return '<details><summary><span class="badge">'+code+'</span> '+title+'　样点 '+(list.length-stations)+' · 整站 '+stations+'</summary><ul>'+
+ list.map(n=>'<li>'+esc([n.区域,n.站位,n.单元].join(' / '))+'　'+(n.主因===code?'待判主因 · ':'')+esc(detail(n))+'</li>').join('')+'</ul></details><small>'+why+'</small>'
+ }).join('')+'</div>'
+}
+const precise=x=>x==null?'—':x>0&&x<.0001?'&lt;0.01%':(100*x).toFixed(2)+'%';
+const key=r=>JSON.stringify([r.区域,r.日期,r.站位,r.口径]);
+const lists=new Map();
+for(const c of contributions){
+ if(!lists.has(key(c))) lists.set(key(c),[]);
+ lists.get(key(c)).push(c);
+}
+function ranking(v){
+ return '<div class="panel audit"><strong>间接推断来源与类群贡献排名</strong>'+
+ '<p>展开站位查看明细。色条以整站为 100%，灰色代表其余记录，含未归类。排名仅统计实际采用间接推断的类群。</p>'+
+ '<small>橙色 · 缺少确定种名或名称待核，先核对名录和鉴定记录。蓝色 · 已解析种名，先补查该种食性文献。切换口径会重新排名，样点权重不影响这里的统计。</small>'+
+ [...v].sort((a,b)=>(b.整站间接推断占比??-1)-(a.整站间接推断占比??-1)).map(r=>{
+ const items=lists.get(key(r))||[],a=r.整站鉴定待核占比,b=r.整站食性待查占比;
+ const id='rank'+rows.indexOf(r);
+ if(!items.length)return '<p>'+esc(r.站位)+'　'+(a==null?'无可用'+r.口径:'无间接推断记录')+'</p>';
+ const row=c=>'<tr><td>'+c.排名+'</td><td><strong>'+esc(c.原名)+'</strong><small>'+esc(c.学名||'学名待核')+'</small></td>'+
+ '<td>'+Number(c.贡献量.toPrecision(9))+' '+c.单位+'<small>'+esc(c.样点分布)+'</small>'+(c.样方分布!==c.样点分布?'<details><summary>样方明细</summary>'+esc(c.样方分布)+'</details>':'')+'</td><td>'+precise(c.占整站)+'</td>'+
+ '<td>'+precise(c.占间接推断)+'<span class="band"><i style="width:'+100*c.占间接推断+'%;background:'+(c.优先工作==='补查食性文献'?'#3376a6':'#c16c23')+'"></i></span></td>'+
+ '<td>'+esc(c.证据层级)+' · '+esc(c.参考对象||'参照未列')+'<small>'+esc(c.模型实际权重)+'</small></td>'+
+ '<td><strong class="'+(c.优先工作==='补查食性文献'?'search':'check')+'">'+esc(c.优先工作)+'</strong><small>'+esc(c.推断原因)+'</small></td></tr>';
+ return '<details id="'+id+'"><summary><span>'+esc(r.站位)+'　间接推断 '+precise(r.整站间接推断占比)+'</span>'+
+ '<span class="pair"><i style="background:#c16c23;width:'+100*a+'%"></i><i style="background:#3376a6;width:'+100*b+'%"></i></span>'+
+ '<span class="check">鉴定待核 '+precise(a)+'</span><span class="search">食性待查 '+precise(b)+'</span>'+
+ '<span>首位 '+esc(items[0].原名)+' · 占间接推断 '+precise(items[0].占间接推断)+'</span></summary>'+
+ '<p>间接推断合计 '+Number(items[0].间接推断总量.toPrecision(9))+' / '+Number(items[0].整站总量.toPrecision(9))+' '+items[0].单位+
+ (r.缺称重个体&&r.口径==='配对质量'?'，缺称重 '+r.缺称重个体+' 个体未计入':'')+'</p>'+
+ '<article><table><thead><tr><th>排名</th><th>类群</th><th>贡献量与分布</th><th>占整站</th><th>占间接推断</th><th>依据与功能编码</th><th>建议优先工作</th></tr></thead><tbody>'+
+ items.map(row).join('')+'</tbody></table></article></details>'
+ }).join('')+'</div>'
+}
+function line(r){
+ const score=r.功能完整性指数;
+
+ return '<tr><td>'+esc(r.站位)+'</td><td>'+(score==null?'无法计算':'<b>'+score.toFixed(2)+'</b><progress max="100" value="'+score+'"></progress>')+
+ '<small>互补 '+(r.样点间互补倍数??'—')+' ×<br>均匀度 '+pct(r.均匀度)+'<br>归类权重 '+pct(r.有效归类权重占比)+'<br>有效点 '+r.有效点数+'/'+r.总点数+'</small>'+
+ (r.缺称重个体?'<em>缺称重 '+r.缺称重个体+' 个体</em>':'')+'</td><td>'+
+ esc(r.样点分工).split('\n').map(s=>{const i=s.lastIndexOf('  |  ');return '<strong>'+s.slice(0,i).replace(/ \[([A-E ]+)\]$/,(_,code)=>badge(code))+'</strong><small>'+s.slice(i+5)+'</small>'}).join('')+
+ '</td><td style="max-width:270px">'+esc(r.组合)+'<small>单一主导 '+r.主导类型数+' 种 · 权重 '+pct(r.单一主导权重)+'</small>'+
+ '<details><summary>检出 '+(r.检出功能组数??'—')+' 组 · 查看占比</summary>'+groups.map(g=>g+' '+pct(r[g])).join('<br>')+'</details></td>'+
+ '<td><strong>'+esc(r.整站合并)+badge(r.整站标注)+'</strong>'+esc(r.合并补充)+'<small>整站间接推断 '+precise(r.整站间接推断占比)+
+ (r.整站间接推断占比?'<br><span class="check">鉴定待核 '+precise(r.整站鉴定待核占比)+'</span> · <span class="search">食性待查 '+precise(r.整站食性待查占比)+'</span><br><a style="display:inline-block" href="#rank'+rows.indexOf(r)+'">'+esc(r.首要间接推断类群)+' 等 · 查看排名 ↓</a>':'')+'<br>整站 BPc · '+esc(r.整站BPc)+'</small>'+
+ (r.局部再搬运潜力?'<em>局部再搬运潜力 · '+esc(r.局部再搬运潜力)+'</em>':'')+'</td></tr>'
+}
+function render(){
+ const expanded=new Set([...document.querySelectorAll('.audit details[id][open]')].map(el=>{
+ const r=rows[Number(el.id.slice(4))];return JSON.stringify([r.区域,r.日期,r.站位])
+ }));
+ const sets=new Map(),mode=$('mode').value,weight=$('weight').selectedIndex===2?mode:$('weight').value;
+ for(const r of rows){
+  if(r.日期!==$('batch').value||r.口径!==mode||r.权重!==weight)continue;
+  const k=r.区域+' · '+r.尺度;
+  if(!sets.has(k))sets.set(k,[]);
+  sets.get(k).push(r)
+ }
+ for(const v of sets.values())v.sort((a,b)=>(b.功能完整性指数??-1)-(a.功能完整性指数??-1));
+ $('notes').innerHTML=explain(mode);
+ $('view').innerHTML=[...sets].sort(([a],[b])=>Number(a.endsWith('（探索）'))-Number(b.endsWith('（探索）'))).map(([k,v])=>'<h2>'+esc(k)+'　'+v.length+' 站</h2>'+chart(v)+'<article><table><thead><tr><th>站位</th><th>完整性 / 100</th><th>样点分工与补充判读</th><th>站内组合</th><th>整站合并参考</th></tr></thead><tbody>'+
+ v.map(line).join('')+'</tbody></table></article>'+ranking(v)).join('')
+ for(const el of document.querySelectorAll('.audit details[id]')){
+  const r=rows[Number(el.id.slice(4))];el.open=expanded.has(JSON.stringify([r.区域,r.日期,r.站位]));
+ }
+}
+$('view').addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#rank"]');
+ if(a)$(a.hash.slice(1)).open=true;
+});
+document.querySelectorAll('select').forEach(el=>el.onchange=render);render()
+</script></html>

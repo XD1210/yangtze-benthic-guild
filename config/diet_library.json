@@ -1,0 +1,46 @@
+{
+  "modes": {
+    "捕食": "1",
+    "滤食": "2",
+    "沉积食": "3",
+    "刮食": "4",
+    "杂食": "5"
+  },
+  "species": {
+    "Odontamblyopus rubicundus": {
+      "names": [
+        "红狼牙虾虎鱼"
+      ],
+      "phylum": "Chordata",
+      "class": "Teleostei",
+      "family": "Oxudercidae",
+      "mode": "捕食",
+      "note": "食物包括甲壳类和鱼类。历史记录存在近似种混用，需核对样品鉴定。",
+      "source": "https://www.shanwei.gov.cn/attachment/0/67/67331/1116407.pdf#page=41"
+    },
+    "Luciogobius guttatus": {
+      "names": [
+        "竿虾虎鱼"
+      ],
+      "phylum": "Chordata",
+      "class": "Teleostei",
+      "family": "Oxudercidae",
+      "mode": "捕食",
+      "note": "潮池食性研究记录动物性饵料。历史中文标签按分类快照匹配，需复核鉴定。",
+      "source": "https://kiss.kstudy.com/Detail/Ar?key=3270510"
+    },
+    "Hypophthalmichthys molitrix": {
+      "names": [
+        "鲢",
+        "鲢鱼",
+        "白鲢"
+      ],
+      "phylum": "Chordata",
+      "class": "Teleostei",
+      "family": "Xenocyprididae",
+      "mode": "滤食",
+      "note": "按滤取悬浮藻类的摄食方式分组。科名采用 Eschmeyer 体系。",
+      "source": "https://www.ihb.cas.cn/kxcb_1/kxcb/202311/t20231128_6938486.html"
+    }
+  }
+}

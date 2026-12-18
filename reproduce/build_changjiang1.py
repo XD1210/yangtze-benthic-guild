@@ -36,9 +36,9 @@ SPRING_LAYOUTS = {
 }
 
 
-def survey_rows(path, sheet, year, batch_field, fields):
+def survey_rows(source_region, path, sheet, year, batch_field, fields):
     for row in named_workbook_rows(path, sheet, "区域", batch_field, *fields):
-        if row.get("区域") == REGION and row.get(batch_field, "").startswith(year):
+        if row.get("区域") == source_region and row.get(batch_field, "").startswith(year):
             yield row
 
 
@@ -77,17 +77,17 @@ def raw_2019_samples(path):
                         yield sample, total, individuals, mass
 
 
-def sample_rows(observations, bpc, year, archive=None):
+def sample_rows(observations, bpc, year, archive=None, source_region=REGION):
     area = {}
     unit_totals = {}
     unit_fields = (*SAMPLE_KEY[:3], "有效样方数", "采样面积 m²", "总个体数")
-    for row in survey_rows(observations, "站位批次功能", year, unit_fields[0], unit_fields[1:]):
+    for row in survey_rows(source_region, observations, "站位批次功能", year, unit_fields[0], unit_fields[1:]):
         unit = tuple(row.get(field, "") for field in SAMPLE_KEY[:3])
         area[unit] = Decimal(row["采样面积 m²"]) / count(row["有效样方数"])
         unit_totals[unit] = (count(row["有效样方数"]), count(row["总个体数"]))
 
     ledger = {}
-    for row in survey_rows(observations, "样方台账", year, SAMPLE_KEY[0], (*SAMPLE_KEY[1:], "总个体")):
+    for row in survey_rows(source_region, observations, "样方台账", year, SAMPLE_KEY[0], (*SAMPLE_KEY[1:], "总个体")):
         sample = tuple(row.get(field, "") for field in SAMPLE_KEY)
         if sample in ledger or not sample[-1]:
             raise ValueError(f"样方台账编号为空或重复：{sample}")
@@ -95,15 +95,15 @@ def sample_rows(observations, bpc, year, archive=None):
 
     counts = defaultdict(Counter)
     fields = (*SAMPLE_KEY[1:], "分析类群", "个体数")
-    for row in survey_rows(observations, "正计数明细", year, SAMPLE_KEY[0], fields):
+    for row in survey_rows(source_region, observations, "正计数明细", year, SAMPLE_KEY[0], fields):
         counts[tuple(row.get(field, "") for field in SAMPLE_KEY)][row["分析类群"]] += count(row["个体数"])
     if not ledger or counts.keys() - ledger.keys():
-        raise ValueError(f"{year} 年缺样方台账，或计数明细包含台账外样方")
+        raise ValueError(f"{year} 年缺样方台账，或计数明细包含台账外样方，请核对 --source-region 和年份")
 
     paired_counts = Counter()
     paired_masses = defaultdict(lambda: (Decimal(0), Decimal(0)))
     mass_fields = (*MASS_KEY[1:], "配对个体", "原表质量下界 g", "原表质量上界 g")
-    for row in survey_rows(bpc, "称重配对", year, MASS_KEY[0], mass_fields):
+    for row in survey_rows(source_region, bpc, "称重配对", year, MASS_KEY[0], mass_fields):
         key = tuple(row.get(field, "") for field in MASS_KEY)
         individuals = count(row["配对个体"])
         low, high = (Decimal(row[field]) for field in mass_fields[-2:])
@@ -156,20 +156,45 @@ def sample_rows(observations, bpc, year, archive=None):
     return rows, len(unit_totals)
 
 
+def check_expected(result, expected):
+    def keyed(path):
+        units = {}
+        with path.open(encoding="utf-8-sig", newline="") as file:
+            for row in csv.DictReader(file):
+                key = (row["batch"], row["station"], row["habitat"])
+                if key in units:
+                    raise ValueError(f"{path} 重复单元 {key}")
+                units[key] = row
+        return units
+
+    actual, baseline = keyed(result), keyed(expected)
+    if actual.keys() != baseline.keys() or len(baseline) != 12:
+        raise ValueError(f"2019 年预期 12 个单元，差异为 {actual.keys() ^ baseline.keys()}")
+    changed = [f"{key} {field}" for key, row in baseline.items()
+               for field, value in row.items() if actual[key][field] != value]
+    if changed:
+        raise ValueError(f"默认口径与预期结果有 {len(changed)} 处差异，首处为 {changed[0]}")
+    print(f"默认口径与预期结果一致，已核对 {sum(map(len, baseline.values()))} 个字段值")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--year", choices=("2019", "2023", "2024"), default="2019")
+    parser.add_argument("--source-region", default=REGION, help="原工作簿区域列的值，输出仍使用长江口数据1")
     parser.add_argument("--observations", type=Path, required=True, help="含样方台账与正计数明细的摄食分工工作簿")
     parser.add_argument("--feeding", type=Path, required=True, help="MacroTraits 双口径工作簿")
     parser.add_argument("--bpc", type=Path, required=True, help="含类群性状及证据与称重配对的工作簿")
     parser.add_argument("--archive-2019", type=Path, help="含春秋两份原表的长江口数据1 2019 ZIP")
+    parser.add_argument("--check-expected", action="store_true", help="核对随附的 2019 年默认口径预期结果")
     parser.add_argument("--output-dir", type=Path)
     args = parser.parse_args()
+    if args.check_expected and args.year != "2019":
+        parser.error("--check-expected 仅适用于 2019 年")
     if (args.year == "2019") != bool(args.archive_2019):
         parser.error("2019 年复算须用 --archive-2019 指定原始调查压缩包")
 
     try:
-        rows, expected_units = sample_rows(args.observations, args.bpc, args.year, args.archive_2019)
+        rows, expected_units = sample_rows(args.observations, args.bpc, args.year, args.archive_2019, args.source_region)
         crosswalk = DATA / "vernacular_crosswalk.csv"
         bivalves = set(CHANGJIANG2_BIVALVES)
         if crosswalk.exists():
@@ -199,6 +224,8 @@ def main():
             units = sum(1 for _ in csv.DictReader(file))
         if units != expected_units:
             raise ValueError(f"{result}: 预期 {expected_units} 个单元，实际 {units} 个")
+        if args.check_expected:
+            check_expected(result, ROOT / "examples" / "changjiang1-2019-expected.csv")
         print(f"{units} 个单元 → {result}")
     except (OSError, ValueError, KeyError, InvalidOperation, BadZipFile, subprocess.CalledProcessError) as error:
         parser.error(str(error))

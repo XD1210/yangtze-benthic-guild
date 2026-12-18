@@ -21,3 +21,6 @@
 *.pdf
 *.docx
 /demo_result.csv
+
+/demo_report/
+/demo_audit.csv

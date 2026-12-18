@@ -1,4 +1,4 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 message: "引用本软件时请注明所用版本。"
 title: "长江口潮间带底栖功能诊断"
 type: software
@@ -8,7 +8,7 @@ authors:
     affiliation: "华东师范大学"
     email: "duxinglin-1@163.com"
     orcid: "https://orcid.org/0009-0007-0506-9970"
-version: "0.4.3"
-date-released: "2026-12-12"
+version: "0.4.6"
+date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/XD1210/yangtze-benthic-guild"
